@@ -1,0 +1,72 @@
+{
+  "slug": "company-cars",
+  "ordem": 100,
+  "nome": "Company Cars",
+  "capitulo": 4,
+  "tipo": "principal",
+  "quem_passa": "Santino",
+  "personagem": "Jason y Lucia",
+  "conta_100": "Sí",
+  "recompensa": "1 desbloqueo",
+  "resumo": "Jason y Lucia eligen autos nuevos en Status Auto Imports, por cuenta de Valentina, y compiten en una carrera de vuelta al Y Hotel.",
+  "objetivos": [
+    "Habla con Santino",
+    "Encuentra al vendedor",
+    "Elige dos autos",
+    "Corre de vuelta al Y Hotel"
+  ],
+  "passos": [
+    {
+      "titulo": "Habla con Santino",
+      "texto": [
+        "Después de Pool Day, baja al vestíbulo del Y Hotel y habla con Santino, el conserje. El marcador puede seguir mostrando un candado justo después de Pool Day, pero la misión empieza de todos modos. Valentina les consiguió autos nuevos a Jason y Lucia: dile a Santino que quieres ir ahora y el servicio de autos del hotel los lleva directo a Status Auto Imports."
+      ],
+      "dicas": [
+        "El servicio de autos del hotel funciona como un taxi gratis y se puede pedir frente al Y Hotel en cualquier momento."
+      ],
+      "lista": [],
+      "imagens": [
+        "company-cars__company-cars-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Encuentra al vendedor",
+      "texto": [
+        "En la concesionaria, habla con el vendedor que está discutiendo con otro hombre junto al auto rojo y luego sigue a Rob hasta los autos del otro lado del showroom."
+      ],
+      "dicas": [
+        "El showroom está lleno de autos de lujo que puedes escanear con la app WAiNK para tu colección."
+      ],
+      "lista": [],
+      "imagens": [
+        "company-cars__company-cars-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Elige dos autos",
+      "texto": [
+        "Elige primero un auto para Jason y luego uno para Lucia: siéntate en el asiento del conductor del que quieres y confirma. El Pfister Comet S2 tiene los mejores atributos base si quieres algo rápido; la pickup o el SUV forman una dupla más equilibrada. Los dos autos quedan para ti después, así que puedes mejorarlos, personalizarlos o venderlos cuando quieras."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "company-cars__company-cars-3.jpg"
+      ]
+    },
+    {
+      "titulo": "Corre de vuelta al Y Hotel",
+      "texto": [
+        "Afuera, ve tras Lucia hasta que te desafíe a una carrera de vuelta al Y Hotel. Los daños no importan, ya que los autos son tuyos, pero Lucia se va a burlar de ti por eso. Llega al hotel para completar la misión."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "company-cars__company-cars-4.jpg"
+      ]
+    }
+  ],
+  "recompensas": [
+    "1 desbloqueo (autos nuevos de Jason y Lucia)"
+  ],
+  "trofeus": []
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "donnies-lost-drugs",
+  "ordem": 34,
+  "nome": "Donnie's Lost Drugs",
+  "capitulo": 1,
+  "tipo": "secundaria",
+  "quem_passa": "Brian Heder",
+  "personagem": "Jason",
+  "conta_100": "Sí",
+  "recompensa": "$1.200 por la venta de la droga",
+  "resumo": "Jason bucea cerca de Corsair Key para recuperar la cocaína del bote que Donnie hundió y la vende en el almacén de Brian.",
+  "objetivos": [
+    "Consigue un bote",
+    "Busca la cocaína bajo el agua",
+    "Vende la droga"
+  ],
+  "passos": [
+    {
+      "titulo": "Consigue un bote",
+      "texto": [
+        "Brian comentó que Donnie hundió el bote cerca de Corsair Key con droga todavía a bordo. El área de búsqueda está en el Atlántico, en la costa norte de Key Lento: roba uno de los botes cerca de la playa, porque ir nadando tarda demasiado."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["donnies-lost-drugs__donnie-lost-drugs-boat.jpg"]
+    },
+    {
+      "titulo": "Busca la cocaína bajo el agua",
+      "texto": [
+        "Bucea en la parte sureste del área de búsqueda rosa para encontrar el bote hundido en el fondo del mar. Abre el compartimento de la popa del bote y toma la bolsa."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["donnies-lost-drugs__donnies-lost-drugs-boat.jpg"]
+    },
+    {
+      "titulo": "Vende la droga",
+      "texto": [
+        "Lleva la bolsa al Brian's Lockup y véndela por $1.200."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": []
+    }
+  ],
+  "recompensas": ["$1.200 vendiendo la droga en el Brian's Lockup"],
+  "trofeus": []
+}
