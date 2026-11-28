@@ -1,0 +1,128 @@
+{
+  "slug": "party-hard",
+  "ordem": 102,
+  "nome": "Party Hard",
+  "capitulo": 4,
+  "tipo": "principal",
+  "quem_passa": "Valentina",
+  "personagem": "Jason y Lucia",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Jason y Lucia hacen de seguridad del astro de telenovelas Andrés de León en la inauguración de Megamundo, enfrentan el ataque de la FAP y rescatan a Andrés de un helicóptero.",
+  "objetivos": [
+    "Recoge a Andrés",
+    "Haz un desvío",
+    "Entra a la fiesta",
+    "El ataque",
+    "Lucia en la escalera",
+    "Ve tras Andrés",
+    "Limpia el piso de la fiesta",
+    "Salta al helicóptero",
+    "Aterriza en el helipuerto"
+  ],
+  "passos": [
+    {
+      "titulo": "Recoge a Andrés",
+      "texto": [
+        "Después de Lawyer Up, Valentina ofrece un trabajo de seguridad para pagar al abogado: proteger al astro de telenovelas Andrés de León en la inauguración de la sede de Megamundo Network. Reúnete con ella en el VCIA y saca a Andrés del aeropuerto siguiendo al auto de adelante."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "party-hard__party-hard-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Haz un desvío",
+      "texto": [
+        "Andrés quiere tomar algo en el camino, así que detente en el punto marcado en Little Cuba para recoger su pedido y luego conduce hasta las oficinas de Megamundo en Downtown."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "party-hard__party-hard-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Entra a la fiesta",
+      "texto": [
+        "Sigue a Andrés dentro del edificio y, después de la escena en el vestíbulo, sigue a Petra y a los demás hasta el ascensor. Arriba, ve a la sala de reuniones marcada para ver cómo está Andrés."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "party-hard__party-hard-3.jpg"
+      ]
+    },
+    {
+      "titulo": "El ataque",
+      "texto": [
+        "Tiradores de la FAP irrumpen en el edificio y se llevan a Andrés. Quítale el arma de la mano al atacante que quedó en la sala y noquéalo, luego avanza peleando por el pasillo, limpia el piso y toma la radio del cuerpo marcado."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "party-hard__party-hard-4.jpg"
+      ]
+    },
+    {
+      "titulo": "Lucia en la escalera",
+      "texto": [
+        "Con Lucia, ve agachada por el lado izquierdo de la sala hasta la escalera. Presiona repetidamente los comandos para librarte del hombre que te ataca, patea su arma lejos y, cuando se indique, golpéalo con el zapato que está en el piso."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "party-hard__party-hard-5.jpg"
+      ]
+    },
+    {
+      "titulo": "Ve tras Andrés",
+      "texto": [
+        "De vuelta con Jason, sigue enfrentando a los atacantes mientras rodeas el piso por la izquierda; salen enemigos de las oficinas. Sube la escalera cuando esté despejado. Con Lucia, dispárale al hombre del ascensor, sube la escalera hasta el agujero en la pared y arrástrate por el ducto hasta caer en el piso de la fiesta."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "party-hard__party-hard-6.jpg"
+      ]
+    },
+    {
+      "titulo": "Limpia el piso de la fiesta",
+      "texto": [
+        "Elimina a todos los tiradores del piso de la fiesta. La pistola con silenciador no tiene munición extra, así que haz que cada disparo cuente, y usa el Focus sin apuntar para resaltar a los enemigos cercanos. Si te ven o disparas un arma ruidosa, todos van por ti, y cuidado de no darles a los rehenes de abajo. Con el piso despejado, baja, desata a Valentina y ve cómo están los Navarro, escondidos detrás de la puerta marcada."
+      ],
+      "dicas": [
+        "Derriba a los enemigos uno por uno, desde la cobertura, con la pistola con silenciador: que te vean pone a todo el piso en tu contra."
+      ],
+      "lista": [],
+      "imagens": [
+        "party-hard__party-hard-7.jpg"
+      ]
+    },
+    {
+      "titulo": "Salta al helicóptero",
+      "texto": [
+        "Con Jason, corre a la azotea y salta al helicóptero mientras despega. Presiona repetidamente los comandos para pelear con los secuestradores, esquiva los ataques y échalos a patadas, luego vuelve a meter a Andrés."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "party-hard__party-hard-8.jpg"
+      ]
+    },
+    {
+      "titulo": "Aterriza en el helipuerto",
+      "texto": [
+        "Toma los controles, vuela de vuelta a la sede de Megamundo y aterriza en el helipuerto de la azotea para completar la misión."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "party-hard__party-hard-9.jpg"
+      ]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

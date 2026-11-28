@@ -1,0 +1,66 @@
+{
+  "slug": "lawyer-up",
+  "ordem": 101,
+  "nome": "Lawyer Up",
+  "capitulo": 4,
+  "tipo": "principal",
+  "quem_passa": "Valentina",
+  "personagem": "Jason y Lucia",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Jason y Lucia conocen al abogado Abe Gonzalez, que acepta encargarse de sus problemas legales a cambio de un favor.",
+  "objetivos": [
+    "Ve a la oficina de Abe",
+    "Conoce a Sandy",
+    "Conoce a Abe Gonzalez",
+    "Paga los honorarios de Abe (más adelante)"
+  ],
+  "passos": [
+    {
+      "titulo": "Ve a la oficina de Abe",
+      "texto": [
+        "Después de Pool Day, Valentina llama para decir que encontró un abogado para Jason y Lucia. Conduce hasta la oficina de Abe Gonzalez en Downtown Vice City."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "lawyer-up__lawyer-up-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Conoce a Sandy",
+      "texto": [
+        "Habla con la recepcionista y luego ve al fondo de la oficina a conocer a Sandy, la asistente de Abe."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "lawyer-up__lawyer-up-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Conoce a Abe Gonzalez",
+      "texto": [
+        "Sube a la oficina de Abe. Acepta empezar a trabajar en los problemas legales de los dos a cambio de un favor. Mientras Jason está fuera de la sala, Abe le dice a Lucia que su situación sería mucho más fácil de resolver si entregara a Jason, pero ella se niega. La misión termina después de la escena."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "lawyer-up__lawyer-up-3.jpg"
+      ]
+    },
+    {
+      "titulo": "Paga los honorarios de Abe (más adelante)",
+      "texto": [
+        "Hay una tarea vinculada a Abe: después de terminar Party Hard, se pone en contacto y tienes que pagar $75.000 para avanzar con las nuevas identidades."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "lawyer-up__pay-abe-1.jpg"
+      ]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}
