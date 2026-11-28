@@ -1,0 +1,73 @@
+{
+ "slug": "twist-wrist-smash-grab",
+ "ordem": 56,
+ "nome": "Twist Wrist, Smash, Grab",
+ "capitulo": 2,
+ "tipo": "opcional",
+ "quem_passa": "Billy",
+ "personagem": "Jason y Lucia",
+ "conta_100": "Sí",
+ "recompensa": "$2.000",
+ "resumo": "Billy te llama para asaltar un camión blindado en moto: persigue el vehículo, vuela las puertas traseras y huye con la bolsa.",
+ "objetivos": [
+  "Encuentra a Billy",
+  "Detén el camión blindado",
+  "Vuela las puertas traseras",
+  "Sigue a Billy"
+ ],
+ "passos": [
+  {
+   "titulo": "Encuentra a Billy",
+   "texto": [
+    "Algunas horas de juego después de Thrillbillies, Billy te manda un mensaje y la misión se marca en Port Gellhorn. Interactúa con el banco del marcador y Billy llega con una moto Highwayman Sanchez para ti. Quiere ayuda para robar un camión blindado."
+   ],
+   "dicas": [],
+   "lista": [],
+   "imagens": []
+  },
+  {
+   "titulo": "Detén el camión blindado",
+   "texto": [
+    "Sigue a Billy en moto hasta que una escena muestre el camión blindado. Con el resto de la banda, persíguelo hasta que choque solo contra un árbol. No hace falta disparar: concéntrate en conducir y no caerte de la moto."
+   ],
+   "dicas": [],
+   "lista": [],
+   "imagens": []
+  },
+  {
+   "titulo": "Vuela las puertas traseras",
+   "texto": [
+    "Ve a la parte trasera del camión blindado chocado, coloca una carga explosiva y detónala. El guardia sale y se va: noquéalo o déjalo ir. Toma la bolsa detrás del vehículo."
+   ],
+   "dicas": [],
+   "lista": [],
+   "imagens": []
+  },
+  {
+   "titulo": "Sigue a Billy",
+   "texto": [
+    "Vuelve a la moto y mantente cerca de Billy mientras sube una montaña para reunirse con la banda."
+   ],
+   "dicas": [
+    "La Highwayman Sanchez es excelente para saltos fuera de camino. Guárdala en un garaje después de la misión y regístrala en el taller de Moses para quedártela."
+   ],
+   "lista": [],
+   "imagens": []
+  },
+  {
+   "titulo": "Cómo desbloquearla",
+   "texto": [
+    "Completa Thrillbillies y espera algunas horas de juego el mensaje de Billy."
+   ],
+   "dicas": [],
+   "lista": [],
+   "imagens": []
+  }
+ ],
+ "recompensas": [
+  "$2.000",
+  "Moto Highwayman Sanchez (regístrala en el taller de Moses para quedártela)"
+ ],
+ "trofeus": [],
+ "capa_arquivo": "twist-wrist-smash-grab__twist-wrist-smash-grab.jpg"
+}

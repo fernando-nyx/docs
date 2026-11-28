@@ -1,0 +1,70 @@
+{
+  "slug": "breakfast-run",
+  "ordem": 53,
+  "nome": "Breakfast Run",
+  "capitulo": 2,
+  "tipo": "principal",
+  "quem_passa": "Jason Duval y Lucia Caminos",
+  "personagem": "Lucia",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Con Jason recuperado, la pareja sale en una ola de asaltos por Port Gellhorn, empezando por Hank's Waffles, y después huye de la policía.",
+  "objetivos": [
+    "Ve a Hank's Waffles",
+    "Asalta la cafetería",
+    "Asalta la licorería y la tienda de segunda mano",
+    "Despista a la policía"
+  ],
+  "passos": [
+    {
+      "titulo": "Ve a Hank's Waffles",
+      "texto": [
+        "Después de Slam Dunk, espera la llamada de Jason (cerca de medio día; completar otras misiones principales pendientes ayuda). El ícono del motel se pone rosa: vuelve a la habitación. Una escena muestra el paso del tiempo hasta que Jason se recupera por completo, y la pareja decide hacer una serie de asaltos. Primero, conduce hasta Hank's Waffles."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "breakfast-run__breakfast-run-3.jpg"
+      ]
+    },
+    {
+      "titulo": "Asalta la cafetería",
+      "texto": [
+        "Saca el arma, apunta a los empleados y amenázalos. Abren la caja y dejan el dinero en el mostrador: tómalo. Aparece un cronómetro de un minuto en la esquina inferior derecha, tiempo de sobra. Sal, y llegas automáticamente a la siguiente tienda."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "breakfast-run__breakfast-run-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Asalta la licorería y la tienda de segunda mano",
+      "texto": [
+        "Repite el proceso en la licorería y en la tienda de segunda mano: amenaza al empleado, toma el dinero y vuelve al auto. Jason y Lucia todavía asaltan algunos lugares más, una gasolinera y otra licorería."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "breakfast-run__breakfast-run-4.jpg"
+      ]
+    },
+    {
+      "titulo": "Despista a la policía",
+      "texto": [
+        "De vuelta en el auto, tienes un nivel de búsqueda de dos estrellas. Los caminos de tierra son la forma más fácil de escapar. Una escena los lleva de vuelta al Starlet Motel, donde Jason y Lucia pasan la noche juntos. A la mañana siguiente, Vicki aparece a buscar el portátil, y la historia sigue directo a Coffee Break."
+      ],
+      "dicas": [
+        "Esta misión desbloquea el trofeo/logro Trust y hace que Jason vuelva a ser jugable."
+      ],
+      "lista": [],
+      "imagens": [
+        "breakfast-run__breakfast-run-5.jpg"
+      ]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": [
+    "Trust"
+  ]
+}

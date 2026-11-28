@@ -1,0 +1,116 @@
+{
+  "slug": "day-release",
+  "ordem": 27,
+  "nome": "Day Release",
+  "capitulo": 1,
+  "tipo": "principal",
+  "quem_passa": "Mattia Tauro",
+  "personagem": "Jason y Lucia",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Kat y Mattia llevan a Jason y Lucia a un día de fiesta: yate, carrera de motos acuáticas y una noche en Vice City que termina en la discoteca Nine1Nine y en una huida por la piscina.",
+  "objetivos": [
+    "Encuentra a Kat y Mattia en el Rusty Anchor",
+    "Pilotea hasta el yate",
+    "Echen una carrera en moto acuática",
+    "Dale a las botellas de champán",
+    "Encuentra a Mattia",
+    "Sigue a Mattia hasta el Huxley Motel",
+    "Disfruta la fiesta en el Nine1Nine",
+    "Encuentra a Jason"
+  ],
+  "passos": [
+    {
+      "titulo": "Encuentra a Kat y Mattia en el Rusty Anchor",
+      "texto": [
+        "Después de Down to Earth, Kat y Mattia llaman para invitar a Jason y Lucia a salir. Ve al Rusty Anchor y pídele una bebida al barman del fondo para iniciar la escena. Burim, el matón de Mattia, le quita el grillete electrónico a Lucia, y puedes elegir si le das la mano a Mattia (no hace diferencia)."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "day-release__day-release-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Pilotea hasta el yate",
+      "texto": [
+        "Sube a la lancha detrás del bar y dirígete al yate frente a la costa de Vice City. Es un viaje largo y la primera vez que la historia te lleva tan al norte, así que disfruta la conversación."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "day-release__day-release-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Echen una carrera en moto acuática",
+      "texto": [
+        "Después de la escena en el yate, elige si Lucia va detrás de Jason (mejora la relación) o si vas solo. Luego, corre contra Mattia en moto acuática, usando las rampas del camino. Ganar o perder no importa."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "day-release__day-release-3.jpg"
+      ]
+    },
+    {
+      "titulo": "Dale a las botellas de champán",
+      "texto": [
+        "De vuelta en el yate, controlas a Lucia y disparas a botellas de champán en el aire, usando la cámara lenta como ayuda. Acertar las tres te da un comentario de Jason, pero no tiene otro efecto.",
+        "Luego Lucia va a ver a Kat, que está embarazada y le deja elegir uno de sus vestidos para usar el resto de la noche."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "day-release__day-release-4.jpg"
+      ]
+    },
+    {
+      "titulo": "Encuentra a Mattia",
+      "texto": [
+        "Mattia está en la sala en medio de la cubierta más baja, dos pisos por debajo de donde empiezas. Baja la escalera, rodea el yate hasta la siguiente escalera y entra en la sala."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "day-release__day-release-5.jpg"
+      ]
+    },
+    {
+      "titulo": "Sigue a Mattia hasta el Huxley Motel",
+      "texto": [
+        "La fiesta se muda a Vice City de noche y tomas el volante de un deportivo. Sigue a Mattia; el objetivo se convierte en una carrera hasta el Huxley Motel, la línea rosa del minimapa."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": []
+    },
+    {
+      "titulo": "Disfruta la fiesta en el Nine1Nine",
+      "texto": [
+        "Entra en la discoteca Nine1Nine; pueden caminar tomados de la mano, lo que a veces mejora la relación. Habla con Mattia en su mesa y después baila con Jason usando a Lucia, empujando el stick izquierdo hacia él y siguiendo el comando en pantalla."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "day-release__day-release-7.jpg"
+      ]
+    },
+    {
+      "titulo": "Encuentra a Jason",
+      "texto": [
+        "La fiesta sigue en una suite de hotel. Con Lucia, entra por la puerta de la derecha al final del pasillo, donde Mattia está espiando. El ruido atrajo a seguridad, así que el grupo huye saltando del balcón a la piscina; tómense de la mano en esta escena para otro bonus en la relación. Después, vuelves a Key Lento controlando a Jason."
+      ],
+      "dicas": [
+        "No te pierdas las gafas de sol gratis de Lucia: mientras buscas a Mattia, ve a la cubierta del medio y habla con la pareja junto a la barandilla cerca de la escalera que baja. No se pueden conseguir después.",
+        "El vestido elegido es solo estético: Lucia lo usa el resto de la noche, así que no hay elección equivocada."
+      ],
+      "lista": [],
+      "imagens": [
+        "day-release__day-release-8.jpg"
+      ]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

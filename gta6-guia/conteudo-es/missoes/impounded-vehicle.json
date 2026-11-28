@@ -1,0 +1,32 @@
+{
+  "slug": "impounded-vehicle",
+  "ordem": 59,
+  "nome": "Impounded Vehicle",
+  "capitulo": 2,
+  "tipo": "opcional",
+  "quem_passa": "Lucia Caminos",
+  "personagem": "Jason y Lucia",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Se llevaron el auto de Lucia con la grúa: entra en el depósito de vehículos cerca de la estación de policía de Port Gellhorn, recupéralo y huye de la policía.",
+  "objetivos": [
+    "Roba el auto de Lucia del depósito"
+  ],
+  "passos": [
+    {
+      "titulo": "Roba el auto de Lucia del depósito",
+      "texto": [
+        "El vehículo personal de Lucia es incautado automáticamente después de Breakfast Run. Aparece como un ícono de auto verde en el mapa de Port Gellhorn, cerca de la estación de policía. Atraviesa la cerca con un auto: los dos policías del lugar te ven y quedas con dos estrellas. Sube al auto de Lucia y huye."
+      ],
+      "dicas": [
+        "Funciona como tutorial de vehículos incautados. Si dejas tu vehículo personal en un área de búsqueda policial después de un crimen, se lo lleva la grúa. Más adelante puedes recuperarlo al instante con la app Scooter Bros pagando una tarifa, o gratis con créditos diarios si compras el plan premium de $12.500."
+      ],
+      "lista": [],
+      "imagens": [
+        "impounded-vehicle__impound-car-1.jpg"
+      ]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

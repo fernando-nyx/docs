@@ -1,0 +1,81 @@
+{
+  "slug": "buck-me",
+  "ordem": 21,
+  "nome": "Buck Me",
+  "capitulo": 1,
+  "tipo": "principal",
+  "quem_passa": "Lucia Caminos",
+  "personagem": "Jason",
+  "conta_100": "Sí",
+  "recompensa": "$100 de bono de bienvenida",
+  "resumo": "Sin crédito para abrir una cuenta en el banco Fleeca, Jason y Lucia terminan en la app BuckMe, donde aprendes a guardar dinero en los ahorros de la familia.",
+  "objetivos": [
+    "Ve al banco Fleeca",
+    "Pregunta cómo abrir una cuenta",
+    "Abre BuckMe",
+    "Transfiere dinero a Family Savings"
+  ],
+  "passos": [
+    {
+      "titulo": "Ve al banco Fleeca",
+      "texto": [
+        "Más o menos medio día después de Coming Home, Lucia llama a Jason para decirle que necesita una cuenta bancaria para recibir los pagos del servicio comunitario. Ninguno de los dos tiene cuenta, así que Jason queda en verla en la sucursal de Fleeca de Key Lento."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["buck-me__buck-me-reception.jpg"]
+    },
+    {
+      "titulo": "Pregunta cómo abrir una cuenta",
+      "texto": [
+        "Habla con el cajero adentro, que te manda con el gerente en el escritorio de la esquina derecha. Síguelo hasta su oficina. Tu crédito es tan malo que no puedes abrir una cuenta, así que te sugiere una app fintech llamada BuckMe."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["buck-me__buck-me-ask.jpg"]
+    },
+    {
+      "titulo": "Abre BuckMe",
+      "texto": [
+        "Después de una escena, vuelves a casa con $100 depositados en la cuenta corriente como bono de bienvenida. Abre el teléfono y toca el ícono morado \"B\" para abrir BuckMe."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["buck-me__buck-me-open-fix.jpg"]
+    },
+    {
+      "titulo": "Transfiere dinero a Family Savings",
+      "texto": [
+        "En BuckMe, abre el menú Checking Account y usa \"Buck Yourself\" para mover los $100 a la cuenta Family Savings.",
+        "Luego eliges si le cuentas o no a Lucia sobre tus ahorros."
+      ],
+      "dicas": [
+        "El dinero en Family Savings nunca se puede retirar, pero tampoco se pierde nunca. Cada meta de ahorro desbloquea descuentos y aumenta el límite de la cuenta corriente. Las compras de más de $1.000 se pagan con BuckMe, y pierdes el efectivo cuando mueres, así que deposita en cajeros automáticos con frecuencia."
+      ],
+      "lista": [],
+      "imagens": ["buck-me__buck-me-100.jpg"]
+    },
+    {
+      "titulo": "Elección: contarle de los ahorros",
+      "texto": [
+        "Jason le cuenta a Lucia sobre el dinero que ahorró."
+      ],
+      "dicas": [],
+      "lista": ["La relación con Lucia mejora"],
+      "imagens": []
+    },
+    {
+      "titulo": "Elección: no decir nada",
+      "texto": [
+        "Jason se guarda los ahorros para sí."
+      ],
+      "dicas": [
+        "Tu primera meta de Family Savings es de $5.000."
+      ],
+      "lista": ["La relación con Lucia empeora"],
+      "imagens": []
+    }
+  ],
+  "recompensas": ["$100 de bono de bienvenida en la cuenta corriente de BuckMe"],
+  "trofeus": []
+}

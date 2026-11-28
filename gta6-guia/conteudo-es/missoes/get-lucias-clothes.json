@@ -1,0 +1,50 @@
+{
+  "slug": "get-lucias-clothes",
+  "ordem": 17,
+  "nome": "Get Lucia's Clothes",
+  "capitulo": 1,
+  "tipo": "secundaria",
+  "quem_passa": "Lucia Caminos",
+  "personagem": "Jason",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Andy, amiga de Lucia, llama a Jason y le entrega en el Manatee's Rest Bar una bolsa de ropa para que Lucia la use cuando salga de la prisión.",
+  "objetivos": [
+    "Contesta la llamada de Andy",
+    "Habla con Andy",
+    "Sigue a Andy y toma la ropa"
+  ],
+  "passos": [
+    {
+      "titulo": "Contesta la llamada de Andy",
+      "texto": [
+        "Un tiempo después de Feng Shui, un número desconocido llama a Jason: es Andy, amiga de Lucia. Contesta y ve al Manatee's Rest Bar, en Key Lento, a buscar algo de ropa para Lucia."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["get-lucias-clothes__lucias-clothes-2.jpg"]
+    },
+    {
+      "titulo": "Habla con Andy",
+      "texto": [
+        "Pregúntale al barman, que señala a la mujer que está limpiando las mesas. Lucia ya había dicho que usa la misma talla que ella."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["get-lucias-clothes__lucias-clothes-1.jpg"]
+    },
+    {
+      "titulo": "Sigue a Andy y toma la ropa",
+      "texto": [
+        "Acompaña a Andy hasta su auto; te entrega una bolsa de ropa. Ponla en tu auto para completar la misión."
+      ],
+      "dicas": [
+        "Deja la bolsa en el maletero y llévala cuando vayas a buscar a Lucia a la prisión en Coming Home. Conduce con cuidado para no perderla."
+      ],
+      "lista": [],
+      "imagens": ["get-lucias-clothes__lucias-clothes-4.jpg"]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

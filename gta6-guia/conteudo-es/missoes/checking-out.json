@@ -1,0 +1,81 @@
+{
+  "slug": "checking-out",
+  "ordem": 62,
+  "nome": "Checking Out",
+  "capitulo": 2,
+  "tipo": "principal",
+  "quem_passa": "Jason Duval y Lucia Caminos",
+  "personagem": "Jason y Lucia",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Los policías corruptos encuentran a la pareja en el Starlet Motel; Jason y Lucia pelean, huyen en una persecución en moto y auto y parten hacia Vice City.",
+  "objetivos": [
+    "Empieza la misión",
+    "Reúnete con Lucia",
+    "Defiéndete y sigue a Jason",
+    "Salta al auto de Jason",
+    "Escapa de la persecución"
+  ],
+  "passos": [
+    {
+      "titulo": "Empieza la misión",
+      "texto": [
+        "Con $15.000 y todas las misiones principales disponibles completadas, tu pareja llama por una noticia que envió Cal. El motel queda marcado: vuelve a la habitación e interactúa con la puerta del baño."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "checking-out__checking-out-0.jpg"
+      ]
+    },
+    {
+      "titulo": "Reúnete con Lucia",
+      "texto": [
+        "Toma la escopeta que está sobre la cama. Los policías corruptos los encontraron: pelea contra ellos y ve al comedor del motel, donde está Lucia."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "checking-out__checking-out-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Defiéndete y sigue a Jason",
+      "texto": [
+        "El juego pasa a Lucia: sigue disparando. Jason va a la carretera y roba un auto. Dispárale al motociclista que viene hacia Lucia, toma su moto y sigue a Jason (punto rosa en el minimapa), intentando no chocar."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "checking-out__checking-out-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Salta al auto de Jason",
+      "texto": [
+        "Después de seguir a Jason un rato, aparece la opción de saltar a su auto. Pega la moto al auto y mantén presionado Cuadrado en PlayStation o B en Xbox para saltar."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "checking-out__checking-out-5.jpg"
+      ]
+    },
+    {
+      "titulo": "Escapa de la persecución",
+      "texto": [
+        "Con Lucia ya en el auto, Jason conduce mientras tú disparas a las patrullas que los persiguen; apunta a los neumáticos para librarte fácilmente de la policía y de los policías corruptos. Después de una escena, entran en Vice City y el Capítulo 3 empieza con Welcome to Vice City."
+      ],
+      "dicas": [
+        "Si mueres durante la persecución en moto, un bug puede hacer que Jason desaparezca como objetivo y dejarte atrapado en un área de búsqueda policial imposible de escapar. Si pasa, reinicia la misión.",
+        "Puedes huir sin Lucia, pero dejarla atrás perjudica la relación entre los dos. Jason puede tener pocos Zombix y Adrenaline si jugaste poco con él, así que es buen momento para usar las granadas que tengas."
+      ],
+      "lista": [],
+      "imagens": [
+        "checking-out__checking-out-4.jpg"
+      ]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

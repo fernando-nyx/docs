@@ -1,0 +1,96 @@
+{
+  "slug": "hidden-charges",
+  "ordem": 93,
+  "nome": "Hidden Charges",
+  "capitulo": 3,
+  "tipo": "principal",
+  "quem_passa": "Karim",
+  "personagem": "Jason y Lucia",
+  "conta_100": "Sí",
+  "recompensa": "1 desbloqueo",
+  "resumo": "Jason y Lucia colocan explosivos en torres de telefonía en el centro de Vice City para cortar las comunicaciones de emergencia del banco durante el atraco.",
+  "objetivos": [
+    "Reúnete con Karim en la sala de planificación",
+    "Conduce hasta el garaje",
+    "Torre Este",
+    "Torre Sur",
+    "Torre Oeste",
+    "Huye"
+  ],
+  "passos": [
+    {
+      "titulo": "Reúnete con Karim en la sala de planificación",
+      "texto": [
+        "La misión aparece en el mapa como \"Prepping the Explosives\" después de Company Property, pero Karim solo te llama después de Cooties y de la mayoría de las otras misiones principales. En la sala de planificación en Stockyard, explica: volar torres de telefonía importantes en Vice City crea una distracción y corta las comunicaciones de emergencia del banco. Jason y Lucia también le cuentan a Raul sobre Tomas y el disco duro, y él promete ayudar después del trabajo."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "hidden-charges__hidden-charges-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Conduce hasta el garaje",
+      "texto": [
+        "Súbete a la van que Karim está llenando de explosivos y conduce hasta el marcador en el centro. Estaciona dentro del garaje marcado en el callejón."
+      ],
+      "dicas": [
+        "Puedes colocar las cargas con un solo personaje o repartirlas entre Jason y Lucia. Usar a los dos es más rápido, porque no tienes que volver a la van cada vez, y además mejora su relación. Cuidado: si mueres o te arrestan llevando una carga, se pierde para siempre."
+      ],
+      "lista": [],
+      "imagens": [
+        "hidden-charges__hidden-charges-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Torre Este",
+      "texto": [
+        "Tienes hasta tres cargas: una menos por cada caja de carga perdida en Company Property. Las torres se pueden hacer en cualquier orden, pero la Este está justo encima de la van. Ve al frente del edificio al oeste (el que tiene helipuerto en el mapa) y toma el ascensor hasta la azotea. Sube la escalera hasta el helipuerto, cruza la pasarela hasta el techo siguiente, sube hasta la torre y coloca la carga."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "hidden-charges__hidden-charges-3.jpg"
+      ]
+    },
+    {
+      "titulo": "Torre Sur",
+      "texto": [
+        "Cambia al otro personaje, que ya está cerca de la torre Sur. Pasa junto a la piscina hasta el ascensor, sube a la azotea, trepa la escalera de mano y coloca la carga en la torre."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "hidden-charges__hidden-charges-4.jpg"
+      ]
+    },
+    {
+      "titulo": "Torre Oeste",
+      "texto": [
+        "Si todavía tienes la tercera carga, elige quién la va a colocar: cambiar de personaje te devuelve a la van, lo que es un poco más rápido. Toma la bolsa y ve al edificio del lado norte. Es una obra y los obreros te denuncian por allanamiento al instante, así que sé rápido: el ascensor está adentro, a la izquierda. En la azotea, rodea el lado opuesto de la torre gris, trepa la escalera de mano y coloca la carga en la caja."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "hidden-charges__hidden-charges-5.jpg"
+      ]
+    },
+    {
+      "titulo": "Huye",
+      "texto": [
+        "Sal de la zona después de colocar la última carga. Toma un paracaídas de la caja de la azotea si no tienes, salta y planea lejos, luego sal del área de búsqueda de la policía para completar la misión."
+      ],
+      "dicas": [
+        "Cada carga colocada te da más tiempo durante The Cartel Heist."
+      ],
+      "lista": [],
+      "imagens": [
+        "hidden-charges__hidden-charges-6.jpg"
+      ]
+    }
+  ],
+  "recompensas": [
+    "1 desbloqueo"
+  ],
+  "trofeus": []
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "coffee-break",
+  "ordem": 54,
+  "nome": "Coffee Break",
+  "capitulo": 2,
+  "tipo": "principal",
+  "quem_passa": "Jason Duval y Lucia Caminos",
+  "personagem": "Jason y Lucia",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "En una pausa para el café en el motel, Jason y Lucia deciden dar un golpe más grande para mudarse a Vice City, y pasas a alternar libremente entre los dos.",
+  "objetivos": [
+    "Ve a la cocina del motel con Lucia",
+    "Cómprale un café a Lucia",
+    "Interactúa con tu pareja"
+  ],
+  "passos": [
+    {
+      "titulo": "Ve a la cocina del motel con Lucia",
+      "texto": [
+        "Empieza justo después de Breakfast Run, con la pareja afuera del Starlet Motel. La cocina está enfrente, en la esquina sur del motel. En el camino se encuentran con Wyman, que sugiere conocer el Mud Club para las carreras en tierra. Wyman es el hombre al que pudiste haber ayudado a arreglar el auto en un encuentro aleatorio frente al motel."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "coffee-break__coffee-break-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Cómprale un café a Lucia",
+      "texto": [
+        "Lucia se sienta a una mesa. Usa la máquina de café para comprar un café por $2. En la siguiente escena, la pareja decide seguir trabajando junta y hacer algo más grande para mudarse a Vice City y quedarse con Dre'Quan, amigo de la escuela de Jason. No importa qué plan elijas: todos los trabajos siguientes aparecen en el mapa a la vez, y tú decides el orden."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "coffee-break__coffee-break-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Interactúa con tu pareja",
+      "texto": [
+        "Vuelve al auto y mantén presionada la flecha derecha de la cruceta para abrir el menú de la pareja. A partir de ahora alternas libremente entre Jason y Lucia y puedes darle órdenes a tu pareja cuando esté contigo.",
+        "Los cuatro trabajos desbloqueados se pueden hacer en cualquier orden: Thrillbillies, Hit Avery Pawn, Hit Kingpin Bowling e Impounded Vehicle."
+      ],
+      "dicas": [
+        "Tu cuenta BuckMe sube a Silver: ahora admite hasta $100.000, la meta de Family Savings también sube a $100.000 y los viajes de RydeMe salen 20% más baratos. Si guardaste los primeros $5.000 en el Capítulo 1, además ganas $2.000 de intereses."
+      ],
+      "lista": [],
+      "imagens": [
+        "coffee-break__coffee-break-4.jpg"
+      ]
+    }
+  ],
+  "recompensas": [
+    "Cuenta BuckMe Silver (límite de $100.000, RydeMe 20% más barato)",
+    "$2.000 de intereses si guardaste $5.000 en el Capítulo 1"
+  ],
+  "trofeus": []
+}

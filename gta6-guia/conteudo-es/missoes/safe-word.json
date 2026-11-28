@@ -1,0 +1,132 @@
+{
+  "slug": "safe-word",
+  "ordem": 89,
+  "nome": "Safe Word",
+  "capitulo": 3,
+  "tipo": "principal",
+  "quem_passa": "Nicole Park",
+  "personagem": "Jason y Lucia",
+  "conta_100": "Sí",
+  "recompensa": "$1.500 + 1 desbloqueo",
+  "resumo": "Para que Lucia practique cómo abrir cajas fuertes, Jason se infiltra en la grabación de una película en la mansión de Gil en Peacock Estates y los dos arrancan su caja fuerte con un cabrestante.",
+  "objetivos": [
+    "Habla con Nicole",
+    "Entra a escondidas al set",
+    "Haz tu parte",
+    "Encuentra la caja fuerte",
+    "Arranca la caja fuerte",
+    "Entrégale la caja fuerte a Felipe",
+    "Practica la apertura"
+  ],
+  "passos": [
+    {
+      "titulo": "Habla con Nicole",
+      "texto": [
+        "Después de Company Property, vuelve al complejo de Raul en Stockyard y habla con Nicole. Ella sabe qué caja fuerte usa el banco y quiere que Lucia practique con un modelo más pequeño, que un pornógrafo llamado Gil guarda en su mansión. Toma el camión grande estacionado afuera y conduce hasta Peacock Estates, en el extremo sur de la ciudad."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "safe-word__safe-word-3.jpg"
+      ]
+    },
+    {
+      "titulo": "Entra a escondidas al set",
+      "texto": [
+        "Pasas a Jason. Agáchate, cruza el portón del frente y sigue por el lado derecho de la casa hasta el arco. Una mujer sale de una puerta y te detiene, así que tienes que mezclarte: sigue a la asistente de Gil hasta el patio, donde hay una grabación."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "safe-word__safe-word-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Haz tu parte",
+      "texto": [
+        "Después del maquillaje, ve a la piscina, toma la red y muévela hacia adelante y hacia atrás hasta que te digan que pares. Sigue las indicaciones: mira a Samantha en la tumbona, toma el bronceador y pásalo por la espalda de Sasha. Cuando Rodney entre en escena, golpéalo algunas veces, detente y deja que te golpee, y al final dale puñetazos hasta noquearlo.",
+        "Después de eso, el juego pregunta si Jason participa más en la grabación."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "safe-word__safe-word-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Elección: participar",
+      "texto": [
+        "Jason se queda en la escena un rato más."
+      ],
+      "dicas": [],
+      "lista": [
+        "A Lucia no le va a gustar nada"
+      ],
+      "imagens": []
+    },
+    {
+      "titulo": "Elección: no participar",
+      "texto": [
+        "Jason se va y busca la caja fuerte."
+      ],
+      "dicas": [],
+      "lista": [
+        "Es la elección correcta si no quieres molestar a Lucia"
+      ],
+      "imagens": []
+    },
+    {
+      "titulo": "Encuentra la caja fuerte",
+      "texto": [
+        "Corre alrededor de la casa hasta la puerta por la que antes no se podía pasar. Adentro, cruza la primera puerta doble y luego las puertas cerradas del lado derecho del pasillo, hasta la oficina de Gil. Abre el cajón del lado izquierdo del escritorio para encontrar el control que revela la caja fuerte."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "safe-word__safe-word-7.jpg"
+      ]
+    },
+    {
+      "titulo": "Arranca la caja fuerte",
+      "texto": [
+        "Lucia acerca el camión de reversa a la casa. Abre la ventana, engancha el cabrestante a la caja fuerte y, con Lucia, mantén presionado el botón hasta que la caja fuerte sea arrastrada fuera de la casa."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "safe-word__safe-word-4.jpg"
+      ]
+    },
+    {
+      "titulo": "Entrégale la caja fuerte a Felipe",
+      "texto": [
+        "Conduce hacia el oeste hasta el garaje de Felipe con la caja fuerte arrastrándose detrás. Gira hacia los lados para balancear la caja fuerte contra los autos que te persiguen, incluida la policía. Esquiva a los ciclistas que Jason te avisa y las lápidas del cementerio: golpearlos te da perfil criminal Psycho. Entra al garaje para dejar la caja fuerte."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "safe-word__safe-word-5.jpg"
+      ]
+    },
+    {
+      "titulo": "Practica la apertura",
+      "texto": [
+        "De vuelta en el complejo de Raul, puedes practicar con la caja fuerte todas las veces que quieras, y vale la pena: la mecánica es la misma del gran atraco al final del capítulo. Primero, el taladro: mantenlo en la posición correcta, deja estable el medidor de la derecha y ajusta según sube el de la izquierda, sin dejar que la luz del taladro se ponga roja.",
+        "Después, guía el cable por la puerta sin tocar el propio cable ni las paredes y engancha el anillo dorado al final. Por último, mantén presionados los gatillos y presiona repetidamente el botón para sostener la puerta mientras Nicole perfora e ingresa la combinación. Sal de la práctica cuando termines para completar la misión."
+      ],
+      "dicas": [
+        "También puedes decirle a Nicole que practicarás después y volver antes del atraco. Si fallas en una etapa, se reinicia para que lo intentes de nuevo, y la opción Simplified Mini Games en la configuración facilita el minijuego.",
+        "Abrir la caja fuerte de práctica te da la Kalinga .50 de Gil, una pistola variante, y $1.500 que están adentro."
+      ],
+      "lista": [],
+      "imagens": [
+        "safe-word__safe-word-6.jpg"
+      ]
+    }
+  ],
+  "recompensas": [
+    "$1.500 (dentro de la caja fuerte de práctica)",
+    "1 desbloqueo (Kalinga .50 de Gil)"
+  ],
+  "trofeus": []
+}

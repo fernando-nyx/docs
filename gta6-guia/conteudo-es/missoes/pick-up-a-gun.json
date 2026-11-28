@@ -1,0 +1,35 @@
+{
+  "slug": "pick-up-a-gun",
+  "ordem": 45,
+  "nome": "Pick Up a Gun",
+  "capitulo": 2,
+  "tipo": "opcional",
+  "quem_passa": "Lucia Caminos",
+  "personagem": "Lucia",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Misión opcional corta: ve a la Ammu-Nation de Port Gellhorn y compra un arma o recupera una de las tuyas en el casillero de armas.",
+  "objetivos": [
+    "Toma un arma"
+  ],
+  "passos": [
+    {
+      "titulo": "Toma un arma",
+      "texto": [
+        "Esta misión opcional corta aparece después de Girls' Trip. Entra en la Ammu-Nation de Port Gellhorn y compra un arma o usa el casillero verde de armas para recuperar una que ya tienes.",
+        "Con la Ultimate Edition, también puedes cambiar la variante de algunas de tus armas por una versión única amarilla/dorada."
+      ],
+      "dicas": [
+        "Las misiones opcionales aparecen en el mapa como íconos negros con letras rosas. Necesitas completar 100 misiones opcionales para el 100%, así que hazlas siempre que aparezcan.",
+        "El arma nueva más barata en Gellhorn Outfitters es la Scorpio Nipper .38, por $495, pero recuperar tus armas viejas en el Weapons Locker no cuesta nada."
+      ],
+      "lista": [],
+      "imagens": [
+        "pick-up-a-gun__pick-up-gun-1.jpg",
+        "pick-up-a-gun__pick-up-gun-2.jpg"
+      ]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

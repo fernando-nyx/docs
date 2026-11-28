@@ -1,0 +1,45 @@
+{
+  "slug": "save-for-the-future",
+  "ordem": 26,
+  "nome": "Save for the Future",
+  "capitulo": 1,
+  "tipo": "principal",
+  "quem_passa": "",
+  "personagem": "Jason",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Misión continua que acompaña toda la historia: guardar dinero en Family Savings de BuckMe para alcanzar metas que desbloquean descuentos y límites más altos.",
+  "objetivos": [
+    "Entiende cómo funciona la misión",
+    "Conoce las metas y beneficios de Family Savings"
+  ],
+  "passos": [
+    {
+      "titulo": "Cómo funciona la misión",
+      "texto": [
+        "Save for the Future no tiene marcador en el mapa y dura toda la historia; está en la lista de misiones. Usa la app BuckMe en el teléfono para mover dinero de la cuenta corriente a Family Savings. Cada vez que alcanzas una meta, se desbloquea una nueva después de avanzar más en la historia. No es necesaria para progresar en la historia."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["save-for-the-future__save-for-the-future-1.jpg"]
+    },
+    {
+      "titulo": "Metas y beneficios de Family Savings",
+      "texto": [],
+      "dicas": [
+        "Intenta tener al menos $5.000 en Family Savings antes de empezar Recalibration y Tourist Trap, al final del Capítulo 1, porque pierdes todo el efectivo que lleves a esas misiones."
+      ],
+      "lista": [
+        "Buckin' Broke – $5.000 ahorrados: límite de la cuenta corriente de $15.000, sin beneficio.",
+        "BuckeDry – $10.000 ahorrados: límite de $100.000, 20% de descuento en todos los viajes de RydeMe.",
+        "BuckMe Gold – $100.000 ahorrados: límite de $500.000, 20% de descuento en todas las compras de garaje.",
+        "BuckMe Premium (llamado BuckMe Black en el mensaje del teléfono) – $500.000 ahorrados: límite de $2.000.000, 10% de descuento en todas las pinturas (liveries). Subes a este nivel automáticamente al inicio del Capítulo 4, sin importar tus ahorros.",
+        "Rich as Buck – $1.000.000 ahorrados: límite de $2.000.000, sin beneficio.",
+        "Nivel final – $2.000.000 ahorrados: límite y beneficio todavía desconocidos."
+      ],
+      "imagens": ["save-for-the-future__save-for-the-future-2.jpg"]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

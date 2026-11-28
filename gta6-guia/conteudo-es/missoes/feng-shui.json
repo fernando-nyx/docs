@@ -1,0 +1,61 @@
+{
+  "slug": "feng-shui",
+  "ordem": 12,
+  "nome": "Feng Shui",
+  "capitulo": 1,
+  "tipo": "principal",
+  "quem_passa": "Cal Hampton",
+  "personagem": "Jason",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Jason y Cal arreglan la casa para la llegada de Lucia y pasan la noche jugando dos minijuegos en la consola de Cal.",
+  "objetivos": [
+    "Prepárate para Lucia",
+    "Cambia los muebles de lugar",
+    "Juega Tenebrae Lux",
+    "Juega Street Trash III"
+  ],
+  "passos": [
+    {
+      "titulo": "Prepárate para Lucia",
+      "texto": [
+        "Poco después de Hey Arnold!, Cal manda un mensaje y aparece un marcador de misión en la casa de Jason. La misión empieza en cuanto entras.",
+        "Toma una cerveza del refrigerador y siéntate en el sofá con Cal, que sugiere reacomodar los muebles antes de que vuelva Lucia."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["feng-shui__gta-6-feng-shui-walkthrough-2.jpg", "feng-shui__gta-6-feng-shui-walkthrough-4.jpg"]
+    },
+    {
+      "titulo": "Cambia los muebles de lugar",
+      "texto": [
+        "Ayuda a Cal a reorganizar los muebles de la sala. Después de mover la mesa de centro, puedes decir que así está bien o moverla otra vez. Da igual: Cal la va a empujar de un lado a otro hasta que quede exactamente donde la pusiste la primera vez."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["feng-shui__gta-6-feng-shui-walkthrough-6.jpg"]
+    },
+    {
+      "titulo": "Juega Tenebrae Lux",
+      "texto": [
+        "Cal enciende la consola y pruebas dos minijuegos. El primero es Tenebrae Lux, un juego de exploración en primera persona en blanco y negro. Sigue el camino hacia el faro.",
+        "En el trayecto hay un cobertizo con dos rompecabezas a la izquierda; puedes interactuar o seguir de largo. El objetivo aquí es solo pasar un rato jugando: después de un tiempo, Jason cierra el juego solo."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["feng-shui__gta-6-feng-shui-walkthrough-10.jpg", "feng-shui__gta-6-feng-shui-walkthrough-12.jpg"]
+    },
+    {
+      "titulo": "Juega Street Trash III",
+      "texto": [
+        "Luego viene el shooter con vista cenital Street Trash III. Hay un cronómetro, pero tampoco se puede ganar, así que puedes morir rápido o jugar hasta que termine.",
+        "Jason y Cal disfrutan el resto de la que puede ser su última noche de soltero. A la mañana siguiente, Hamlet Correctional llama para avisar que Lucia será liberada."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["feng-shui__gta-6-feng-shui-walkthrough-16.jpg"]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

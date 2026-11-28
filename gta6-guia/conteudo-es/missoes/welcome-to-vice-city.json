@@ -1,0 +1,83 @@
+{
+  "slug": "welcome-to-vice-city",
+  "ordem": 63,
+  "nome": "Welcome to Vice City",
+  "capitulo": 3,
+  "tipo": "principal",
+  "quem_passa": "",
+  "personagem": "Jason y Lucia",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Recién llegados a Vice City, Jason y Lucia se encuentran con Dre'Quan en el Jack of Hearts, conocen a Boobie Ike y se instalan en el apartamento que él les presta.",
+  "objetivos": [
+    "Ve al Jack of Hearts",
+    "Entra en el Jack of Hearts",
+    "Lánzales dinero a las bailarinas",
+    "Sigue a Dre'Quan",
+    "Ve al apartamento"
+  ],
+  "passos": [
+    {
+      "titulo": "Ve al Jack of Hearts",
+      "texto": [
+        "El Capítulo 3 empieza justo después de Checking Out, con Jason y Lucia entrando en Vice City por la autopista. Tras un tramo corto, Jason llama a Dre'Quan, que lo cita en el Jack of Hearts, el club de striptease de Crosstown donde él dirige un sello discográfico."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "welcome-to-vice-city__welcome-to-vice-5.jpg"
+      ]
+    },
+    {
+      "titulo": "Entra en el Jack of Hearts",
+      "texto": [
+        "El auto se detiene frente al club automáticamente. Habla con el guardia de la puerta y después da la vuelta hasta la entrada del otro lado del edificio, donde Dre'Quan sale a recibirlos. Síguelo por el club hasta que se detenga en la escalera."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "welcome-to-vice-city__welcome-to-vice-3.jpg"
+      ]
+    },
+    {
+      "titulo": "Lánzales dinero a las bailarinas",
+      "texto": [
+        "Dre'Quan te ofrece dinero para lanzarles a las bailarinas. Si aceptas, ve hacia una bailarina, enfócate en ella y lánzale el dinero.",
+        "También puedes rechazarlo: la misión se acorta, ya que Lucia toma el dinero y se va sola mientras Dre'Quan lleva a Jason directo arriba."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "welcome-to-vice-city__welcome-to-vice-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Sigue a Dre'Quan",
+      "texto": [
+        "Después, vuelve con Dre'Quan a la escalera y síguelo para conocer a su jefe, Boobie Ike, que deja que la pareja se quede en su apartamento ahí cerca."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "welcome-to-vice-city__welcome-to-vice-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Ve al apartamento",
+      "texto": [
+        "Al terminar la conversación, vuelve al auto y conduce hasta el apartamento. Estaciona en el lugar techado: tus autos quedan guardados ahí el resto del capítulo. Da la vuelta hasta el frente del edificio (las próximas veces puedes usar la puerta frente a los lugares de estacionamiento), sube al segundo piso y entra por la primera puerta frente a ti para completar la misión."
+      ],
+      "dicas": [
+        "Esta misión desbloquea el trofeo/logro T**s Ass Drug Money, por completar el Capítulo 2. Después, Moses te manda un mensaje: los Pay 'n' Sprays ahora compran y registran autos con rastreador estándar. Por ejemplo, el Ubermacht '85 Sentinel en el que llegaron vale cerca de $1.760."
+      ],
+      "lista": [],
+      "imagens": [
+        "welcome-to-vice-city__welcome-to-vice-4.jpg"
+      ]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": [
+    "T**s Ass Drug Money (trofeo oculto, Bronce / 20G): completar el Capítulo 2"
+  ]
+}

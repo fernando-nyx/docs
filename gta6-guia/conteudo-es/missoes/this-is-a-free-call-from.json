@@ -1,0 +1,94 @@
+{
+  "slug": "this-is-a-free-call-from",
+  "ordem": 92,
+  "nome": "Pick Up Shayna",
+  "capitulo": 3,
+  "tipo": "perdivel",
+  "quem_passa": "Shayna",
+  "personagem": "Lucia",
+  "conta_100": "Sí",
+  "recompensa": "Hasta unos $6.500 en objetos y drogas para vender",
+  "resumo": "Lucia recoge a su amiga Shayna a la salida de la prisión, la lleva a la casa de su novio Raph en Southside y tiene que lidiar con una banda que aparece ahí.",
+  "aviso": "La misión tiene tiempo limitado y desaparece si no recoges a Shayna poco después de que te mande el mensaje.",
+  "objetivos": [
+    "Recoge a Shayna",
+    "Conduce hasta la casa de Raph",
+    "Encárgate de la banda",
+    "Reparte la bolsa"
+  ],
+  "passos": [
+    {
+      "titulo": "Recoge a Shayna",
+      "texto": [
+        "Conduce por Hamlet o cerca de ahí con Lucia y Shayna, una amiga de la prisión a punto de salir libre, le manda un mensaje pidiéndole que la lleve. Ve a la prisión a recogerla."
+      ],
+      "dicas": [
+        "La misión está disponible solo por tiempo limitado: si quieres hacerla, ve en cuanto aparezca marcada en el mapa. Puede surgir en el Capítulo 3 o en el Capítulo 4; si no aparece en el 3, puede aparecer en el 4."
+      ],
+      "lista": [],
+      "imagens": [
+        "this-is-a-free-call-from__shayna-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Conduce hasta la casa de Raph",
+      "texto": [
+        "Lleva a Shayna a la casa de su novio, Raph, en Southside, y entra detrás de ella. Mientras ella discute con él, recorre la casa y toma unos $1.500 en objetos de valor, por ejemplo en la mesa de la cocina y en el cuarto de la derecha.",
+        "Shayna le apunta con un arma a Raph y tienes que elegir qué decir."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "this-is-a-free-call-from__shayna-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Elección: calmarla",
+      "texto": [
+        "Es la mejor elección para empezar."
+      ],
+      "dicas": [],
+      "lista": [
+        "La situación sigue y llega una banda"
+      ],
+      "imagens": []
+    },
+    {
+      "titulo": "Elección: decirle que dispare",
+      "texto": [
+        "Raph muere en el acto."
+      ],
+      "dicas": [],
+      "lista": [
+        "Pierdes la oportunidad de resolverlo hablando"
+      ],
+      "imagens": []
+    },
+    {
+      "titulo": "Encárgate de la banda",
+      "texto": [
+        "Unos pandilleros entran y le disparan a Raph. Puedes convencerlos de irse en paz, dejando drogas que valen unos $1.200, o matar a los tres en el acto."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "this-is-a-free-call-from__shayna-3.jpg"
+      ]
+    },
+    {
+      "titulo": "Reparte la bolsa",
+      "texto": [
+        "Si eliminaste a la banda, Shayna se queda con la mitad de las drogas y te deja la otra mitad, que vale unos $5.000 al venderla: el mayor pago posible. Sal rápido antes de que la policía te vea para completar la misión."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "this-is-a-free-call-from__shayna-4.jpg"
+      ]
+    }
+  ],
+  "recompensas": [
+    "Hasta unos $6.500 en objetos robados y drogas para vender"
+  ],
+  "trofeus": []
+}

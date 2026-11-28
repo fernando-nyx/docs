@@ -1,0 +1,95 @@
+{
+  "slug": "south-leonida-real-estate",
+  "ordem": 91,
+  "nome": "South Leonida Real Estate",
+  "capitulo": 3,
+  "tipo": "principal",
+  "quem_passa": "Mia Caminos",
+  "personagem": "Lucia",
+  "conta_100": "Sí",
+  "recompensa": "$2.000 (pagados días después)",
+  "resumo": "La banda M7 se lleva a Mia; Lucia sigue a los secuestradores, ayuda a Mia a mostrarle propiedades al jefe Terro y enfrenta a Viper para salvarla.",
+  "objetivos": [
+    "Ve a la casa",
+    "Sigue a los secuestradores",
+    "Registra el edificio",
+    "Muéstrale las propiedades a Terro",
+    "Encárgate de Viper",
+    "Salva a Mia"
+  ],
+  "passos": [
+    {
+      "titulo": "Ve a la casa",
+      "texto": [
+        "La misión aparece después de Mami Knows Best, cuando Mia vuelve a buscar a Lucia (puede tardar varios días de juego); empieza por la nota en la puerta de su oficina en Hamlet.",
+        "Mia le pide a Lucia que se vean de nuevo en la casa. Conduce hasta allá desde la oficina, entra a buscarla y vuelve a salir."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "south-leonida-real-estate__south-leonida-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Sigue a los secuestradores",
+      "texto": [
+        "La M7 se lleva a Mia. Súbete a su auto y sigue el vehículo de los secuestradores a distancia: si el marcador sobre él empieza a llenarse de amarillo, estás demasiado cerca. Si los pierdes, no hay problema: Mia llama a Lucia."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "south-leonida-real-estate__south-leonida-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Registra el edificio",
+      "texto": [
+        "El auto se detiene en un callejón bloqueado por una van. Sigue a pie y entra por la puerta del lado sur del callejón."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "south-leonida-real-estate__south-leonida-3.jpg"
+      ]
+    },
+    {
+      "titulo": "Muéstrale las propiedades a Terro",
+      "texto": [
+        "Mia se salva con labia ofreciéndose a encontrar una nueva sede para el jefe de la M7, Terro. Lleva al grupo con cuidado a cada propiedad que ella sugiera y luego sigue a Mia en el recorrido de la última casa hasta el patio."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "south-leonida-real-estate__south-leonida-4.jpg"
+      ]
+    },
+    {
+      "titulo": "Encárgate de Viper",
+      "texto": [
+        "Viper, el teniente de Terro, aparece con su grupo y abre fuego. Solo tienes la pistola inicial, así que toma armas de los enemigos caídos. Limpia el patio y luego el frente de la casa. El pandillero de la izquierda lleva un fusil Kozlov Hind, y hay un kit de trauma en la suite principal si necesitas curarte."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "south-leonida-real-estate__south-leonida-5.jpg"
+      ]
+    },
+    {
+      "titulo": "Salva a Mia",
+      "texto": [
+        "Vuelve corriendo adentro, donde Viper tiene a Mia como rehén. Mientras habla, saca la pistola y dispárale para terminar la misión. Si esperas, Mia reacciona contra Viper y abre una oportunidad para que dispares."
+      ],
+      "dicas": [
+        "La comisión de $2.000 de Mia tarda bastante, pero llega después de muchos días de juego."
+      ],
+      "lista": [],
+      "imagens": [
+        "south-leonida-real-estate__south-leonida-6.jpg"
+      ]
+    }
+  ],
+  "recompensas": [
+    "$2.000 de Mia (enviados muchos días de juego después)"
+  ],
+  "trofeus": []
+}

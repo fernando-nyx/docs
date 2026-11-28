@@ -1,0 +1,98 @@
+{
+  "slug": "hey-arnold",
+  "ordem": 10,
+  "nome": "Hey Arnold!",
+  "capitulo": 1,
+  "tipo": "principal",
+  "quem_passa": "Brian Heder",
+  "personagem": "Jason",
+  "conta_100": "Sí",
+  "recompensa": "+$10.000 (solo si perdonas a Arnold, mucho más adelante)",
+  "resumo": "Jason y Cal van tras Arnold, el intermediario de Brian que desapareció después del enfrentamiento con los Kingfishers, lo persiguen por Maroon Key y deciden su destino.",
+  "objetivos": [
+    "Encuentra a Brian",
+    "Recoge a Cal",
+    "Encuentra a Arnold",
+    "Persigue a Arnold",
+    "Decide el destino de Arnold"
+  ],
+  "passos": [
+    {
+      "titulo": "Encuentra a Brian",
+      "texto": [
+        "Después del enfrentamiento con los Kingfishers, Arnold, intermediario de Brian desde hace años, dejó de contestar las llamadas. Habla con Brian en el bar de la piscina al sur de Key Lento."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["hey-arnold__gta-6-hey-arnold-mission-walkthrough-1.jpg"]
+    },
+    {
+      "titulo": "Recoge a Cal",
+      "texto": [
+        "Lleva la camioneta de Brian hasta la licorería cercana y espera a que Cal suba."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["hey-arnold__gta-6-hey-arnold-mission-walkthrough-6.jpg"]
+    },
+    {
+      "titulo": "Encuentra a Arnold",
+      "texto": [
+        "Aparece un área de búsqueda más al sur, en Maroon Key, que se convierte en un marcador exacto cuando te acercas. Toma la primera carretera a la izquierda y encontrarás a Arnold frente a un pequeño edificio cerca de la estación de radar. El encuentro se tuerce rápido y los secuaces de Arnold abren fuego."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["hey-arnold__gta-6-hey-arnold-mission-walkthrough-9.jpg"]
+    },
+    {
+      "titulo": "Persigue a Arnold",
+      "texto": [
+        "Arnold huye en auto. Ve tras él mientras los secuaces disparan desde motos. Puedes sacar el arma y disparar mientras conduces, usando la cámara lenta para facilitarlo. En el trayecto hay algunas rampas de stunt jump en el puente.",
+        "Cuando termina la persecución en auto, Arnold sigue a pie: corre tras él hasta acorralarlo en el muelle."
+      ],
+      "dicas": [
+        "Los stunt jumps siguen marcados en el mapa incluso después de hacerlos. Filtra el mapa por los íconos de Exploración (la lupa) para verlos todos."
+      ],
+      "lista": [],
+      "imagens": ["hey-arnold__gta-6-hey-arnold-mission-walkthrough-13.jpg"]
+    },
+    {
+      "titulo": "Decide el destino de Arnold",
+      "texto": [
+        "Arnold se rinde en el muelle y tienes que elegir qué hacer con él: matarlo o dejarlo ir."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["hey-arnold__gta-6-hey-arnold-mission-walkthrough-17.jpg"]
+    },
+    {
+      "titulo": "Elección: matar a Arnold",
+      "texto": [
+        "Jason le dispara a Arnold en el muelle.",
+        "Resultado: reputación criminal Hardened."
+      ],
+      "dicas": [],
+      "lista": [
+        "Arnold sale del juego para siempre",
+        "Ninguna otra consecuencia"
+      ],
+      "imagens": []
+    },
+    {
+      "titulo": "Elección: dejar ir a Arnold",
+      "texto": [
+        "Arnold huye nadando y nunca más aparece. Jason le dice a Brian que no va a causar más problemas, y Brian lo acepta.",
+        "Resultado: reputación criminal Restrained."
+      ],
+      "dicas": [],
+      "lista": [
+        "Arnold sale del juego para siempre",
+        "Jason se queda con las manos limpias",
+        "Recompensa: +$10.000, que Brian envía mucho más adelante en un mensaje sobre haber hecho las paces con Arnold"
+      ],
+      "imagens": []
+    }
+  ],
+  "recompensas": ["+$10.000 más adelante en el juego, si dejas ir a Arnold"],
+  "trofeus": []
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "race-against-yago",
+  "ordem": 82,
+  "nome": "Race Against Yago",
+  "capitulo": 3,
+  "tipo": "perdivel",
+  "quem_passa": "Yago",
+  "personagem": "Jason",
+  "conta_100": "Sí",
+  "recompensa": "Premio según la posición (hasta $3.800)",
+  "resumo": "Jason va a una reunión de carreras callejeras en Salton y compite en la Freeway Run contra Yago.",
+  "aviso": "La misión desaparece si el reloj de arena de tiempo limitado llega a cero antes de que vayas a la reunión en Salton.",
+  "objetivos": [
+    "Llega a la reunión de carreras callejeras",
+    "Elige la Freeway Run"
+  ],
+  "passos": [
+    {
+      "titulo": "Llega a la reunión de carreras callejeras",
+      "texto": [
+        "La misión aparece unos días de juego después de Bumper to Bumper, en un mensaje de Yago para Jason, marcada en Vice City con un reloj de arena de tiempo limitado. Está disponible poco tiempo, así que ve a la reunión en Salton en cuanto recibas el mensaje."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "race-against-yago__race-yago-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Elige la Freeway Run",
+      "texto": [
+        "Habla con Santiago y elige la segunda carrera, Freeway Run. Alquila un auto y termina la carrera; el premio depende de la posición y llega a $3.800 por la victoria."
+      ],
+      "dicas": [
+        "Race Against Yago es perdible: si el reloj de arena llega a cero, la misión desaparece. No afecta los trofeos."
+      ],
+      "lista": [],
+      "imagens": [
+        "race-against-yago__race-yago-2.jpg"
+      ]
+    }
+  ],
+  "recompensas": [
+    "Premio según la posición ($3.800 en primer lugar)"
+  ],
+  "trofeus": []
+}

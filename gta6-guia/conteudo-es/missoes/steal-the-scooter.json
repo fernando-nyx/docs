@@ -1,0 +1,65 @@
+{
+  "slug": "steal-the-scooter",
+  "ordem": 9,
+  "nome": "Steal the Scooter",
+  "capitulo": 1,
+  "tipo": "perdivel",
+  "quem_passa": "Shirley",
+  "personagem": "Jason",
+  "conta_100": "No",
+  "recompensa": "",
+  "resumo": "Shirley convence a Jason de robarle el scooter de movilidad a su vecina Peggy y llevarlo hasta su porche.",
+  "aviso": "Misión perdible: desaparece para siempre cuando empiezas Tourist Trap.",
+  "objetivos": [
+    "Habla con Shirley",
+    "Róbale el scooter a Peggy",
+    "Entrégale el scooter a Shirley"
+  ],
+  "passos": [
+    {
+      "titulo": "Habla con Shirley",
+      "texto": [
+        "Más o menos un día después de Get Shirley's Rum, ves a Shirley discutiendo con su vecina Peggy, que anda en un scooter de movilidad. Después Shirley vuelve a llamar a Jason: cree que robarle el scooter a Peggy puede sacarla de la depresión. Acepta ayudar."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "steal-the-scooter__steal-scooter-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Róbale el scooter a Peggy",
+      "texto": [
+        "La casa de Peggy está detrás de la de Shirley, al otro lado del agua. Cruza nadando o rodea por la carretera. El scooter está en la entrada del garaje, junto a la escalera.",
+        "Peggy sale gritando, pero ve tan mal que no reconoce a Jason. Puedes inventar una excusa o simplemente ignorarla e irte manejando."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "steal-the-scooter__steal-scooter-3.jpg"
+      ]
+    },
+    {
+      "titulo": "Entrégale el scooter a Shirley",
+      "texto": [
+        "Vuelve por la carretera hasta la casa de Shirley. Peggy corre detrás de ti, pero se cae a mitad de camino. Shirley abre la puerta del porche: entra con el scooter para terminar la misión."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "steal-the-scooter__steal-scooter-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Cómo desbloquear",
+      "texto": [
+        "Completa Get Shirley's Rum y espera alrededor de un día en el juego hasta que Shirley vuelva a llamar a Jason."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": []
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "find-the-lost-drugs",
+  "ordem": 24,
+  "nome": "Find the Lost Drugs",
+  "capitulo": 1,
+  "tipo": "secundaria",
+  "quem_passa": "Brian Heder, Donnie",
+  "personagem": "Jason",
+  "conta_100": "Sí",
+  "recompensa": "Hasta $3.400 por la venta de los paquetes",
+  "resumo": "Jason rastrea cuatro zonas del pantano en busca de los paquetes de droga perdidos y se los vende a un perista, Brian o Donnie.",
+  "objetivos": [
+    "Entiende cómo funciona",
+    "Rastrea la Recreation Area",
+    "Rastrea las casas quemadas",
+    "Rastrea Pelican Valley",
+    "Rastrea Thorpe Adventures"
+  ],
+  "passos": [
+    {
+      "titulo": "Cómo funciona",
+      "texto": [
+        "Empieza con una llamada después de Down to Earth. Aparecen cuatro zonas de búsqueda en el pantano, cada una con uno a tres paquetes de droga. Los paquetes pitan y tienen una luz amarilla parpadeante. Recógelos todos y véndeselos a un perista (Brian o Donnie), intentando no morir ni perder la bolsa en el camino."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["find-the-lost-drugs__lost-drugs-1.jpg"]
+    },
+    {
+      "titulo": "Rastrea la Recreation Area",
+      "texto": [
+        "La zona más al sur tiene dos paquetes: uno está atorado en un árbol en la playa donde esperan tres enemigos (elimínalos y derriba el paquete a balazos); el otro está en el agua, al final del muelle, en el sur de la zona."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["find-the-lost-drugs__lost-drugs-tree.jpg"]
+    },
+    {
+      "titulo": "Rastrea las casas quemadas",
+      "texto": [
+        "La segunda zona desde el sur tiene tres paquetes: en la orilla sur, frente a la segunda casa quemada (viniendo desde el este); dentro de la casa quemada aislada en la orilla norte; y en la piscina infantil azul con tobogán de agua, en la esquina suroeste."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["find-the-lost-drugs__lost-drugs-burned.jpg"]
+    },
+    {
+      "titulo": "Rastrea Pelican Valley",
+      "texto": [
+        "La tercera zona tiene dos paquetes, muy cerca uno del otro, donde descansa un grupo de caimanes. Dispárales a los caimanes para espantarlos y toma los dos paquetes."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["find-the-lost-drugs__lost-drugs-boar.jpg"]
+    },
+    {
+      "titulo": "Rastrea Thorpe Adventures",
+      "texto": [
+        "En la zona norte, los paquetes ya fueron saqueados. Encuentras uno vacío afuera del cobertizo: entra, elimina a los dos enemigos y toma el Half Brick of Cocaine que sacaron de ahí. Después, deja todas las bolsas en el tráiler de Donnie."
+      ],
+      "dicas": [
+        "Hazlo antes de Clear Skies para ganar más: los paquetes valen $3.400 con Donnie o $2.720 con Brian."
+      ],
+      "lista": [],
+      "imagens": ["find-the-lost-drugs__lost-drugs-area.jpg"]
+    }
+  ],
+  "recompensas": ["$3.400 vendiéndole a Donnie o $2.720 vendiéndole a Brian"],
+  "trofeus": []
+}

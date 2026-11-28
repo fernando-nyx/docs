@@ -1,0 +1,66 @@
+{
+  "slug": "hit-kingpin-bowling",
+  "ordem": 58,
+  "nome": "Hit Kingpin Bowling",
+  "capitulo": 2,
+  "tipo": "opcional",
+  "quem_passa": "Lucia Caminos",
+  "personagem": "Jason y Lucia",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Entra en la bolera controlada por los Kolts con tu pareja, saquea los tres objetos de valor (incluida la caja fuerte) y huye de la policía.",
+  "objetivos": [
+    "Prepárate para el trabajo",
+    "Asalta el complejo",
+    "Escapa del complejo"
+  ],
+  "passos": [
+    {
+      "titulo": "Prepárate para el trabajo",
+      "texto": [
+        "Es uno de los cuatro trabajos marcados después de Coffee Break. El lugar está lleno de miembros de los Kolts, así que llama a tu pareja (mantén presionada la flecha derecha de la cruceta y pide que se reúnan). Lleva cinco Zombix de una tienda de conveniencia, recarga el chaleco en Ammu-Nation y compra bombas adhesivas ahí también: son necesarias para la caja fuerte."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "hit-kingpin-bowling__kingpin-bowling-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Asalta el complejo",
+      "texto": [
+        "Entra en la bolera a tiros. Para el trofeo/logro Let's Go Bowling, saquea los tres objetos de valor:"
+      ],
+      "dicas": [],
+      "lista": [
+        "Luxury Watch: coleccionable en la sala sureste.",
+        "Gutterball Moreland 850: escopeta única en la mesa de billar de la esquina noreste.",
+        "La caja fuerte: en la oficina pequeña de la esquina noreste. Vuélala con una bomba adhesiva."
+      ],
+      "imagens": [
+        "hit-kingpin-bowling__kingpin-bowling-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Escapa del complejo",
+      "texto": [
+        "Sal de la bolera, toma un vehículo y escapa de las dos estrellas de búsqueda. El trofeo se desbloquea justo después de la huida."
+      ],
+      "dicas": [
+        "El trofeo no es perdible. Si te falta algún objeto, la bolera vuelve a tener botín unas semanas después en el tiempo del juego (durante el Capítulo 3): toma lo que faltó y el trofeo igual se desbloquea."
+      ],
+      "lista": [],
+      "imagens": [
+        "hit-kingpin-bowling__kingpin-bowling-3.jpg"
+      ]
+    }
+  ],
+  "recompensas": [
+    "Luxury Watch (coleccionable)",
+    "Escopeta única Gutterball Moreland 850",
+    "Contenido de la caja fuerte"
+  ],
+  "trofeus": [
+    "Let's Go Bowling: saquea los tres objetos de valor de la bolera"
+  ]
+}

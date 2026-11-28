@@ -1,0 +1,109 @@
+{
+  "slug": "meet-the-heders",
+  "ordem": 65,
+  "nome": "Meet the Heders",
+  "capitulo": 3,
+  "tipo": "principal",
+  "quem_passa": "Brian Heder",
+  "personagem": "Jason y Lucia",
+  "conta_100": "Sí",
+  "recompensa": "1 desbloqueo",
+  "resumo": "Después de una cena con Brian y Lori Heder, Lucia roba un auto de un contenedor en los muelles, persigue a la pandilla que se lo lleva y lo entrega en un depósito.",
+  "objetivos": [
+    "Cena en el bar de la azotea",
+    "Habla con Brian",
+    "Lleva la camioneta a los muelles",
+    "Encuentra el contenedor SCOOP",
+    "Persigue el contenedor",
+    "Despista a la policía y llega al depósito"
+  ],
+  "passos": [
+    {
+      "titulo": "Cena en el bar de la azotea",
+      "texto": [
+        "Cuando Lucia esté lista, conduce hasta el restaurante en el lado este de Vice City y toma el ascensor hasta Brian y Lori en el bar. Puedes tomar dos bebidas de la barra y darle una a Lucia antes de seguir a todos hasta la mesa.",
+        "Antes de salir, Jason puede apurar a Lucia, pero insistir demasiado perjudica la relación entre los dos."
+      ],
+      "dicas": [
+        "Cuando llegue el mesero, pide el Surf and Turf que quiere Lucia para ganar un pequeño bono de relación."
+      ],
+      "lista": [],
+      "imagens": [
+        "meet-the-heders__meet-heders-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Habla con Brian",
+      "texto": [
+        "Después de que las mujeres se levantan de la mesa, únete a Brian en el barandal; puedes aceptar o rechazar el puro. Cuando aparezca la opción, cambia a Lucia."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "meet-the-heders__meet-heders-6.jpg"
+      ]
+    },
+    {
+      "titulo": "Lleva la camioneta a los muelles",
+      "texto": [
+        "Con Lucia, cruza el puente y encuentra la camioneta blanca en el estacionamiento de la derecha. Al abrir las puertas traseras, Lucia queda disfrazada y al volante. Conduce hacia el sur hasta el portón de los muelles, espera a que te den paso y estaciona."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "meet-the-heders__meet-heders-5.jpg"
+      ]
+    },
+    {
+      "titulo": "Encuentra el contenedor SCOOP",
+      "texto": [
+        "Busca los contenedores amarillos con la marca SCOOP. El correcto está en lo alto de la pila del medio. Corta el candado con la nueva herramienta de corte (cut-off tool), manteniendo la barra móvil dentro de la sección marcada para cortar más rápido."
+      ],
+      "dicas": [
+        "Los otros contenedores SCOOP también se pueden abrir: el primero tiene un puro y $600 en cajitas."
+      ],
+      "lista": [],
+      "imagens": [
+        "meet-the-heders__meet-heders-3.jpg"
+      ]
+    },
+    {
+      "titulo": "Persigue el contenedor",
+      "texto": [
+        "Una pandilla se lleva el contenedor en un remolque. Súbete a una de las motos cercanas, alcanza el camión esquivando los disparos que vienen de atrás y salta al remolque cuando estés cerca. Entra en el auto y mantén presionado el botón hasta que salga destrozando todo en reversa."
+      ],
+      "dicas": [
+        "Si pierdes el camión, termina en un complejo de los Guardia Brothers en Salton. Todavía puedes recuperar el auto ahí, pero espera mucha resistencia."
+      ],
+      "lista": [],
+      "imagens": [
+        "meet-the-heders__meet-heders-4.jpg"
+      ]
+    },
+    {
+      "titulo": "Despista a la policía y llega al depósito",
+      "texto": [
+        "El auto es muy rápido: quédate en la autopista y evita choques hasta que la policía se rinda. Después conduce hasta el depósito en la esquina noroeste de la ciudad y entra. A partir de aquí, Jason y Lucia se quedan con la herramienta de corte. También es la primera vez que la historia presenta el nitro en los autos (puedes instalarlo antes manualmente, pero es caro); mantén presionado el stick izquierdo (L3) mientras conduces para activarlo."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "meet-the-heders__meet-heders-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Cómo desbloquearla",
+      "texto": [
+        "Completa Dealer's Choice y deja que Cal examine el disco duro en el apartamento de Bayside. Uno o dos días después Brian se pone en contacto; empieza la misión desde la bolsa de ropa en la habitación."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": []
+    }
+  ],
+  "recompensas": [
+    "Herramienta de corte (cut-off tool) para Jason y Lucia",
+    "1 desbloqueo"
+  ],
+  "trofeus": []
+}

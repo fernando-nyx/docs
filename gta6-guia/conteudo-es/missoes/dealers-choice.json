@@ -1,0 +1,115 @@
+{
+  "slug": "dealers-choice",
+  "ordem": 64,
+  "nome": "Dealer's Choice",
+  "capitulo": 3,
+  "tipo": "principal",
+  "quem_passa": "Dre'Quan Priest",
+  "personagem": "Jason",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Para pagarle a Boobie el favor del apartamento, Jason acompaña a Dre'Quan en una entrega de drogas y elige si lleva producto puro o adulterado.",
+  "objetivos": [
+    "Encuentra a Dre'Quan en el estudio",
+    "Conduce hasta el punto de recogida",
+    "Elige qué producto llevar",
+    "Haz la negociación",
+    "Resuelve el enfrentamiento",
+    "Lleva a Dre'Quan a Southside"
+  ],
+  "passos": [
+    {
+      "titulo": "Encuentra a Dre'Quan en el estudio",
+      "texto": [
+        "Vuelve al Jack of Hearts. Sube la escalera, cruza la puerta de arriba hasta el estudio y entra en la cabina de grabación donde espera Dre'Quan. Espera a que termine de grabar; cuando te pregunte qué coro prefieres, responde lo que quieras (si te saltas la sesión pidiendo ver a Boobie, pierdes esa elección). Después síguelo hasta Boobie, que le avisa a Jason que el apartamento viene con un favor."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "dealers-choice__dealers-choice-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Conduce hasta el punto de recogida",
+      "texto": [
+        "Sube al auto de Dre'Quan y conduce hasta un apartamento cercano. Síguelo hasta la habitación del segundo piso, donde habla con Tyrone, el traficante; puedes interrumpir si no quieres esperar."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "dealers-choice__dealers-choice-0.jpg"
+      ]
+    },
+    {
+      "titulo": "Elige qué producto llevar",
+      "texto": [
+        "¿Producto adulterado (Cut) o puro (Pure)? Mira las dos opciones abajo."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "dealers-choice__dealers-choice-6.jpg"
+      ]
+    },
+    {
+      "titulo": "Elección: adulterado (Cut)",
+      "texto": [
+        "Tyrone da a entender que se puede ganar un poco más con el producto adulterado, pero los compradores se dan cuenta y sacan las armas. Enfoca al comprador para responder: ofrécelo a mitad de precio para resolverlo en paz, o elige Take It or Leave It (la opción por defecto si tardas) y empieza un tiroteo. Solo afecta a esta misión."
+      ],
+      "dicas": [],
+      "lista": [
+        "Reacciones diferentes durante la negociación"
+      ],
+      "imagens": []
+    },
+    {
+      "titulo": "Elección: puro (Pure)",
+      "texto": [
+        "Los compradores lo prueban y pagan sin problema. Solo afecta a esta misión.",
+        "Sigue a Dre'Quan de vuelta al auto; hace un desvío y, en el parque grande, tienes un tutorial rápido de devolverles un balón de fútbol americano a unos niños."
+      ],
+      "dicas": [],
+      "lista": [
+        "Negociación tranquila"
+      ],
+      "imagens": []
+    },
+    {
+      "titulo": "Haz la negociación",
+      "texto": [
+        "Conduce hasta el lugar de la negociación, un poco al sur, cerca del Jack of Hearts. Sigue a Dre'Quan hasta el grupo junto a los autos y entrega la bolsa cuando aparezca la opción. El comprador tarda en revisar el producto; puedes pedirle que vaya más rápido. Al final, recupera la mochila con el dinero: resolver todo en paz da un bono de reputación Professional."
+      ],
+      "dicas": [
+        "Si la negociación con el producto adulterado termina en tiroteo, toma primero la bolsa de dinero de la parte trasera del auto (hay un rifle FRA en el maletero) y huye rápido: si tardas, llega la policía con dos estrellas. Si tomaste el dinero, cobras igual después."
+      ],
+      "lista": [],
+      "imagens": [
+        "dealers-choice__dealers-choice-4.jpg"
+      ]
+    },
+    {
+      "titulo": "Resuelve el enfrentamiento",
+      "texto": [
+        "De regreso, un hombre los detiene e insiste en que la bolsa es suya. Ataca digas lo que digas, así que noquéalo cuerpo a cuerpo y sube al auto."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "dealers-choice__dealers-choice-3.jpg"
+      ]
+    },
+    {
+      "titulo": "Lleva a Dre'Quan a Southside",
+      "texto": [
+        "Lleva a Dre'Quan a una tienda en Southside. A mitad de camino, una escena toma el control: en el apartamento, Cal llega e intenta desbloquear el disco duro sin éxito, pero comenta que Brian tenía un contacto muy hábil en Vice City que puede ayudar."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "dealers-choice__dealers-choice-2.jpg"
+      ]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "clean-up-after-donnie",
+  "ordem": 20,
+  "nome": "Clean Up After Donnie",
+  "capitulo": 1,
+  "tipo": "principal",
+  "quem_passa": "Donnie",
+  "personagem": "Jason",
+  "conta_100": "Sí",
+  "recompensa": "$600 (llega por el buzón)",
+  "resumo": "Jason rastrea en el pantano un paquete perdido en la entrega fallida de Donnie, recupera la cocaína de manos de los Kingfishers y la lleva al tráiler de Donnie.",
+  "objetivos": [
+    "Busca el paquete en la zona",
+    "Examina el paquete",
+    "Busca la cocaína en la choza",
+    "Entrega la cocaína en el tráiler de Donnie"
+  ],
+  "passos": [
+    {
+      "titulo": "Busca el paquete en la zona",
+      "texto": [
+        "La mañana siguiente a Coming Home, Donnie llama a Jason. Uno de los paquetes de la entrega que salió mal está emitiendo señal cerca de un punto de pesca en el pantano al suroeste de Hamlet. Ve al área de búsqueda y pregúntale al pescador del muelle; te señala el paquete en la orilla, debajo de un techo."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["clean-up-after-donnie__clean-up-after-donnie-search.jpg"]
+    },
+    {
+      "titulo": "Examina el paquete",
+      "texto": [
+        "Inspecciona el paquete junto al pescador. Lo abrieron, y el pescador cuenta que una pandilla se llevó el contenido a una choza río abajo."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["clean-up-after-donnie__clean-up-after-donnie-examine.jpg"]
+    },
+    {
+      "titulo": "Busca la cocaína en la choza",
+      "texto": [
+        "La choza está marcada un poco más al sur en el mapa. Toma el bote que está junto al paquete y sigue el marcador: tres Kingfishers vigilan el lugar. Elimínalos, abre la puerta de la choza y toma la cocaína."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["clean-up-after-donnie__clean-up-after-donnie-shack.jpg"]
+    },
+    {
+      "titulo": "Entrega la cocaína en el tráiler de Donnie",
+      "texto": [
+        "El tráiler de Donnie aparece con un ícono verde de perista en Key Lento. Ve en bote hasta allá y deja la bolsa en el contenedor. La recompensa de $600 llega después al buzón de la casa de Jason."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["clean-up-after-donnie__clean-up-after-donnie-deliver.jpg"]
+    }
+  ],
+  "recompensas": ["$600 en el buzón de la casa de Jason"],
+  "trofeus": []
+}

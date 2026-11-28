@@ -1,0 +1,44 @@
+{
+  "slug": "heist-planning",
+  "ordem": 85,
+  "nome": "Heist Planning",
+  "capitulo": 3,
+  "tipo": "principal",
+  "quem_passa": "",
+  "personagem": "",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "No es una misión jugable: es la entrada que registra tu progreso en las misiones de preparación para The Cartel Heist.",
+  "objetivos": [
+    "Entiende el Heist Planning",
+    "Completa la preparación"
+  ],
+  "passos": [
+    {
+      "titulo": "Qué es el Heist Planning",
+      "texto": [
+        "Heist Planning no tiene objetivos propios: es una entrada en la lista de misiones que registra tu progreso hacia The Cartel Heist. La tarjeta en el juego solo dice \"Complete prep work\" y explica que Raul está armando un equipo para robar el Sinfrontera National Bank y que tienes que seguir su plan y prepararte."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "heist-planning__safe-word-6.jpg"
+      ]
+    },
+    {
+      "titulo": "Completa la preparación",
+      "texto": [
+        "Aparece después de Sinfrontera National Bank y Security Expert y se queda en la lista mientras haces las misiones de preparación del atraco: Company Property, Safe Word, The Missing Link y Hidden Charges. Con toda la preparación hecha, Raul se pone en contacto para empezar The Cartel Heist."
+      ],
+      "dicas": [
+        "No hay nada que hacer en el Heist Planning en sí: juega las misiones de preparación a medida que aparecen en el mapa y se completa por el camino."
+      ],
+      "lista": [],
+      "imagens": [
+        "heist-planning__credit-check-1.jpg"
+      ]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

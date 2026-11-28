@@ -1,0 +1,96 @@
+{
+  "slug": "bricked-up",
+  "ordem": 94,
+  "nome": "Bricked Up",
+  "capitulo": 3,
+  "tipo": "principal",
+  "quem_passa": "Boobie Ike",
+  "personagem": "Jason y Lucia",
+  "conta_100": "Sí",
+  "recompensa": "$3.500 (solo si tomas los ladrillos de Boobie)",
+  "resumo": "Boobie manda a Jason y Lucia a buscar ladrillos de cocaína con la banda San4San, pero el capitán Méndez y sus policías corruptos irrumpen en el edificio y los dos tienen que huir.",
+  "objetivos": [
+    "De vuelta al departamento",
+    "Ve a los Venture Apartments",
+    "Pregunta por Raymond",
+    "Escapa de la redada",
+    "Sal por la ventana",
+    "Pierde a la policía"
+  ],
+  "passos": [
+    {
+      "titulo": "De vuelta al departamento",
+      "texto": [
+        "Con Hidden Charges y las demás misiones principales restantes del Capítulo 3 hechas, Boobie se pone en contacto y lo encuentras durmiendo en el departamento de Jason y Lucia en Bayside. Mientras vivan ahí, trabajan para él, y los manda a buscar unos ladrillos de cocaína que la banda San4San le debe."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "bricked-up__bricked-up-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Ve a los Venture Apartments",
+      "texto": [
+        "Conduce hasta los Venture Apartments, en Rockridge. Lucia sugiere estacionar fuera de la vista: deja el auto fuera del área roja del mapa, o lo confiscan durante la misión. Ve a pie hasta la entrada del frente."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "bricked-up__bricked-up-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Pregunta por Raymond",
+      "texto": [
+        "En el vestíbulo, gira a la derecha y habla con el hombre cerca del ascensor. Arriba, sigue por el pasillo y toca la puerta roja con la mirilla en el centro."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "bricked-up__bricked-up-3.jpg"
+      ]
+    },
+    {
+      "titulo": "Escapa de la redada",
+      "texto": [
+        "El capitán Méndez y sus policías corruptos irrumpen en el edificio, y tienes que salir peleando solo con las pistolas, así que toma las armas largas que suelten los policías. Antes de salir de la primera sala, toma la bolsa roja cerca de la punta de la mesa: son los ladrillos de Boobie. Vuelve por el pasillo hacia los ascensores, atento a las puertas laterales y a la sala grande antes de ellos, y baja por la escalera al final del pasillo o por el ascensor; si se detiene, presiona repetidamente el botón para forzar las puertas."
+      ],
+      "dicas": [
+        "Tomar la bolsa roja da bono de Professional y $3.500 de Boobie al final. En el tercer piso, que está a oscuras, un arma de la policía con linterna facilita mucho ver a los enemigos."
+      ],
+      "lista": [],
+      "imagens": [
+        "bricked-up__bricked-up-4.jpg"
+      ]
+    },
+    {
+      "titulo": "Sal por la ventana",
+      "texto": [
+        "Baja peleando por el tercer y el segundo piso. Al final del último pasillo, Raymond señala el departamento a su izquierda. Lucia sale por la ventana: ayúdala a bajar, luego, con Lucia, corre al estacionamiento al sur, toma un auto y vuelve debajo de la ventana para recoger a Jason."
+      ],
+      "dicas": [
+        "No abandones a tu compañero, porque eso perjudica la relación. Para una huida más difícil, sube a la azotea: ahí aterriza un helicóptero de la policía y, con buen timing, puedes robarlo. Lleva chaleco y Adrenaline; no hay recompensa extra por hacerlo."
+      ],
+      "lista": [],
+      "imagens": [
+        "bricked-up__bricked-up-5.jpg"
+      ]
+    },
+    {
+      "titulo": "Pierde a la policía",
+      "texto": [
+        "Un helicóptero de la policía te sigue desde el principio, así que tarda: aléjate lo más posible del edificio y cuidado con las barricadas. Cuando estés libre, conduce hasta el Jack of Hearts, donde Boobie espera en el auto al frente. En el camino, mantente fuera del área de búsqueda de la policía; puedes cambiar de auto si quieres."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "bricked-up__bricked-up-6.jpg"
+      ]
+    }
+  ],
+  "recompensas": [
+    "$3.500 (solo si te llevas los ladrillos de Boobie en la huida)"
+  ],
+  "trofeus": []
+}

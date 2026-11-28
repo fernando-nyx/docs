@@ -1,0 +1,69 @@
+{
+  "slug": "catch-a-bigger-fish",
+  "ordem": 18,
+  "nome": "Catch a Bigger Fish",
+  "capitulo": 1,
+  "tipo": "secundaria",
+  "quem_passa": "Cal Hampton",
+  "personagem": "Jason",
+  "conta_100": "Sí",
+  "recompensa": "1 desbloqueo",
+  "resumo": "Cal reta a Jason a pescar en Gambit Bay un stoplight parrotfish más grande que el suyo, de más de 2 lbs.",
+  "objetivos": [
+    "Acepta el reto de Cal",
+    "Consigue un bote",
+    "Ancla y pesca",
+    "Envíale la pesca a Cal"
+  ],
+  "passos": [
+    {
+      "titulo": "Acepta el reto de Cal",
+      "texto": [
+        "Después de terminar Feng Shui, Cal manda un mensaje retando a Jason a superar su pesca: un stoplight parrotfish de más de 2 lbs, pescado en un punto marcado en Gambit Bay, Mariana County."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["catch-a-bigger-fish__big-fish-1.jpg"]
+    },
+    {
+      "titulo": "Consigue un bote",
+      "texto": [
+        "Necesitas un bote para llegar al punto de pesca. En el Capítulo 1 puedes usar el que está amarrado en la casa de Jason; después ya no está disponible, así que toma cualquier bote que encuentres. El muelle junto al Rusty Anchor suele tener algunos botes de pesca para tomar prestados."
+      ],
+      "dicas": [
+        "El reto sigue activo después del Capítulo 1, así que puedes volver y hacerlo más tarde si te lo saltaste."
+      ],
+      "lista": [],
+      "imagens": []
+    },
+    {
+      "titulo": "Ancla y pesca",
+      "texto": [
+        "Navega hasta el punto marcado, abre el menú del vehículo y elige Anchor para que el bote se quede quieto. Selecciona la caña de pescar en el espacio inferior derecho de la rueda de armas; el señuelo predeterminado Small Saltwater Lure basta. Lanza, espera a que el pez muerda y recoge el sedal."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": []
+    },
+    {
+      "titulo": "Envíale la pesca a Cal",
+      "texto": [
+        "Sigue pescando hasta enganchar un stoplight parrotfish de más de 2 lbs y envíaselo a Cal para demostrar que ganaste y completar la misión."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["catch-a-bigger-fish__big-fish-2.jpg"]
+    },
+    {
+      "titulo": "Cómo desbloquear",
+      "texto": [
+        "Completa Feng Shui en el Capítulo 1. Después de eso, Cal le manda un mensaje a Jason retándolo a un torneo de pesca en Gambit Bay."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": []
+    }
+  ],
+  "recompensas": ["1 desbloqueo"],
+  "trofeus": []
+}

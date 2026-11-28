@@ -1,0 +1,54 @@
+{
+  "slug": "just-a-scratch",
+  "ordem": 7,
+  "nome": "Just a Scratch",
+  "capitulo": 1,
+  "tipo": "principal",
+  "quem_passa": "Jason Duval",
+  "personagem": "Jason",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Jason lleva su Ganado '70 a Coastal Auto Care para arreglar el motor y repintarlo, en una misión corta que presenta los talleres Pay 'n' Spray.",
+  "objetivos": [
+    "Conduce hasta Coastal Auto Care",
+    "Habla con Joey",
+    "Arregla el motor y repinta el auto"
+  ],
+  "passos": [
+    {
+      "titulo": "Conduce hasta Coastal Auto Care",
+      "texto": [
+        "El auto de Jason necesita unas reparaciones. Toma su vehículo personal, el Ganado '70 estacionado en casa, y llévalo al marcador en Coastal Auto Care.",
+        "Si ya destruiste el Ganado, haz un guardado manual y cárgalo desde el menú de pausa: vuelves a casa con el auto estacionado enfrente."
+      ],
+      "dicas": [
+        "Esto también es un detalle para Lucia: la nota del mapa dice que le va a gustar encontrar el auto arreglado cuando salga."
+      ],
+      "lista": [],
+      "imagens": ["just-a-scratch__scratch-drive-.jpg"]
+    },
+    {
+      "titulo": "Habla con Joey",
+      "texto": [
+        "Habla con Joey, que está afuera del taller, y luego entra con el auto."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["just-a-scratch__scratch-talk-.jpg"]
+    },
+    {
+      "titulo": "Arregla el motor y repinta el auto",
+      "texto": [
+        "Elige Full Engine para la reparación gratuita y luego ve a Cosmetics > Respray y elige cualquier color.",
+        "Ultimate Edition: todavía en el taller, abre Pro Builds > Full Kits y elige Retro Build – Ultimate Edition, gratis para quien tiene la Ultimate Edition (el Retro Build normal es de pago). Es opcional y, como el Ganado se reemplaza más adelante, vale solo como bonus del Capítulo 1."
+      ],
+      "dicas": [
+        "Vas a usar este mismo auto el resto del Capítulo 1. Puedes volver y comprar mejoras, pero el Ganado termina siendo reemplazado y las mejoras se pierden. Registrar un nuevo vehículo personal solo se desbloquea en el Capítulo 2."
+      ],
+      "lista": [],
+      "imagens": ["just-a-scratch__scratch-respray-.jpg"]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "sinfrontera-national-bank",
+  "ordem": 83,
+  "nome": "Sinfrontera National Bank",
+  "capitulo": 3,
+  "tipo": "principal",
+  "quem_passa": "Raul Bautista",
+  "personagem": "Jason y Lucia",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Jason y Lucia exploran el Sinfrontera National Bank, donde el cártel La Polilla Negra lava dinero, y toman nota de la seguridad del lugar.",
+  "objetivos": [
+    "Ve al banco",
+    "Espera con Jason",
+    "Identifica la seguridad",
+    "Reúnete con Raul y Andrea"
+  ],
+  "passos": [
+    {
+      "titulo": "Ve al banco",
+      "texto": [
+        "Después de Credit Check, Raul los cita en el Sinfrontera National Bank, en Tequesta, donde el cártel La Polilla Negra lava su dinero. Sube la escalinata principal y entra por la puerta del frente."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "sinfrontera-national-bank__snb-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Espera con Jason",
+      "texto": [
+        "Aquí controlas a Lucia. Quédate con Jason, ve a la mesa cercana e interactúa con ella para que los dos se apoyen y se mezclen con los clientes.",
+        "No vayas hacia los ascensores ni a otras áreas restringidas, o un guardia te detendrá para interrogarte."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "sinfrontera-national-bank__snb-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Identifica la seguridad",
+      "texto": [
+        "Activa el Focus para resaltar los puntos de interés y mantén presionado el botón de inspeccionar en cada uno: las cámaras sobre el mostrador, el hombre de traje rosa justo detrás de Jason, los dos guardias junto a los ascensores y el panel de seguridad entre los dos ascensores."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "sinfrontera-national-bank__snb-3.jpg"
+      ]
+    },
+    {
+      "titulo": "Reúnete con Raul y Andrea",
+      "texto": [
+        "Con todo revisado, Raul los llama arriba. Únete a él y a Andrea y siéntate en la silla para terminar la misión. El siguiente paso es encontrar a Nicole Park, la especialista en seguridad del banco."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "sinfrontera-national-bank__snb-4.jpg"
+      ]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

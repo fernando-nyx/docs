@@ -1,0 +1,98 @@
+{
+  "slug": "credit-check",
+  "ordem": 80,
+  "nome": "Credit Check",
+  "capitulo": 3,
+  "tipo": "principal",
+  "quem_passa": "Raul Bautista",
+  "personagem": "Jason y Lucia",
+  "conta_100": "Sí",
+  "recompensa": "$6.000 + 2 desbloqueos",
+  "resumo": "Prueba de Raul: Jason y Lucia atracan tres sucursales de Fleeca robando billetes marcados, huyen de la policía y vuelven al departamento de Bayside.",
+  "objetivos": [
+    "Conoce al equipo",
+    "Atraca el Fleeca de Washington Beach",
+    "Atraca el segundo banco",
+    "Atraca el último banco",
+    "Huye y reagrúpate",
+    "Abre la puerta"
+  ],
+  "passos": [
+    {
+      "titulo": "Conoce al equipo",
+      "texto": [
+        "Raul los llama para conocer al equipo: ve con Jason y Lucia al marcador cerca del taller Vice Vinyl y usa el intercomunicador.",
+        "Después de hablar con Raul, sube con Andrea y elige uno de los dos pares de máscaras de la mesa. Luego habla con Karim al otro lado de la sala y toma el Dye Pack Jammer de la mesa; a partir de ahí puedes robar billetes marcados de bancos y tiendas Payday Loans. Toma bombas adhesivas de la mesa junto a Karim si las necesitas."
+      ],
+      "dicas": [
+        "Raul está probando si trabajan con profesionalismo: evita matar civiles y no pierdas el tiempo, o una respuesta policial grande puede hacer que cancele el trabajo."
+      ],
+      "lista": [],
+      "imagens": [
+        "credit-check__credit-check-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Atraca el Fleeca de Washington Beach",
+      "texto": [
+        "Sal del edificio, donde Felipe dejó un auto listo, y conduce hasta el Fleeca de Washington Beach. Equípate la máscara desde el inventario antes de entrar. Amenaza primero a los guardias de seguridad, luego vacía los cuatro cajones de dinero marcados detrás del mostrador y vete."
+      ],
+      "dicas": [
+        "Si un guardia saca el arma, quítasela de la mano o dispárale a la rodilla en lugar de matarlo, para proteger el perfil Professional."
+      ],
+      "lista": [],
+      "imagens": [
+        "credit-check__credit-check-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Atraca el segundo banco",
+      "texto": [
+        "Karim marca la siguiente sucursal de Fleeca; mantente lejos de la zona de búsqueda policial alrededor del primer banco. Aquí el juego te enseña a mandar a tu compañero a esperar en el auto para una huida rápida. Entra solo con máscara, abre la puerta trasera (Snap Gun o a la fuerza, la alarma está apagada), amenaza al cajero para conseguir el código de la caja fuerte y saquea el cajón. Vuela la puerta interior, luego abre la cajita fuerte con el código u otra carga y vuelve corriendo al auto."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "credit-check__credit-check-4.jpg"
+      ]
+    },
+    {
+      "titulo": "Atraca el último banco",
+      "texto": [
+        "La última y más grande sucursal está más al sur. Estaciona de frente a la calle para salir limpio y vuelve a ponerte la máscara. Si la bolsa de un personaje está llena, cambia al otro: saquear con una sola bolsa es más rápido. Amenaza de inmediato a los varios guardias y toma los billetes marcados de los cuatro cajones."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "credit-check__credit-check-5.jpg"
+      ]
+    },
+    {
+      "titulo": "Huye y reagrúpate",
+      "texto": [
+        "Suena la alarma y la seguridad sale de atrás. Ábrete paso a balazos; olvídate de la caja fuerte, la policía ya viene en camino. Sepárate de tu compañero para dividir a la policía, piérdela y vuelve al departamento de Bayside."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "credit-check__credit-check-6.jpg"
+      ]
+    },
+    {
+      "titulo": "Abre la puerta",
+      "texto": [
+        "Después de una escena corta, abre la puerta para terminar. Conoces a un personaje nuevo que se encarga del dinero que acabas de robar."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "credit-check__credit-check-7.jpg"
+      ]
+    }
+  ],
+  "recompensas": [
+    "$6.000",
+    "2 desbloqueos (incluido el Dye Pack Jammer)"
+  ],
+  "trofeus": []
+}

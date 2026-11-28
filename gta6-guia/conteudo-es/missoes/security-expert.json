@@ -1,0 +1,69 @@
+{
+  "slug": "security-expert",
+  "ordem": 84,
+  "nome": "Security Expert",
+  "capitulo": 3,
+  "tipo": "principal",
+  "quem_passa": "Raul Bautista",
+  "personagem": "Jason y Lucia",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Jason y Lucia entran a escondidas a una casa en Waning Sands, secuestran a la especialista en seguridad Nicole Park y la llevan a la sala de planificación.",
+  "objetivos": [
+    "Conduce hasta Waning Sands",
+    "Entra a escondidas a la casa",
+    "Saca a Nicole cargándola",
+    "Llévala a la sala de planificación"
+  ],
+  "passos": [
+    {
+      "titulo": "Conduce hasta Waning Sands",
+      "texto": [
+        "La misión empieza en cuanto termina Sinfrontera National Bank y te lleva a Waning Sands tras Nicole Park. Sigue hacia el sur por el barrio hasta la casa marcada, pasa despacio frente a ella, como pide Jason, y estaciona cerca."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "security-expert__security-expert-4.jpg"
+      ]
+    },
+    {
+      "titulo": "Entra a escondidas a la casa",
+      "texto": [
+        "Ve a pie hasta la casa detrás de Jason, que te muestra el camino por atrás. Espera a que el guardia salga por la puerta trasera y se aleje, y entra mientras Jason vigila. Cruza el pasillo hasta los dormitorios y abre la puerta cerrada del cuarto de la esquina noreste."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "security-expert__security-expert-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Saca a Nicole cargándola",
+      "texto": [
+        "Después de la escena, Nicole está inconsciente: cárgala en brazos. Sigue a Jason por la puerta trasera y por el costado de la casa hasta el frente, abre el maletero del auto y métela adentro."
+      ],
+      "dicas": [
+        "También puedes entrar a lo bruto: dos guardias vigilan el frente, otro está atrás y al menos uno más llega en auto, y el tiroteo atrae a la policía. De cualquier forma, toma el reloj coleccionable del cuarto antes de llevarte a Nicole y sal en un auto con espacio para tres.",
+        "Mantente pegado a Jason mientras cargas a Nicole y los guardias no los van a notar."
+      ],
+      "lista": [],
+      "imagens": [
+        "security-expert__security-expert-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Llévala a la sala de planificación",
+      "texto": [
+        "Sal rápido de la zona antes de que los guardias reaccionen y conduce hasta la sala de planificación en Stockyard para completar la misión. Ahí, Raul le dice a Nicole que sabe que ha estado robándole a La Polilla Negra, y ella acepta unirse al equipo."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "security-expert__security-expert-3.jpg"
+      ]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

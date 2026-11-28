@@ -1,0 +1,93 @@
+{
+  "slug": "girls-trip",
+  "ordem": 44,
+  "nome": "Girls' Trip",
+  "capitulo": 2,
+  "tipo": "principal",
+  "quem_passa": "Vicki",
+  "personagem": "Lucia",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "En busca de analgésicos para Jason, Lucia se une a Vicki, pasa por el Delights y persigue al traficante Dunk, que está en problemas con la pandilla Kolts.",
+  "objetivos": [
+    "Pregunta por el motel",
+    "Confronta a Vicki",
+    "Ve al Delights",
+    "Encuentra a Dunk",
+    "Arregla las cosas con los Kolts en el autolavado",
+    "Lleva a Dunk a casa"
+  ],
+  "passos": [
+    {
+      "titulo": "Pregunta por el motel",
+      "texto": [
+        "Después de Overnight Charges y Just Moved In, aparece un área de búsqueda en el Starlet Motel. Habla con Zach, que anda espiando por las ventanas entre tu habitación y la recepción: te manda a buscar a Vicki en la Habitación 10. Toca la puerta y paga $50 por unas pastillas."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "girls-trip__girls-trip-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Confronta a Vicki",
+      "texto": [
+        "Llévale las pastillas a Jason, que se da cuenta de que son solo Zombix comunes, de farmacia. Vuelve a la Habitación 10 para confrontar a Vicki. Lucia la calma y Vicki acepta ayudar a conseguir analgésicos de verdad con un conocido."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "girls-trip__girls-trip-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Ve al Delights",
+      "texto": [
+        "Conduce el auto de Vicki hasta Port Gellhorn, al oeste del motel, y detente en el club de striptease Delights, donde ella trabaja. Síguela adentro para conocer a su jefe, Frankie Delight, que le entrega el pago, y vuelve al auto."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "girls-trip__girls-trip-3.jpg",
+        "girls-trip__girls-trip-frankie.jpg"
+      ]
+    },
+    {
+      "titulo": "Encuentra a Dunk",
+      "texto": [
+        "Dunk, el proveedor de Vicki, debería tener analgésicos, pero no está en el tráiler. Prueba en el astillero, donde sus amigos dicen que fue a vender al autolavado."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "girls-trip__girls-trip-4.jpg"
+      ]
+    },
+    {
+      "titulo": "Arregla las cosas con los Kolts en el autolavado",
+      "texto": [
+        "En el autolavado, Dunk está en problemas con la pandilla Kolts y huye por la cortina metálica, dejándote a ti para lidiar con ellos. Elige \"Defuse\" dos veces para calmar la situación sin pelear y ganar reputación Professional, o provócalos y pelea. Después, levanta la cortina y persigue el auto de Dunk hasta que choca en una granja."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "girls-trip__girls-trip-5.jpg"
+      ]
+    },
+    {
+      "titulo": "Lleva a Dunk a casa",
+      "texto": [
+        "Mientras Vicki se entiende con los guardabosques, lleva a Dunk de vuelta al tráiler. No tiene analgésicos, pero dice que puede conseguir más con su proveedor, \"Doctor Bill with the Pill\"."
+      ],
+      "dicas": [
+        "Después de esta misión, el Capítulo 2 se abre: roba un auto y llévaselo primero a Moses, porque tener tu propio vehículo facilita mucho moverte por Port Gellhorn."
+      ],
+      "lista": [],
+      "imagens": [
+        "girls-trip__girls-trip-6.jpg"
+      ]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

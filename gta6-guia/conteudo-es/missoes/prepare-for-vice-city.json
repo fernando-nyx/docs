@@ -1,0 +1,32 @@
+{
+  "slug": "prepare-for-vice-city",
+  "ordem": 60,
+  "nome": "Prepare for Vice City",
+  "capitulo": 2,
+  "tipo": "principal",
+  "quem_passa": "Lucia Caminos",
+  "personagem": "Jason y Lucia",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Objetivo continuo del final del Capítulo 2: junta al menos $15.000 para desbloquear la misión final del capítulo, Checking Out.",
+  "objetivos": [
+    "Junta al menos $15.000"
+  ],
+  "passos": [
+    {
+      "titulo": "Junta al menos $15.000",
+      "texto": [
+        "Es un objetivo continuo cerca del final del Capítulo 2. Llegar a $15.000 es obligatorio para desbloquear la última misión del capítulo, Checking Out. Gana el dinero como quieras, pero lo más fácil es hacer los otros trabajos marcados en el mapa: Thrillbillies y Twist Wrist, Smash, Grab para Billy, Hit Avery Pawn, Hit Kingpin Bowling, Impounded Vehicle, Veteran Hunted y Afternoon Delight."
+      ],
+      "dicas": [
+        "Deposita el dinero en BuckMe a lo largo del camino para no perderlo si mueres. Un tiempo después de llegar a $15.000 y completar las otras misiones principales, tu habitación del motel se marca como siguiente objetivo."
+      ],
+      "lista": [],
+      "imagens": [
+        "prepare-for-vice-city__prepare-for-vice-city_copy.jpg"
+      ]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

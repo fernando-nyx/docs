@@ -1,0 +1,40 @@
+{
+  "slug": "buy-lucia-a-necklace",
+  "ordem": 15,
+  "nome": "Buy Lucia a Necklace",
+  "capitulo": 1,
+  "tipo": "secundaria",
+  "quem_passa": "Lucia Caminos",
+  "personagem": "Jason",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Jason encarga en la joyería The Siren's Chest un collar de oro personalizado con el nombre de Tommy, el hijo de Lucia.",
+  "objetivos": [
+    "Ve a The Siren's Chest",
+    "Compra un collar"
+  ],
+  "passos": [
+    {
+      "titulo": "Ve a The Siren's Chest",
+      "texto": [
+        "La joyería The Siren's Chest está en el sur de Key Lento, justo al lado de la barbería de Get The Chop."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["buy-lucia-a-necklace__necklace-shop.jpg"]
+    },
+    {
+      "titulo": "Compra un collar",
+      "texto": [
+        "Habla con el empleado: Jason encarga una cadena de oro grabada con el nombre de Tommy, el hijo de Lucia. Cuesta $475. Si te falta dinero, asalta algunas cajas registradoras de tiendas antes."
+      ],
+      "dicas": [
+        "Vale la pena comprarlo. En el Capítulo 2, Lucia puede ofrecer el collar como garantía, lo que facilita el desenlace de una misión más adelante."
+      ],
+      "lista": [],
+      "imagens": ["buy-lucia-a-necklace__necklace-clerk.jpg"]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

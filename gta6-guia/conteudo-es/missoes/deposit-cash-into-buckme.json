@@ -1,0 +1,40 @@
+{
+  "slug": "deposit-cash-into-buckme",
+  "ordem": 25,
+  "nome": "Deposit Cash Into BuckMe",
+  "capitulo": 1,
+  "tipo": "principal",
+  "quem_passa": "",
+  "personagem": "Jason",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Tarea rápida: encontrar un cajero automático con la app BuckMe y depositar en la cuenta parte del efectivo de Jason.",
+  "objetivos": [
+    "Encuentra un cajero automático",
+    "Deposita tu dinero"
+  ],
+  "passos": [
+    {
+      "titulo": "Encuentra un cajero automático",
+      "texto": [
+        "Esta tarea no tiene marcador en el mapa: está en la lista de misiones (abre el mapa y selecciona el ícono del libro). Abre la app BuckMe en el teléfono y elige \"ATM Finder – Set Destination\" para marcar el cajero automático más cercano. Hay uno justo al lado de la casa de Jason."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["deposit-cash-into-buckme__deposit-cash-2.jpg"]
+    },
+    {
+      "titulo": "Deposita tu dinero",
+      "texto": [
+        "Usa el cajero automático y deposita en la cuenta BuckMe parte del dinero que llevas encima para completar la tarea."
+      ],
+      "dicas": [
+        "El dinero que llevas en el bolsillo se pierde cuando mueres, mientras que el de la cuenta está mucho más seguro. Si no tienes efectivo, las compras se cobran directo de BuckMe, así que casi no hay motivo para andar con dinero en el bolsillo."
+      ],
+      "lista": [],
+      "imagens": ["deposit-cash-into-buckme__deposit-cash-3.jpg", "deposit-cash-into-buckme__deposit-cash-1.jpg"]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

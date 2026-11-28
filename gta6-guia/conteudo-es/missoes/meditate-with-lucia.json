@@ -1,0 +1,62 @@
+{
+  "slug": "meditate-with-lucia",
+  "ordem": 23,
+  "nome": "Meditate with Lucia",
+  "capitulo": 1,
+  "tipo": "perdivel",
+  "quem_passa": "Lucia Caminos",
+  "personagem": "Jason",
+  "conta_100": "No",
+  "recompensa": "1 desbloqueo",
+  "resumo": "La mañana siguiente a Down to Earth, Lucia invita a Jason a meditar con ella en el porche de la casa.",
+  "aviso": "Misión perdible: solo está disponible en el Capítulo 1, la mañana siguiente a Down to Earth, y no se puede hacer después.",
+  "objetivos": [
+    "Habla con Lucia en la cocina",
+    "Sigue a Lucia hasta el porche",
+    "Acepta y medita"
+  ],
+  "passos": [
+    {
+      "titulo": "Habla con Lucia en la cocina",
+      "texto": [
+        "Esta actividad no tiene un marcador de misión normal. Aparece la mañana siguiente a Down to Earth: con Jason, habla con Lucia en la cocina de la casa. Dice que quiere meditar y sale al porche con el equipo de entrenamiento."
+      ],
+      "dicas": [
+        "Meditate with Lucia es perdible: solo está disponible en el Capítulo 1 y no se puede hacer después."
+      ],
+      "lista": [],
+      "imagens": []
+    },
+    {
+      "titulo": "Sigue a Lucia hasta el porche",
+      "texto": [
+        "Sigue a Lucia afuera. Al llegar al porche, aparece una notificación de misión opcional en la esquina superior derecha de la pantalla, con un ícono de puerta rosa sobre fondo negro."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["meditate-with-lucia__meditate-with-lucia-1.jpg"]
+    },
+    {
+      "titulo": "Acepta y medita",
+      "texto": [
+        "Enfoca a Lucia y elige Accept: le enseña a Jason a meditar y la actividad se completa."
+      ],
+      "dicas": [
+        "Esta meditación suma +1 al contador de 18 meditaciones del trofeo/logro Positive Mental Attitude. No es necesaria para el 100%, que exige solo 15 de las 18 meditaciones."
+      ],
+      "lista": [],
+      "imagens": ["meditate-with-lucia__meditate-with-lucia-2.jpg"]
+    },
+    {
+      "titulo": "Cómo desbloquear",
+      "texto": [
+        "Habla con Lucia en la cocina de la casa de Jason la mañana siguiente a Down to Earth y síguela hasta el porche. Solo está disponible en el Capítulo 1."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": []
+    }
+  ],
+  "recompensas": ["1 desbloqueo"],
+  "trofeus": []
+}

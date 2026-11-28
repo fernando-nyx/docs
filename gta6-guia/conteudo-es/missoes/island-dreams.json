@@ -1,0 +1,106 @@
+{
+  "slug": "island-dreams",
+  "ordem": 11,
+  "nome": "Island Dreams",
+  "capitulo": 1,
+  "tipo": "principal",
+  "quem_passa": "Kenton",
+  "personagem": "Jason",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Jason ayuda al cazatesoros Kenton llevando una despedida de soltero a bucear en un naufragio, donde usa el detector de metales para encontrar tesoros.",
+  "objetivos": [
+    "Encuentra a Kenton",
+    "Ve al punto de buceo",
+    "Escolta a la despedida de soltero por la grieta",
+    "Busca tesoros cerca del naufragio",
+    "Rescata a Dobbs",
+    "Escolta a la despedida de soltero de vuelta al bote"
+  ],
+  "passos": [
+    {
+      "titulo": "Encuentra a Kenton",
+      "texto": [
+        "Habla con Kenton en la tienda Island Dreams, cerca de la playa. Kenton es cazatesoros y usa un paseo de buceo de despedida de soltero hasta un naufragio como fachada para su búsqueda. Tres tipos de la fiesta van contigo en el bote."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["island-dreams__island-dreams-1.jpg"]
+    },
+    {
+      "titulo": "Ve al punto de buceo",
+      "texto": [
+        "Pilotea el bote hasta el punto marcado en el Océano Atlántico. Al llegar, interactúa con el equipo de buceo amarillo en la popa del bote y salta al agua. La barra verde en la esquina superior izquierda muestra tu oxígeno, y hay tiempo de sobra."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["island-dreams__island-dreams-2.jpg"]
+    },
+    {
+      "titulo": "Escolta a la despedida de soltero por la grieta",
+      "texto": [
+        "Bucea por la grieta, que funciona como un túnel submarino. Los tres muchachos te siguen hasta el naufragio, el verdadero motivo por el que estás ahí."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["island-dreams__island-dreams-3.jpg"]
+    },
+    {
+      "titulo": "Busca tesoros cerca del naufragio",
+      "texto": [
+        "Sigue las instrucciones en pantalla para seleccionar el detector de metales en la rueda de armas, apunta y nada por el área de búsqueda rosa fuera del naufragio hasta que la luz pase de rojo a verde. En el punto correcto aparece un ícono de cofre dorado en el fondo del mar: interactúa y busca los tres tesoros."
+      ],
+      "dicas": [
+        "Mientras buceas, estudias peces y otras criaturas marinas solo con nadar cerca de ellas. Cuentan para los 100 animales exigidos para el 100%."
+      ],
+      "lista": [],
+      "imagens": ["island-dreams__island-dreams-4.jpg"]
+    },
+    {
+      "titulo": "Rescata a Dobbs",
+      "texto": [
+        "Con los tres tesoros en la mano, Dobbs queda atrapado bajo una rejilla en el barco. Vuelve y levanta la rejilla para liberarlo. Después, empieza a llevar al grupo de vuelta al bote.",
+        "Equipa el arpón Arras Bullhead (lado izquierdo de la rueda de armas) y prepárate: aparece un tiburón y va tras Dobbs. Tú decides si lo salvas o no."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["island-dreams__island-dreams-5.jpg"]
+    },
+    {
+      "titulo": "Elección: dispararle al tiburón",
+      "texto": [
+        "Dale dos veces al tiburón con el arpón y se va. Solo afecta la escena final."
+      ],
+      "dicas": [],
+      "lista": [
+        "Dobbs sobrevive",
+        "Diálogo un poco distinto en la escena final"
+      ],
+      "imagens": []
+    },
+    {
+      "titulo": "Elección: dejar que el tiburón ataque",
+      "texto": [
+        "No dispares y el tiburón devora a Dobbs. Solo afecta la escena final."
+      ],
+      "dicas": [],
+      "lista": [
+        "Dobbs muere",
+        "No sufres ninguna consecuencia por eso"
+      ],
+      "imagens": []
+    },
+    {
+      "titulo": "Escolta a la despedida de soltero de vuelta al bote",
+      "texto": [
+        "Nada de vuelta al bote con los sobrevivientes. Pase lo que pase, nunca más verás a este grupo. Jason entrega el tesoro que encontró y acepta seguir trabajando con Kenton.",
+        "Después de esta misión, puedes seguir buceando en busca de los tesoros de naufragios para Kenton."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["island-dreams__island-dreams-6.jpg"]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

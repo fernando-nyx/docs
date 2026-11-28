@@ -1,0 +1,55 @@
+{
+  "slug": "hit-avery-pawn",
+  "ordem": 57,
+  "nome": "Hit Avery Pawn",
+  "capitulo": 2,
+  "tipo": "opcional",
+  "quem_passa": "Lucia Caminos",
+  "personagem": "Jason y Lucia",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Asalta la casa de empeño de Port Gellhorn, rompe las vitrinas y la caja fuerte, despista a la policía y véndele el botín a Dunk.",
+  "objetivos": [
+    "Asalta la casa de empeño",
+    "Despista a la policía",
+    "Vende los objetos robados"
+  ],
+  "passos": [
+    {
+      "titulo": "Asalta la casa de empeño",
+      "texto": [
+        "Es uno de los cuatro trabajos marcados después de Coffee Break. Ve a la casa de empeño en Port Gellhorn, saca el arma, amenaza a los empleados y rompe las vitrinas para tomar las joyas. Si los amenazas, pueden darte el código de la caja fuerte del fondo (puede ser aleatorio; un código registrado fue 6943).",
+        "En cuanto rompes una vitrina o puerta, llaman a la policía y quedas con dos estrellas. Sé rápido si quieres salir antes de que llegue, aunque te lleves menos cosas."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "hit-avery-pawn__avery-pawn-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Despista a la policía",
+      "texto": [
+        "Sal del área de búsqueda policial. Una moto rápida funciona bien para esquivar el tráfico, igual que salirte de la carretera."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "hit-avery-pawn__avery-pawn-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Vende los objetos robados",
+      "texto": [
+        "Lleva la bolsa al tráiler de Dunk en Port Gellhorn para vender el botín. No es obligatorio para completar la misión, pero así es como las joyas y lo que salió de la caja fuerte se convierten en dinero."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "hit-avery-pawn__avery-pawn-3.jpg"
+      ]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

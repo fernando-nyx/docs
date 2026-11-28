@@ -1,0 +1,34 @@
+{
+  "slug": "how-do-i-look",
+  "ordem": 48,
+  "nome": "How Do I Look?",
+  "capitulo": 2,
+  "tipo": "principal",
+  "quem_passa": "Lucia Caminos",
+  "personagem": "Lucia",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Lucia compra ropa nueva en la tienda Bargain World, al sur de Port Gellhorn.",
+  "objetivos": [
+    "Compra ropa nueva"
+  ],
+  "passos": [
+    {
+      "titulo": "Compra ropa nueva",
+      "texto": [
+        "Ve a la tienda de ropa Bargain World al sur de Port Gellhorn y compra una blusa y un pantalón o shorts. Cualquier prenda sirve, y hay muchas opciones.",
+        "La ropa aquí es barata, así que no necesitas mucho dinero: dos prendas bastan para completarla."
+      ],
+      "dicas": [
+        "La opción más barata es el Bargain World Ensemble del maniquí, por $46."
+      ],
+      "lista": [],
+      "imagens": [
+        "how-do-i-look__how-do-i-look-1.jpg",
+        "how-do-i-look__how-do-i-look-2.jpg"
+      ]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

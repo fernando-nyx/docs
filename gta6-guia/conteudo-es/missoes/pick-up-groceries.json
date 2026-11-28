@@ -1,0 +1,38 @@
+{
+  "slug": "pick-up-groceries",
+  "ordem": 13,
+  "nome": "Pick Up Groceries",
+  "capitulo": 1,
+  "tipo": "secundaria",
+  "quem_passa": "Lucia Caminos",
+  "personagem": "Jason",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Antes de que Lucia vuelva a casa, Jason compra víveres en un supermercado de Key Lento y los lleva a casa.",
+  "objetivos": [
+    "Compra algunos víveres",
+    "Lleva las compras a casa"
+  ],
+  "passos": [
+    {
+      "titulo": "Compra algunos víveres",
+      "texto": [
+        "Antes de que llegue Lucia, abastece la casa. Entra en el supermercado marcado en Key Lento y toma los productos resaltados con marcadores rosas (también aparecen como puntos rosas en el minimapa). Cualquier combinación de tres artículos sirve. Cada producto se paga en el momento en que lo sacas del estante, así que no necesitas pasar por la caja."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["pick-up-groceries__groceries-1.jpg"]
+    },
+    {
+      "titulo": "Lleva las compras a casa",
+      "texto": [
+        "Pon las compras en el maletero, ciérralo y vuelve a la casa de Jason. Saca las bolsas y llévalas adentro: una escena corta muestra a Jason guardando todo."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["pick-up-groceries__groceries-2.jpg"]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

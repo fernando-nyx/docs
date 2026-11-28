@@ -1,0 +1,96 @@
+{
+  "slug": "company-property",
+  "ordem": 87,
+  "nome": "Company Property",
+  "capitulo": 3,
+  "tipo": "principal",
+  "quem_passa": "Brian Heder",
+  "personagem": "Jason y Lucia",
+  "conta_100": "Sí",
+  "recompensa": "1 desbloqueo",
+  "resumo": "Brian arregla una entrega de armas con Pilot Pete; la IAA irrumpe en la pista, Jason huye en avión con Pete y Lucia protege la carga en la parte trasera de la camioneta.",
+  "objetivos": [
+    "Reúnete con Brian en Skeeter's",
+    "Carga las armas",
+    "Enfrenta a la IAA",
+    "Despega",
+    "Protege la carga",
+    "Haz un aterrizaje forzoso"
+  ],
+  "passos": [
+    {
+      "titulo": "Reúnete con Brian en Skeeter's",
+      "texto": [
+        "Después de Security Expert, ve a Skeeter's, en el sur de Hamlet. Raul le pidió a Brian que le devolviera un favor: arregló una entrega de armas con su antiguo contacto de contrabando, Pilot Pete. Habla con Brian en el bar, síguelo afuera y súbete a su camioneta."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "company-property__company-property-5.jpg"
+      ]
+    },
+    {
+      "titulo": "Carga las armas",
+      "texto": [
+        "Conduce hasta la pista de aterrizaje al sur de Hamlet y espera el avión de Pete. Les entrega una caja a Jason y Lucia: llévala a la parte trasera de la camioneta de Brian, luego toma otra caja del suelo y cárgala también."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "company-property__company-property-4.jpg"
+      ]
+    },
+    {
+      "titulo": "Enfrenta a la IAA",
+      "texto": [
+        "Agentes de la IAA y policías irrumpen en la pista. Lucia se va con Brian y tú tomas el control de Jason. Sigue a Pete por la puerta de garaje de la derecha hasta el hangar, donde hay un fusil de asalto y objetos de curación frente a la puerta. Enfrenta a los agentes que entren, luego sigue a Pete por atrás, por el camino al sur y hasta un techo, desde donde puedes dispararles a los autos que bajan por el camino."
+      ],
+      "dicas": [
+        "No abandones a Pete durante la huida: dejarlo atrás bloquea de forma permanente parte del contenido opcional más adelante."
+      ],
+      "lista": [],
+      "imagens": [
+        "company-property__company-property-6.jpg"
+      ]
+    },
+    {
+      "titulo": "Despega",
+      "texto": [
+        "Sigue a Pete entre los árboles y por la pista hasta el otro hangar, atento a los autos que vienen del otro lado. Jason se sube al avión con Pete: sal del hangar, gira a la izquierda en la pista a toda velocidad y tira de la palanca lo antes posible."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "company-property__company-property-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Protege la carga",
+      "texto": [
+        "El juego pasa a Lucia en la parte trasera de la camioneta de Brian, con una LMG y munición infinita. Destruye los vehículos antes de que choquen con la camioneta, porque cada golpe puede tirar cajas de la carga. Recarga solo cuando no haya nada justo detrás."
+      ],
+      "dicas": [
+        "La carga que salves define cuántos explosivos tendrás en Hidden Charges, y conservarla toda además da bono de Professional."
+      ],
+      "lista": [],
+      "imagens": [
+        "company-property__company-property-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Haz un aterrizaje forzoso",
+      "texto": [
+        "Después de que Lucia se sube al auto, sigue el objetivo por el camino hasta volver a Jason. El avión está demasiado dañado para seguir, así que apunta al campo de colores a la derecha del río y aterriza ahí para terminar la misión."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "company-property__company-property-3.jpg"
+      ]
+    }
+  ],
+  "recompensas": [
+    "1 desbloqueo"
+  ],
+  "trofeus": []
+}

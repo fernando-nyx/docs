@@ -1,0 +1,107 @@
+{
+  "slug": "coming-home",
+  "ordem": 19,
+  "nome": "Coming Home",
+  "capitulo": 1,
+  "tipo": "principal",
+  "quem_passa": "Lucia Caminos",
+  "personagem": "Jason",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Jason recoge a Lucia a la salida de la prisión y los dos lo celebran con los amigos en el bar Rusty Anchor, hasta que una pelea con los Aviators atrae a la policía.",
+  "objetivos": [
+    "Prepárate para la liberación de Lucia",
+    "Espera la llamada de Lucia",
+    "Recoge a Lucia en la prisión",
+    "Celebra en el Rusty Anchor",
+    "Diviértete con los amigos",
+    "Baila con Lucia y conoce a Mattia",
+    "Arregla el asunto con D-Man",
+    "Huye de la policía"
+  ],
+  "passos": [
+    {
+      "titulo": "Prepárate para la liberación de Lucia",
+      "texto": [
+        "La mañana siguiente a Feng Shui, Lucia llama para decir que la van a soltar pronto. La misión queda marcada en Hamlet Correctional, pero tienes que dejar pasar el tiempo hasta que vuelva a llamar.",
+        "Aprovecha esta ventana para las cinco misiones opcionales: Pick Up Groceries, Buy Flowers, Buy Lucia a Necklace, Get The Chop y Get Lucia's Clothes. Todas mejoran la relación con Lucia, y el collar es útil más adelante en el Capítulo 2.",
+        "También vale la pena reparar la casa de Jason: arregla y pinta la pared del dormitorio, la escalera rota, el techo (sube por la escalera de mano) y la barandilla del porche de entrenamiento."
+      ],
+      "dicas": [
+        "Si haces todas las tareas opcionales, la relación empieza en 3 de 4 corazones (revísalo en el menú Jason & Lucia). Todo lo que afecta la relación aparece con un ícono de corazón en el lado derecho de la pantalla."
+      ],
+      "lista": [],
+      "imagens": []
+    },
+    {
+      "titulo": "Espera la llamada de Lucia",
+      "texto": [
+        "Cuando termines, duerme en la casa de Jason hasta la mañana siguiente y Lucia debería llamar. Si no llama, duerme otra vez o conduce por ahí hasta que llegue la llamada."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": []
+    },
+    {
+      "titulo": "Recoge a Lucia en la prisión",
+      "texto": [
+        "Conduce hasta la prisión en Hamlet, con la ropa de Lucia (que te dio Andy) en el maletero, si la recogiste. Habla con el guardia de la recepción y un flashback muestra el día en que Jason y Lucia terminaron. Cuando Lucia salga por el portón, llévala hasta el auto."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["coming-home__coming-home-2_copy.jpg"]
+    },
+    {
+      "titulo": "Celebra en el Rusty Anchor",
+      "texto": [
+        "Conduce hasta el bar Rusty Anchor, en el norte de Key Lento, y entra. Si llevaste la ropa, Lucia va al baño a cambiarse mientras tú te encuentras con Cal en la barra, y Donnie se une a la fiesta.",
+        "Pídele dos cervezas Pindayho al barman por $6, toma la segunda botella de la barra y lleva las dos a Lucia afuera. Encuéntrala detrás del bar para una escena de conversación sincera."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["coming-home__coming-home-anchor.jpg"]
+    },
+    {
+      "titulo": "Diviértete con los amigos",
+      "texto": [
+        "Después de la escena, tómate el trago de la barra y date una vuelta. Puedes ayudar a Cal a deslizar perfiles en una app de citas (le gustan las mujeres mayores) y Donnie te ofrece compartir cocaína en el baño. Ninguna de las elecciones tiene consecuencias.",
+        "Luego llega Kat, excompañera de celda de Lucia, con su novio rico Mattia, que tiene contactos poderosos."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["coming-home__coming-home-friends.jpg"]
+    },
+    {
+      "titulo": "Baila con Lucia y conoce a Mattia",
+      "texto": [
+        "Ve hacia Lucia y sigue el comando en pantalla para bailar. Kat, que está embarazada, deja que Jason sienta al bebé patear, y después vuelven a bailar hasta que aparece Andy.",
+        "Encuentra a Mattia en el teléfono detrás del bar, ofrécele un trago y pídele una cerveza al barman. De vuelta en la barra, Mattia da a entender que trabaja para alguien rico y te reta a una partida de billar."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["coming-home__coming-home-dance.jpg"]
+    },
+    {
+      "titulo": "Arregla el asunto con D-Man",
+      "texto": [
+        "Toma un taco de billar de la pared y haz algunos tiros. Antes de terminar, un grupo de los Aviators interrumpe y Jason los invita a pelear afuera. Mantén el bloqueo cuando veas que sus hombros empiezan a girar y luego contraataca."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["coming-home__coming-home-d-man.jpg"]
+    },
+    {
+      "titulo": "Huye de la policía",
+      "texto": [
+        "La policía llega para terminar con la pelea, y a Lucia no pueden atraparla la misma noche en que salió. Después de huir con ella, terminan en una playa y luego en casa, donde Jason y Lucia pasan la noche juntos. Si reparaste la casa, Lucia lo nota y le gusta. A la mañana siguiente, Donnie llama con un trabajo nuevo."
+      ],
+      "dicas": [
+        "En el Rusty Anchor, puedes alejar a Lucia de Lori para ganar un pequeño bonus en la relación, y lavarle las manos a Jason en el lavabo da un bonus temporal de Focus."
+      ],
+      "lista": [],
+      "imagens": ["coming-home__coming-home-run-away.jpg"]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

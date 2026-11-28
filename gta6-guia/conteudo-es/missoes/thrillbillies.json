@@ -1,0 +1,65 @@
+{
+  "slug": "thrillbillies",
+  "ordem": 55,
+  "nome": "Thrillbillies",
+  "capitulo": 2,
+  "tipo": "opcional",
+  "quem_passa": "Billy",
+  "personagem": "Jason y Lucia",
+  "conta_100": "Sí",
+  "recompensa": "Hasta $2.500, según la posición en la carrera",
+  "resumo": "En el Thrillbilly Mud Club, compras ropa, alquilas una moto de enduro y corres contra la banda de Billy.",
+  "objetivos": [
+    "Compra ropa nueva en el puesto de recuerdos",
+    "Alquila una moto en Roostere's Rentals",
+    "Vence a un miembro de la banda de Billy"
+  ],
+  "passos": [
+    {
+      "titulo": "Compra ropa nueva en el puesto de recuerdos",
+      "texto": [
+        "Durante Coffee Break, Wyman habla de las carreras en tierra del Thrillbilly Mud Club, y la misión se marca enseguida. En la entrada del club, entra en la tienda de recuerdos y compra ropa para Jason y Lucia. Al salir, una escena presenta a Billy y su banda de pilotos de motocross: Ricky, Brittney y Wyman."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "thrillbillies__thrillbillies-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Alquila una moto en Roostere's Rentals",
+      "texto": [
+        "Billy quiere que corras con su banda. Alquila una Manchez o una Sanchez: la Sanchez es más cara, pero más rápida, y recuperas lo que pagaste con una mejor posición."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "thrillbillies__thrillbillies-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Vence a un miembro de la banda de Billy",
+      "texto": [
+        "Ve a la salida y compite contra otros 13 pilotos. No hace falta ganar, solo no llegar último para impresionar a Billy. El primer lugar paga $2.500 y las posiciones de abajo pagan menos (cerca de $625 por el tercero). Evita chocar con autos para no salir disparado de la moto. Después de la carrera, Billy dice que se pondrá en contacto con más trabajo; más adelante te llama para Twist Wrist, Smash, Grab."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "thrillbillies__thrillbillies-4.jpg"
+      ]
+    },
+    {
+      "titulo": "Cómo desbloquearla",
+      "texto": [
+        "Completa Coffee Break y habla con Wyman frente al motel, que te recomienda el Thrillbilly Mud Club."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": []
+    }
+  ],
+  "recompensas": [
+    "Hasta $2.500 según la posición en la carrera"
+  ],
+  "trofeus": []
+}

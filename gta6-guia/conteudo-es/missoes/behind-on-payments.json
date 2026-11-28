@@ -1,0 +1,47 @@
+{
+  "slug": "behind-on-payments",
+  "ordem": 51,
+  "nome": "Behind on Payments",
+  "capitulo": 2,
+  "tipo": "principal",
+  "quem_passa": "Linda",
+  "personagem": "Lucia",
+  "conta_100": "Sí",
+  "recompensa": "1 desbloqueo",
+  "resumo": "Junta los $900 del alquiler y págale a Linda en la recepción del Starlet Motel, recuperando el collar de Lucia si quedó como garantía.",
+  "objetivos": [
+    "Consigue $900",
+    "Págale a Linda"
+  ],
+  "passos": [
+    {
+      "titulo": "Consigue $900",
+      "texto": [
+        "Después de Overnight Charges, le debes $900 a Linda por la habitación. Si haces primero las otras misiones del Capítulo 2, juntas lo suficiente. Después de Moses, también puedes vender autos robados, o asaltar a personas y cajas de tiendas si quieres pagar pronto."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "behind-on-payments__behind-on-payments-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Págale a Linda",
+      "texto": [
+        "Con el dinero, habla con Linda en la recepción del Starlet Motel para pagar la habitación. Si ella tenía el collar de Lucia como garantía, te lo devuelve. No tardes: Linda puede subir el alquiler si te demoras, y puede llegar a $1.500."
+      ],
+      "dicas": [
+        "El alquiler es de $900 si hablaste con Linda de entrada, o de $1.080 si fuiste de compras primero y ella vino a la habitación."
+      ],
+      "lista": [],
+      "imagens": [
+        "behind-on-payments__behind-on-payments-1.jpg"
+      ]
+    }
+  ],
+  "recompensas": [
+    "Collar de Lucia de vuelta (si estaba como garantía)",
+    "1 desbloqueo"
+  ],
+  "trofeus": []
+}

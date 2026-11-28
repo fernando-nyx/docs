@@ -1,0 +1,68 @@
+{
+  "slug": "cooties",
+  "ordem": 90,
+  "nome": "Cooties",
+  "capitulo": 3,
+  "tipo": "principal",
+  "quem_passa": "Dre'Quan Priest",
+  "personagem": "Lucia",
+  "conta_100": "Sí",
+  "recompensa": "1 desbloqueo",
+  "resumo": "Lucia participa en la grabación del videoclip de \"Cooties\", de las Dimez, destrozando el auto robado de DWNPLY, y después huye de su grupo.",
+  "objetivos": [
+    "Reúnete con Dre'Quan en Crosstown",
+    "Graba el videoclip",
+    "Huye del grupo de DWNPLY",
+    "Entrega el auto"
+  ],
+  "passos": [
+    {
+      "titulo": "Reúnete con Dre'Quan en Crosstown",
+      "texto": [
+        "Unos días de juego después de Ride or Die, Dre'Quan llama para grabar el videoclip de la canción \"Cooties\", de las Dimez, protagonizado por el auto robado de DWNPLY. Ve al marcador en Crosstown."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "cooties__cooties-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Graba el videoclip",
+      "texto": [
+        "Casi toda la grabación está guionizada, y juegas con Lucia. En las partes de manejo, mantén presionado el acelerador para que el auto siga en movimiento y usa el stick para derrapar en círculo. Cuando el auto se detenga, bájate, quítale de encima a Roxy al hombre y pelea con el otro que se te venga encima. Después de que las chicas destrozan el auto, Lucia toma un bate y puede unirse al desmadre. Para terminar, agita la lata de aerosol y pinta el costado del auto."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "cooties__cooties-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Huye del grupo de DWNPLY",
+      "texto": [
+        "Aparecen DWNPLY y sus amigos. Arranca y sigue hasta que no quede ningún auto detrás de ti y salgas del área roja del mapa."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "cooties__cooties-3.jpg"
+      ]
+    },
+    {
+      "titulo": "Entrega el auto",
+      "texto": [
+        "Ve hacia el estudio: el auto está demasiado destrozado para llegar, y la misión termina con una escena cuando se descompone."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "cooties__cooties-4.jpg"
+      ]
+    }
+  ],
+  "recompensas": [
+    "1 desbloqueo"
+  ],
+  "trofeus": []
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "get-shirleys-rum",
+  "ordem": 8,
+  "nome": "Get Shirley's Rum",
+  "capitulo": 1,
+  "tipo": "perdivel",
+  "quem_passa": "Shirley",
+  "personagem": "Jason",
+  "conta_100": "No",
+  "recompensa": "2 desbloqueos",
+  "resumo": "Shirley, vecina de Jason en Key Lento, le pide que vaya a buscar su ron a la licorería Three Sheets Liquor.",
+  "aviso": "Misión perdible: desaparece para siempre cuando empiezas Tourist Trap, así que solo se puede hacer en el Capítulo 1.",
+  "objetivos": [
+    "Habla con Shirley",
+    "Pídele al empleado el ron de Shirley",
+    "Llévale el ron a Shirley"
+  ],
+  "passos": [
+    {
+      "titulo": "Habla con Shirley",
+      "texto": [
+        "Shirley es vecina de Jason en Key Lento. Con Pipework desbloqueada, te llama cuando pasas cerca. Habla con ella y acepta comprar el ron para empezar la misión."
+      ],
+      "dicas": [
+        "Las dos misiones de Shirley solo se pueden hacer en el Capítulo 1 y desaparecen para siempre al iniciar Tourist Trap. No son necesarias para ningún trofeo ni para el 100%."
+      ],
+      "lista": [],
+      "imagens": [
+        "get-shirleys-rum__rum-mission-start-.jpg"
+      ]
+    },
+    {
+      "titulo": "Pídele al empleado el ron de Shirley",
+      "texto": [
+        "Three Sheets Liquor, más al sur, aparece marcada en el mapa. Entra, enfoca al empleado y pídele el ron de Shirley. También puedes preguntarle por los ruidos de pájaros que vienen del fondo.",
+        "Eso marca la operación ilegal Exotic Animals Front en la parte de atrás de la tienda, que puedes visitar después."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "get-shirleys-rum__rum-location-.jpg",
+        "get-shirleys-rum__rum-clerk.jpg"
+      ]
+    },
+    {
+      "titulo": "Llévale el ron a Shirley",
+      "texto": [
+        "Vuelve con Shirley y entrégale el ron para completar la misión."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "get-shirleys-rum__rum-give.jpg"
+      ]
+    },
+    {
+      "titulo": "Cómo desbloquear",
+      "texto": [
+        "Completa Gear Up, Lab Fees, Just a Scratch y Unwanted Attention. Después de eso, Shirley llama a Jason cerca de su casa en Key Lento, de camino a Pipework."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": []
+    }
+  ],
+  "recompensas": [
+    "2 desbloqueos"
+  ],
+  "trofeus": []
+}

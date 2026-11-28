@@ -1,0 +1,108 @@
+{
+  "slug": "the-missing-link",
+  "ordem": 88,
+  "nome": "The Missing Link",
+  "capitulo": 3,
+  "tipo": "principal",
+  "quem_passa": "Andrea",
+  "personagem": "Jason y Lucia",
+  "conta_100": "Sí",
+  "recompensa": "1 desbloqueo",
+  "resumo": "Lucia y Andrea secuestran a Monty, ejecutor de La Polilla Negra, en una pelea de gallos en Watson Bay, y Jason ayuda a Raul a interrogarlo sobre un estanque de caimán.",
+  "objetivos": [
+    "Reúnete con Andrea en Watson Bay",
+    "Llega hasta Monty",
+    "Noquea a Monty",
+    "Ábrete paso hacia afuera",
+    "Conduce hasta Vice City",
+    "Interroga a Monty",
+    "Decide el destino de Monty"
+  ],
+  "passos": [
+    {
+      "titulo": "Reúnete con Andrea en Watson Bay",
+      "texto": [
+        "Después de Company Property, ve solo con Lucia a Sloppy Molly's, en Watson Bay. Andrea arregló un encuentro con Monty, ejecutor importante de La Polilla Negra, en una pelea de gallos ilegal. Después de que Lucia se cambie de ropa, sigue a Andrea por la calle hasta la bodega."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "the-missing-link__missing-link-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Llega hasta Monty",
+      "texto": [
+        "Espera adentro mientras Andrea le escribe al contacto. Cuando se indique, ve con ella a la puerta norte, junto al guardia de traje blanco, y síguela hasta el fondo para conocer a Monty. Entra a la sala del fondo cuando te lo pida: quiere fotos para las redes sociales del cártel, así que alterna las poses a la izquierda y a la derecha y toma las fotos."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "the-missing-link__missing-link-3.jpg"
+      ]
+    },
+    {
+      "titulo": "Noquea a Monty",
+      "texto": [
+        "Después de las fotos, el encuentro termina en pelea. Golpea a Monty hasta dejarlo inconsciente."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "the-missing-link__missing-link-4.jpg"
+      ]
+    },
+    {
+      "titulo": "Ábrete paso hacia afuera",
+      "texto": [
+        "Dispara hasta atravesar el edificio para que Andrea pueda sacar a Monty cargándolo. Vigila puertas y esquinas y, en el salón grande donde era la pelea de gallos, cuidado con más tiradores que entran en auto por el garaje de la derecha."
+      ],
+      "dicas": [
+        "Mata al primer enemigo y vuelve a la sala de las fotos antes de seguir: la pistola de Monty está en el piso. Es una variante de arma que solo se puede conseguir así."
+      ],
+      "lista": [],
+      "imagens": [
+        "the-missing-link__missing-link-5.jpg"
+      ]
+    },
+    {
+      "titulo": "Conduce hasta Vice City",
+      "texto": [
+        "Lucia y Andrea meten a Monty en un auto afuera: súbete y ve al marcador en Vice City. Ignora a la banda que te persigue; los pierdes poco después de salir de Hamlet. Más o menos a mitad del camino, el juego te pide cambiar a Jason."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "the-missing-link__missing-link-6.jpg"
+      ]
+    },
+    {
+      "titulo": "Interroga a Monty",
+      "texto": [
+        "Con Jason, reúnete con Lucia y Andrea frente al edificio, saca a Monty del maletero y llévalo a punta de pistola hasta el patio. Derríbalo cuando Raul lo ordene y usa la cargadora para balancear a Monty sobre el estanque del caimán, subiéndolo o bajándolo según Raul hace las preguntas. No lo sumerjas del todo en el agua, o muere."
+      ],
+      "dicas": [
+        "Pasar por todas las preguntas sin matar a Monty da bono de Professional."
+      ],
+      "lista": [],
+      "imagens": [
+        "the-missing-link__missing-link-7.jpg"
+      ]
+    },
+    {
+      "titulo": "Decide el destino de Monty",
+      "texto": [
+        "Cuando Raul consiga lo que necesita, elige: dejar a Monty en tierra firme o soltarlo en el estanque para el caimán. La misión termina de cualquier forma."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "the-missing-link__missing-link-8.jpg"
+      ]
+    }
+  ],
+  "recompensas": [
+    "1 desbloqueo (pistola variante de Monty, si la tomas)"
+  ],
+  "trofeus": []
+}

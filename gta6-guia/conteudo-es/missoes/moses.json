@@ -1,0 +1,69 @@
+{
+  "slug": "moses",
+  "ordem": 46,
+  "nome": "Moses",
+  "capitulo": 2,
+  "tipo": "principal",
+  "quem_passa": "Moses",
+  "personagem": "Lucia",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Lucia lleva un auto al taller de Moses, aprende a identificar rastreadores con WAiNK, recibe una Slim Jim y registra su primer vehículo personal.",
+  "objetivos": [
+    "Llévale un auto a Moses",
+    "Escanea los vehículos con WAiNK",
+    "Toma la Slim Jim",
+    "Registra tu nuevo vehículo"
+  ],
+  "passos": [
+    {
+      "titulo": "Llévale un auto a Moses",
+      "texto": [
+        "Después de Girls' Trip, entra con cualquier auto al taller de Moses en Port Gellhorn para conocerlo. Si el auto no tiene rastreador, podrás registrarlo al final de la misión; si lo tiene, Moses te manda a buscar un vehículo sin rastreador después."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "moses__moses-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Escanea los vehículos con WAiNK",
+      "texto": [
+        "Sigue a Moses hasta el patio detrás del taller, donde hay tres vehículos. Mantén presionado el botón para abrir la app WAiNK y escanea los autos: la esquina inferior derecha muestra si el auto no tiene rastreador, tiene rastreador estándar o rastreador avanzado."
+      ],
+      "dicas": [
+        "Los autos baratos suelen no tener rastreador; los intermedios tienen rastreador estándar, que le avisa a la policía dónde lo robaste; y los superautos tienen rastreador avanzado, que llama a la policía si conduces demasiado despacio. Los rastreadores avanzados requieren el Key Cloner, que obtienes en el Capítulo 3."
+      ],
+      "lista": [],
+      "imagens": [
+        "moses__moses-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Toma la Slim Jim",
+      "texto": [
+        "Toma la Slim Jim que está junto a Moses: con ella abres autos cerrados sin activar la alarma. Pruébala en el Montagne XL interactuando con la puerta e inclinando el stick derecho hasta que la barra pase de blanca a rosa."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": []
+    },
+    {
+      "titulo": "Registra tu nuevo vehículo",
+      "texto": [
+        "Vuelve al taller con Moses, que ahora ofrece registrar autos robados. Si no trajiste un auto sin rastreador, roba uno en la avenida principal que cruza Port Gellhorn (no acepta autos tomados muy cerca del taller). Píntalo de un color nuevo y elige Register: ese se convierte en el vehículo personal de Lucia."
+      ],
+      "dicas": [
+        "A partir de aquí puedes venderle a Moses autos robados sin rastreador, la forma más rápida de ganar dinero en esta etapa. El taller cierra por uno o dos minutos después de cada venta.",
+        "Elige autos estacionados solos al fondo de los estacionamientos, lejos de calles concurridas: si alguien te ve llevándote un auto de la calle, llama a la policía."
+      ],
+      "lista": [],
+      "imagens": [
+        "moses__moses-3.jpg"
+      ]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

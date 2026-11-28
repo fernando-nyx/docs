@@ -1,0 +1,28 @@
+{
+  "slug": "buy-flowers",
+  "ordem": 14,
+  "nome": "Buy Flowers",
+  "capitulo": 1,
+  "tipo": "secundaria",
+  "quem_passa": "Lucia Caminos",
+  "personagem": "Jason",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Jason compra flores para recibir a Lucia en un puesto del sur de Key Lento.",
+  "objetivos": [
+    "Compra flores para Lucia"
+  ],
+  "passos": [
+    {
+      "titulo": "Compra flores para Lucia",
+      "texto": [
+        "Habla con el vendedor en el puesto de flores marcado en el sur de Key Lento. Puedes comprar un Large Bouquet por $10 o Roses por $25. A Lucia le gusta cualquiera, pero el vendedor comenta tu elección, así que ve por las rosas. Las flores se entregan en casa después y no hay nada más que hacer."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["buy-flowers__flowers-1.jpg"]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "new-look",
+  "ordem": 47,
+  "nome": "New Look",
+  "capitulo": 2,
+  "tipo": "principal",
+  "quem_passa": "Lucia Caminos",
+  "personagem": "Lucia",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Lucia cambia de look comprando un corte de cabello en el Pearl House Hair Salon, en Port Gellhorn.",
+  "objetivos": [
+    "Cámbiate el cabello"
+  ],
+  "passos": [
+    {
+      "titulo": "Cámbiate el cabello",
+      "texto": [
+        "Toma cerca de un minuto. Ve al Pearl House Hair Salon en Port Gellhorn, habla con la estilista y compra cualquier peinado para completar la misión. Si no tienes dinero, asalta a alguien o la caja de una tienda antes.",
+        "En esta etapa también tienes acceso a las Pawn Shops, donde puedes vender coleccionables. Algunas cartas pueden dejarte unos cientos de dólares y cubrir los cerca de $150 del nuevo look."
+      ],
+      "dicas": [
+        "Lleva unos $150. Lucia también puede hacerse el Wavy Topknot ella misma en cualquier espejo de casa, siempre que el cabello esté lo bastante largo."
+      ],
+      "lista": [],
+      "imagens": [
+        "new-look__new-look-1.jpg",
+        "new-look__new-look-2.jpg"
+      ]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

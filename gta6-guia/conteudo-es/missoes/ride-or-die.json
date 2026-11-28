@@ -1,0 +1,93 @@
+{
+  "slug": "ride-or-die",
+  "ordem": 86,
+  "nome": "Ride or Die",
+  "capitulo": 3,
+  "tipo": "principal",
+  "quem_passa": "Dre'Quan Priest",
+  "personagem": "Jason",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Jason ayuda a Dre'Quan a vengarse de DWNPLY: consigue un par de tenis para entrar al palco VIP, toma la llave de su auto y lleva el auto a Stockyard Speedshop.",
+  "objetivos": [
+    "Reúnete con Dre'Quan en el Jack of Hearts",
+    "Consigue un par de tenis DWNPLY",
+    "Entra al palco VIP",
+    "Toma la llave de DWNPLY",
+    "Encuentra el auto",
+    "Entrégalo en la Speedshop"
+  ],
+  "passos": [
+    {
+      "titulo": "Reúnete con Dre'Quan en el Jack of Hearts",
+      "texto": [
+        "Más o menos un día después de Credit Check, Dre'Quan le manda un mensaje a Jason para verse en el Jack of Hearts, en Crosstown. Ve solo con Jason y siéntate en el murito afuera del club hasta que él salga. Quiere vengarse de DWNPLY, y el plan es robarle el auto."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "ride-or-die__ride-or-die-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Consigue un par de tenis DWNPLY",
+      "texto": [
+        "Conduce hasta la tienda Eris en la costanera de Downtown y entra con Dre'Quan. En el piso de arriba, a la derecha del DJ, un hombre con una bolsa ofrece los tenis por $1.580. Puedes pagar o intentar regatear: se niega y se va. Síguelo afuera, toma una pelota de básquetbol del exhibidor de la derecha y lánzasela para que suelte la bolsa; luego solo recógela."
+      ],
+      "dicas": [
+        "El truco de la pelota de básquetbol te asegura los tenis gratis y te ahorra $1.580.",
+        "Hay otros pares en la tienda: una pareja tiene uno, y elegir avergonzarlos te da sus tenis (intentar engañarlos hace que la pareja se vaya). Si te quedas sin tenis, puedes sobornar al guardia con $250, y Jason le pide a DWNPLY que le autografíe un posavasos. Hay una carta coleccionable Vice City Narcos en la sala de empleados, en el primer piso."
+      ],
+      "lista": [],
+      "imagens": [
+        "ride-or-die__ride-or-die-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Entra al palco VIP",
+      "texto": [
+        "Vuelve con Dre'Quan, que espera justo después de la puerta, y síguelo escaleras arriba. Cuando el guardia te detenga, míralo y elige Show Shoes para entrar sin pagar."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "ride-or-die__ride-or-die-3.jpg"
+      ]
+    },
+    {
+      "titulo": "Toma la llave de DWNPLY",
+      "texto": [
+        "DWNPLY está sentado con un grupo a la izquierda de la barra. Ve hacia él y Jason le entrega los tenis. Mientras firma, mantén presionado el botón para alcanzar la llave; él se detiene y pregunta para quién es el autógrafo: responder \"For Me\" deja la firma demasiado corta y pierdes la primera oportunidad, pero ganas dos más. Sigue presionando hasta que Jason tome la llave."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "ride-or-die__ride-or-die-4.jpg"
+      ]
+    },
+    {
+      "titulo": "Encuentra el auto",
+      "texto": [
+        "Baja corriendo detrás de Dre'Quan hasta el estacionamiento. Usa el botón de la bocina de la alarma y sigue el sonido hasta el lado este del estacionamiento, donde el auto está en uno de los lugares VIP iluminados. Súbete y espera a Dre'Quan."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "ride-or-die__ride-or-die-5.jpg"
+      ]
+    },
+    {
+      "titulo": "Entrégalo en la Speedshop",
+      "texto": [
+        "En cuanto sales del estacionamiento, un miembro de la banda salta al cofre: mueve el auto a la izquierda y a la derecha para tirarlo. Si el guardaespaldas de DWNPLY y la banda Cash City te persiguen, sal del área roja del mapa para perderlos y conduce hasta Stockyard Speedshop para terminar."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "ride-or-die__ride-or-die-6.jpg"
+      ]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

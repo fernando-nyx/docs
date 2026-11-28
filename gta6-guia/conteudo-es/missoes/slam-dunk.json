@@ -1,0 +1,96 @@
+{
+  "slug": "slam-dunk",
+  "ordem": 52,
+  "nome": "Slam Dunk",
+  "capitulo": 2,
+  "tipo": "principal",
+  "quem_passa": "Dunk",
+  "personagem": "Lucia",
+  "conta_100": "Sí",
+  "recompensa": "$1.700 (+ cerca de $1.000 saqueando a Bill)",
+  "resumo": "Lucia y Dunk secuestran al Doctor Bill en busca de analgésicos, escapan de una emboscada de los Kolts y sobreviven a un tiroteo en una pista de aterrizaje.",
+  "objetivos": [
+    "Encuentra a Dunk en el tráiler",
+    "Atrapa al Doctor Bill",
+    "Ve a los muelles",
+    "Recupera al Doctor Bill",
+    "Sobrevive al encuentro",
+    "Lleva a Dunk de vuelta al tráiler"
+  ],
+  "passos": [
+    {
+      "titulo": "Encuentra a Dunk en el tráiler",
+      "texto": [
+        "Después de las otras misiones del Capítulo 2 y de las dos llamadas de Dunk en Got Pills?, la misión queda marcada en su tráiler en Port Gellhorn. Sigue a Dunk hasta un punto detrás de un contenedor de basura y espera a que el Doctor Bill aparezca en la tienda de conveniencia."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "slam-dunk__slam-dunk-opening.jpeg"
+      ]
+    },
+    {
+      "titulo": "Atrapa al Doctor Bill",
+      "texto": [
+        "El tiempo avanza hasta la tarde y llega Bill. En la tienda, finge no conocer a Dunk. Síguelo hasta su auto, donde Dunk saca un arma y lo obliga a subir. Bill explica que está retirado y sin acceso a recetas, pero que hacía negocios con la pandilla Kolts."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "slam-dunk__slam-dunk-dr-bill.jpeg"
+      ]
+    },
+    {
+      "titulo": "Ve a los muelles",
+      "texto": [
+        "Conduce hasta los muelles donde esperan los Kolts. Te abren el portón: avanza despacio detrás del hombre que camina delante del auto. La pandilla sospecha de la visita sorpresa y abre fuego, así que da marcha atrás rápido, sal del complejo y despista a los Kolts."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "slam-dunk__slam-dunk-docks.jpeg"
+      ]
+    },
+    {
+      "titulo": "Recupera al Doctor Bill",
+      "texto": [
+        "Bill llama a Declan, su contacto en los Kolts, y luego salta del auto y queda inconsciente al intentar huir. Ve a buscarlo; lo meten en el maletero automáticamente."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": []
+    },
+    {
+      "titulo": "Sobrevive al encuentro",
+      "texto": [
+        "Conduce hasta el punto de encuentro en la pista de aterrizaje al suroeste de Port Gellhorn. Los Kolts matan a Bill en cuanto llegan y te apuntan con sus armas. Elimínalos a todos, incluidos los que están dentro de los edificios; quédate a cubierto y cúrate con Zombix si hace falta. Después entra en el edificio principal en medio de la zona, donde Dunk toma las pastillas."
+      ],
+      "dicas": [
+        "Saquea el cuerpo de Bill antes de irte para ganar cerca de $1.000 extra."
+      ],
+      "lista": [],
+      "imagens": [
+        "slam-dunk__slam-dunk-meeting.jpeg"
+      ]
+    },
+    {
+      "titulo": "Lleva a Dunk de vuelta al tráiler",
+      "texto": [
+        "Lleva a Dunk a casa. Luego Lucia le entrega los analgésicos a Jason en el motel. Dunk ahora trabaja como perista, y cuando llama al día siguiente manda $1.700 y marca dos lugares de atraco en el mapa."
+      ],
+      "dicas": [
+        "Al elegir un auto para huir, piensa en el valor y el costo de registro de cada uno: Imponte '82 Runner ($780 / $6.400), Declasse '98 Burrito ($925 / $8.000, mejor venderlo) y Bravado '95 Bison 900 ($900 / $7.400). La policía llega pronto, así que no tardes."
+      ],
+      "lista": [],
+      "imagens": [
+        "slam-dunk__slam-dunk-ending.jpeg"
+      ]
+    }
+  ],
+  "recompensas": [
+    "$1.700 enviados por Dunk al día siguiente",
+    "Cerca de $1.000 saqueando el cuerpo de Bill",
+    "Dos lugares de atraco marcados en el mapa"
+  ],
+  "trofeus": []
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "down-to-earth",
+  "ordem": 22,
+  "nome": "Down to Earth",
+  "capitulo": 1,
+  "tipo": "principal",
+  "quem_passa": "Brian Heder",
+  "personagem": "Jason",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Jason lleva a Lucia en un vuelo de contrabando para Brian: recogen un paquete en Bobcat Bay, se enfrentan a los contrabandistas, hacen las entregas y corren a casa antes de que llegue el oficial de libertad condicional de Lucia.",
+  "objetivos": [
+    "Encuentra a Brian en la marina",
+    "Limpia el bote",
+    "Vuela hasta Bobcat Bay",
+    "Resuelve la situación con los contrabandistas",
+    "Haz las entregas",
+    "Corre a casa"
+  ],
+  "passos": [
+    {
+      "titulo": "Encuentra a Brian en la marina",
+      "texto": [
+        "Con Clean Up After Donnie y Buck Me completadas, habla con Brian en la oficina de la marina y síguelo hasta Cal y uno de los botes."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["down-to-earth__down-to-earth-brian.jpg"]
+    },
+    {
+      "titulo": "Limpia el bote",
+      "texto": [
+        "El bote necesita un lavado a presión. Toma la hidrolavadora del suelo y lava hasta que desaparezca toda la suciedad verde. Lucia aparece a mitad de la tarea, curiosa por ver qué implica realmente el \"trabajo\" de Jason."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["down-to-earth__down-to-earth-clean.jpg"]
+    },
+    {
+      "titulo": "Vuela hasta Bobcat Bay",
+      "texto": [
+        "Sube al hidroavión con Lucia y vuela hasta el marcador en el extremo noroeste de Mariana County. Amariza cerca del bote que está esperando. Los contrabandistas tiran un paquete al mar; Lucia controla el avión mientras tú lo pescas con la caña."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["down-to-earth__down-to-earth-fly.jpg"]
+    },
+    {
+      "titulo": "Resuelve la situación con los contrabandistas",
+      "texto": [
+        "A los contrabandistas no les pagaron como esperaban y tú no trajiste dinero, así que la cosa termina en tiroteo. Elimínalos. Dispararles a los brazos y las piernas los mantiene vivos y da reputación Professional; matarlos da una reputación más violenta. Los dos enfoques funcionan."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": []
+    },
+    {
+      "titulo": "Haz las entregas",
+      "texto": [
+        "Vuela hasta los tres puntos marcados y amariza en cada uno; Lucia suelta los paquetes por ti. Después de la segunda entrega, la guardia costera sospecha, así que Lucia tira el tercer paquete con el avión todavía en el aire."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["down-to-earth__down-to-earth-drops.jpg"]
+    },
+    {
+      "titulo": "Corre a casa",
+      "texto": [
+        "Lucia se da cuenta de que tiene 30 llamadas perdidas del oficial de libertad condicional, que va camino a la casa de Jason. Amariza en el muelle y vuelve corriendo. Esconde las drogas en la lavadora debajo de la casa mientras Lucia entretiene al oficial en la entrada, y luego ve a respaldarla. Ella inventa una excusa y él se va.",
+        "Después de la escena, Lucia le enseña a Jason a meditar en la terraza. Esto desbloquea el primero de los 18 Meditation Spots del juego."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["down-to-earth__down-to-earth-hurry.jpg"]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

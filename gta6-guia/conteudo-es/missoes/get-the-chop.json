@@ -1,0 +1,30 @@
+{
+  "slug": "get-the-chop",
+  "ordem": 16,
+  "nome": "Get The Chop",
+  "capitulo": 1,
+  "tipo": "secundaria",
+  "quem_passa": "Lucia Caminos",
+  "personagem": "Jason",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Jason se renueva el look con un nuevo corte de cabello en el salón Barnacle Beauties antes de que vuelva Lucia.",
+  "objetivos": [
+    "Hazte un corte de cabello nuevo"
+  ],
+  "passos": [
+    {
+      "titulo": "Hazte un corte de cabello nuevo",
+      "texto": [
+        "Entra en el salón Barnacle Beauties, al lado de la joyería de Buy Lucia a Necklace. Habla con el peluquero y paga cualquier corte nuevo. También puedes cambiar el color del cabello y recortar o arreglar la barba."
+      ],
+      "dicas": [
+        "A diferencia de la ropa, los cortes de cabello no quedan desbloqueados. Si después quieres volver a un look anterior, tendrás que pagar de nuevo."
+      ],
+      "lista": [],
+      "imagens": ["get-the-chop__hairstyle-cut.jpg"]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

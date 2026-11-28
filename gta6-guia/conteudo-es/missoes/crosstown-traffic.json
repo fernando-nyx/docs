@@ -1,0 +1,93 @@
+{
+  "slug": "crosstown-traffic",
+  "ordem": 79,
+  "nome": "Crosstown Traffic",
+  "capitulo": 3,
+  "tipo": "principal",
+  "quem_passa": "Raul Bautista",
+  "personagem": "Jason y Lucia",
+  "conta_100": "Sí",
+  "recompensa": "$3.000",
+  "resumo": "Jason sigue lanchas de la banda por el río mientras Lucia presiona a uno de los hermanos Guardia en el metro; al final, los dos secuestran una lancha y escapan de la persecución.",
+  "objetivos": [
+    "Sigue las lanchas",
+    "Toma el metro",
+    "Enfrenta al hermano Guardia",
+    "Secuestra la lancha",
+    "Detén el tren",
+    "Defiende la lancha"
+  ],
+  "passos": [
+    {
+      "titulo": "Sigue las lanchas",
+      "texto": [
+        "La misión se puede iniciar con Lucia en el Courtyard Bar, en Stockyard, o con Jason en el astillero de La Perle; cualquiera de los dos la inicia para ambos.",
+        "Después de la escena inicial, Jason sigue las lanchas río abajo en moto. Mantente en los caminos de tierra de la orilla para seguirles el ritmo."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "crosstown-traffic__crosstown-traffic-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Toma el metro",
+      "texto": [
+        "En el punto de entrega, el juego pasa a Lucia, que pierde el tren por poco. Toma uno de los vehículos estacionados después de los torniquetes (patineta eléctrica o bicicleta, por ejemplo) o corre por debajo de las vías elevadas indicadas en el minimapa hasta la siguiente estación, sube la escalera y súbete al último vagón."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "crosstown-traffic__crosstown-traffic-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Enfrenta al hermano Guardia",
+      "texto": [
+        "Ve al frente del vagón e intimida al miembro de la banda. Con él en el piso, presiónalo y quítale el teléfono para obligarlo a hacer la llamada."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "crosstown-traffic__crosstown-traffic-3.jpg"
+      ]
+    },
+    {
+      "titulo": "Secuestra la lancha",
+      "texto": [
+        "Con Jason, derriba a los dos tiradores del muelle y vuelve a la moto. Sigue el camino (Karim te dice que gires a la derecha en el puente) hasta que un salto te deja en una de las lanchas. Dispara primero a la tripulación de la lancha más cercana, luego al tirador de la lancha objetivo, y salta a ella cuando estés cerca."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "crosstown-traffic__crosstown-traffic-4.jpg"
+      ]
+    },
+    {
+      "titulo": "Detén el tren",
+      "texto": [
+        "De vuelta con Lucia, más miembros de la banda atacan en el vagón: derríbalos cuerpo a cuerpo y presiona el botón de parada de emergencia al fondo del tren antes de la siguiente estación."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "crosstown-traffic__crosstown-traffic-5.jpg"
+      ]
+    },
+    {
+      "titulo": "Defiende la lancha",
+      "texto": [
+        "Lucia salta a la lancha mientras Jason la pilotea. Abre los asientos traseros para tomar un fusil de asalto y un chaleco; aquí la munición es infinita. Derriba a los pilotos de las Seasharks y lanchas que los persiguen, y después a la Guardia Costera. Dispárale al piloto del helicóptero a través del parabrisas para derribarlo al instante. La persecución termina cuando Karim tira contenedores desde un puente para bloquear a los perseguidores."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "crosstown-traffic__crosstown-traffic-6.jpg"
+      ]
+    }
+  ],
+  "recompensas": [
+    "$3.000"
+  ],
+  "trofeus": []
+}

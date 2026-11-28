@@ -1,0 +1,33 @@
+{
+  "slug": "painkiller-supplier",
+  "ordem": 49,
+  "nome": "Got Pills?",
+  "capitulo": 2,
+  "tipo": "principal",
+  "quem_passa": "Dunk",
+  "personagem": "Lucia",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Misión de espera: aguarda las dos llamadas de Dunk sobre los analgésicos, que desbloquean Slam Dunk.",
+  "objetivos": [
+    "Espera la llamada de Dunk"
+  ],
+  "passos": [
+    {
+      "titulo": "Espera la llamada de Dunk",
+      "texto": [
+        "Esta misión no tiene marcador en el mapa: aparece en la lista después de Girls' Trip y se completa sola. Dunk llama después de algunos días en el juego, y la mejor forma de acelerarlo es hacer las otras misiones disponibles, como Pick Up a Gun, Moses, New Look, How Do I Look? y Ambulance Chaser.",
+        "Después de la primera llamada, la misión cambia a \"Dunk Will Be in Touch\" y tienes que esperar una segunda llamada, que desbloquea Slam Dunk. También puedes intentar llamar a Dunk por teléfono antes de que él llame: puede desbloquear Slam Dunk en el acto."
+      ],
+      "dicas": [
+        "Tres gatos viven por el Starlet Motel: háblales con cariño hasta que se acerquen, luego acarícialos y dales comida para obtener un refuerzo de Focus, puntos de perfil criminal Professional y algo de progreso hacia el siguiente nivel de Focus."
+      ],
+      "lista": [],
+      "imagens": [
+        "painkiller-supplier__got-pills-1.jpg"
+      ]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}
