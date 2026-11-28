@@ -1,0 +1,84 @@
+{
+  "slug": "ring-the-bell",
+  "ordem": 31,
+  "nome": "Ring the Bell!",
+  "capitulo": 1,
+  "tipo": "perdivel",
+  "quem_passa": "Cal Hampton",
+  "personagem": "Jason",
+  "conta_100": "No",
+  "recompensa": "2 desbloqueos (White Rusty Anchor T-Shirt y Rusty Anchor Cap)",
+  "resumo": "Cal invita a Jason a tomar algo en el Rusty Anchor y, completamente borracho, necesita que lo lleven a casa.",
+  "aviso": "Misión perdible: solo está disponible en el Capítulo 1; ve al Rusty Anchor antes de encontrarte con Brian en Swamped.",
+  "objetivos": [
+    "Responde el mensaje de Cal",
+    "Tómate un trago con Cal",
+    "Decide si lo llevas a casa",
+    "Lleva a Cal hasta el auto",
+    "Lleva a Cal a casa"
+  ],
+  "passos": [
+    {
+      "titulo": "Responde el mensaje de Cal",
+      "texto": [
+        "Después de Day Release, mientras Jason conduce hacia la marina para encontrarse con Brian al comienzo de Swamped, Cal manda un mensaje diciendo que va al Rusty Anchor, el bar frente al mar de Key Lento. Puedes rechazarlo, pero lo volverá a mandar. Para jugar esta misión, ve al Rusty Anchor antes de encontrarte con Brian."
+      ],
+      "dicas": [
+        "Ring the Bell! es perdible: solo existe en el Capítulo 1, así que pasa por el Rusty Anchor antes de seguir con Swamped."
+      ],
+      "lista": [],
+      "imagens": []
+    },
+    {
+      "titulo": "Tómate un trago con Cal",
+      "texto": [
+        "Cal está en la parte de atrás, cerca del bar, conversando con Rhonda, la dueña de la iguana Princess que Jason puede rescatar en Coming Home. Cal le ofrece un shot a Jason y la decisión es tuya.",
+        "Si aceptas, enseguida sirve dos más: tómatelos también y Jason queda mareado, con la pantalla borrosa y los controles más torpes. Si rechazas, Cal se lo toma bien, pero sigue bebiendo de todas formas."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["ring-the-bell__ring-bell-1.jpg"]
+    },
+    {
+      "titulo": "Decide si lo llevas a casa",
+      "texto": [
+        "Cal entra en el Rusty Anchor y llama a Jason. Síguelo y habla con él: ya bastante borracho, te pide que lo lleves a casa. Elige Give Ride Home para continuar o Give It a Minute para darle largas.",
+        "Si le das largas, tienes una oportunidad más de aceptar; rechazar otra vez termina la misión sin recompensa. Incluso después de aceptar puedes irte, pero abandonar a Cal también significa quedarte sin recompensa."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": []
+    },
+    {
+      "titulo": "Lleva a Cal hasta el auto",
+      "texto": [
+        "Sigue a Cal afuera, donde se detiene a orinar en las plantas (aquí hay una interacción opcional). Ayúdalo a levantarse cuando se caiga y luego ábrele la puerta del copiloto de tu auto."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["ring-the-bell__ring-bell-2.jpg"]
+    },
+    {
+      "titulo": "Lleva a Cal a casa",
+      "texto": [
+        "Lleva a Cal de vuelta a su casa. Si Jason se tomó los shots, ahora está conduciendo borracho y es más difícil mantener el auto derecho, así que ve despacio. Al llegar, ayuda a Cal a subir la escalera para completar la misión."
+      ],
+      "dicas": [
+        "Un tiempo después, Cal le manda un mensaje a Jason para que vaya a buscar el premio del concurso de camisetas mojadas del Rusty Anchor. Esto desbloquea la White Rusty Anchor T-Shirt y la Rusty Anchor Cap en el bar: si te saltas Ring the Bell!, nunca podrás comprarlas."
+      ],
+      "lista": [],
+      "imagens": ["ring-the-bell__ring-bell-3.jpg"]
+    },
+    {
+      "titulo": "Cómo desbloquear",
+      "texto": [
+        "Llega por mensaje de Cal después de Day Release, mientras Jason conduce hacia la marina para encontrarse con Brian en Swamped: ve al Rusty Anchor antes de encontrarte con Brian. Solo está disponible en el Capítulo 1."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": []
+    }
+  ],
+  "recompensas": ["2 desbloqueos: White Rusty Anchor T-Shirt y Rusty Anchor Cap a la venta en el Rusty Anchor"],
+  "trofeus": []
+}

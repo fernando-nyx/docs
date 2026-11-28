@@ -1,0 +1,70 @@
+{
+  "slug": "another-life",
+  "ordem": 97,
+  "nome": "Another Life",
+  "capitulo": 4,
+  "tipo": "principal",
+  "quem_passa": "Lucia Caminos",
+  "personagem": "Lucia",
+  "conta_100": "Sí",
+  "recompensa": "Cuenta BuckMe Black (límite de $2.000.000)",
+  "resumo": "Un flashback de la última mañana de Lucia con su hijo Tomas, antes de que la arrestaran.",
+  "objetivos": [
+    "Flashback",
+    "Ve cómo está Tomas",
+    "Calma a Tomas",
+    "Baila con Tomas"
+  ],
+  "passos": [
+    {
+      "titulo": "Flashback",
+      "texto": [
+        "La misión empieza justo después de Ocean Beach, cuando el juego pasa a Lucia. Es un flashback de su última mañana con Tomas y de las horas antes de que la arrestaran. Empieza tomando el teléfono de la mesa."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "another-life__another-life-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Ve cómo está Tomas",
+      "texto": [
+        "Ve al cuarto al final del pasillo y saca a Tomas de la cuna."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "another-life__another-life-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Calma a Tomas",
+      "texto": [
+        "Llévalo de vuelta a la sala e interactúa con las cosas de ahí para calmarlo. Cuando se indique, sube el volumen de la radio del mostrador."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "another-life__another-life-3.jpg"
+      ]
+    },
+    {
+      "titulo": "Baila con Tomas",
+      "texto": [
+        "Sigue las indicaciones para bailar por la sala con Tomas. Vienen algunas escenas más, la misión termina y se desbloquea el trofeo Vice City, Baby!."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "another-life__another-life-4.jpg"
+      ]
+    }
+  ],
+  "recompensas": [
+    "Cuenta BuckMe Black (límite de $2.000.000)"
+  ],
+  "trofeus": [
+    "Vice City, Baby!"
+  ]
+}

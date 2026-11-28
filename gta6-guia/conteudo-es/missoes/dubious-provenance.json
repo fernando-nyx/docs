@@ -1,0 +1,141 @@
+{
+  "slug": "dubious-provenance",
+  "ordem": 66,
+  "nome": "Dubious Provenance",
+  "capitulo": 3,
+  "tipo": "principal",
+  "quem_passa": "Jason Duval y Lucia Caminos",
+  "personagem": "Jason y Lucia",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "La pareja intenta tasar la estatua en una tienda de antigüedades de Capri, se la confía al comerciante Benedict Halifax y tiene que darle caza cuando él desaparece con la pieza.",
+  "aviso": "El reloj Crowex solo se ofrece en la primera conversación con Halifax, y si nunca entregas la estatua las partes 2 y 3 desaparecen al final del Capítulo 3.",
+  "objetivos": [
+    "Ve a la tienda de antigüedades en Capri",
+    "Encuentra a Evelyn y Halifax",
+    "Entra a la fuerza en Evelyn Andrews Antiques",
+    "Busca a Halifax en el motel",
+    "Ve a la casa de Maryam",
+    "Persigue a Halifax",
+    "Resuelve la situación con Halifax"
+  ],
+  "passos": [
+    {
+      "titulo": "Ve a la tienda de antigüedades en Capri",
+      "texto": [
+        "Empieza la misión interactuando con la bolsa del armario del apartamento de Bayside. Ve a Capri, en el extremo oeste del mapa, en auto o con un RydeMe para ahorrar tiempo. Intenta abrir la puerta principal de la tienda de antigüedades y subes automáticamente."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "dubious-provenance__dubious-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Encuentra a Evelyn y Halifax",
+      "texto": [
+        "La dueña, Evelyn Andrews, se niega a mirar la estatua: o es una falsificación increíble o es robada, y los quiere fuera de ahí. Su colega, el comerciante británico de antigüedades Benedict Halifax, los alcanza y se ofrece a tasarla por su cuenta, dejando su valiosísimo reloj como garantía.",
+        "¿Le entregas la estatua a Halifax? Mira las dos opciones abajo."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "dubious-provenance__dubious-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Elección: aceptar",
+      "texto": [
+        "Halifax se queda con la estatua y te da su reloj, el Crowex Octane \"Bobby Ambrose\", que puedes usar desde el menú Accessories > Watches en un armario. Afecta a las partes 2 y 3."
+      ],
+      "dicas": [],
+      "lista": [
+        "Recompensa: Crowex Octane \"Bobby Ambrose\"",
+        "Continúa en la parte 2"
+      ],
+      "imagens": []
+    },
+    {
+      "titulo": "Elección: rechazar",
+      "texto": [
+        "Obtienes un objetivo opcional de llamar a Halifax después y entregarle la estatua. Si nunca lo haces, él desaparece al final del Capítulo 3 y no juegas las partes 2 y 3.",
+        "También aparece un objetivo opcional de explorar Capri juntos. Visitar cualquier tienda o salir de la ciudad lo completa, sin necesidad de hacer nada ahí."
+      ],
+      "dicas": [
+        "El reloj Crowex es perdible: Halifax solo lo ofrece la primera vez."
+      ],
+      "lista": [
+        "El reloj Crowex es perdible",
+        "La historia sigue de cualquier forma"
+      ],
+      "imagens": [
+        "dubious-provenance__dubious-3.jpg"
+      ]
+    },
+    {
+      "titulo": "Entra a la fuerza en Evelyn Andrews Antiques",
+      "texto": [
+        "Halifax nunca responde, así que vuelve a la tienda de antigüedades en Capri. El tiempo pasa hasta que Evelyn se va. Puedes forzar la puerta principal, pero hay una forma más discreta.",
+        "Ve por la parte de atrás: sube la escalera, salta al techo más bajo y entra por la ventana que está sobre el aire acondicionado. Ábrele la puerta a Jason y revisa el cajón del escritorio en la esquina norte de la sala."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "dubious-provenance__dubious-provenance-part-2-2.jpg",
+        "dubious-provenance__dubious-provenance-part-2-3.jpg"
+      ]
+    },
+    {
+      "titulo": "Busca a Halifax en el motel",
+      "texto": [
+        "Ahora tienes la dirección del motel de al lado. Habla con uno de los huéspedes, que te indica una habitación en el piso de arriba, en el lado oeste, y toca la puerta: Halifax está en la habitación 111 del Sweet Bay Inn. Después de la escena, elige si confías en él. Confiar pausa la misión otra vez hasta que vuelvas más tarde a la tienda de antigüedades; no confiar los lleva a la tienda con él, donde noquea a Evelyn y huye. Los dos caminos llevan a la misma persecución."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "dubious-provenance__dubious-provenance-part-2-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Ve a la casa de Maryam",
+      "texto": [
+        "Después de otra desaparición de Halifax, Evelyn se pone en contacto con información. Vuelve a la tienda de antigüedades para hablar con ella, y te da la dirección de una casa en el noroeste de la ciudad donde cree que está él."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "dubious-provenance__dubious-provenance-part3-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Persigue a Halifax",
+      "texto": [
+        "Halifax huye en bote y Jason salta a un Seashark para perseguirlo. Acércate y mantén presionado el botón para saltar a su bote. Él choca y sale corriendo, así que nada hasta la orilla y sigue tras él. Cuando roba un carrito de golf, toma la moto del patio y síguelo. Le echa gas pimienta a Jason y el juego pasa a Lucia cuando él cruza corriendo frente a su auto: baja del auto, usa el Focus y dispárale en la pierna."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "dubious-provenance__dubious-provenance-part3-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Resuelve la situación con Halifax",
+      "texto": [
+        "Acércate a Halifax para que deje de correr y llama a Jason desde el teléfono de Lucia. Cuando llega Jason, recuperan la estatua y eligen si le disparan a Halifax o le perdonan la vida: la elección solo afecta al perfil criminal."
+      ],
+      "dicas": [
+        "Después, saquea cerca de $2.500 en joyas y dinero del contenedor de almacenamiento y toma el '32 Hustler estacionado ahí para quedártelo o venderlo."
+      ],
+      "lista": [],
+      "imagens": [
+        "dubious-provenance__dubious-provenance-part3-3.jpg"
+      ]
+    }
+  ],
+  "recompensas": [
+    "Reloj Crowex Octane \"Bobby Ambrose\" (si entregas la estatua en la primera oferta)",
+    "Cerca de $2.500 en joyas y dinero en el contenedor",
+    "Auto '32 Hustler"
+  ],
+  "trofeus": []
+}

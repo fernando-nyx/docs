@@ -1,0 +1,35 @@
+{
+  "slug": "get-your-wheels",
+  "ordem": 68,
+  "nome": "Get Your Wheels",
+  "capitulo": 3,
+  "tipo": "opcional",
+  "quem_passa": "",
+  "personagem": "",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Los autos de Jason y Lucia fueron incautados después de la huida del Capítulo 2: recupera uno con Scooter Bros o registra un auto nuevo.",
+  "objetivos": [
+    "Consigue un vehículo para Vice City"
+  ],
+  "passos": [
+    {
+      "titulo": "Consigue un vehículo para Vice City",
+      "texto": [
+        "Después de la huida al final del Capítulo 2, la policía reconoció los autos de Jason y Lucia y ordenó incautarlos. Completas la misión de una de estas dos formas:"
+      ],
+      "dicas": [
+        "Recuperar el auto de uno de los personajes ya completa la misión, pero los dos autos fueron incautados, así que puedes recuperar ambos si quieres."
+      ],
+      "lista": [
+        "Recuperar un auto incautado: usa la app Scooter Bros y paga la tarifa de retiro y entrega, de unos $700 a $900.",
+        "Registrar un auto nuevo: lleva cualquier vehículo a un Pay 'n' Spray y regístralo. Necesitas un espacio libre para vehículo registrado, así que quizá tengas que comprar otro garaje antes."
+      ],
+      "imagens": [
+        "get-your-wheels__get-your-wheels-1.jpg"
+      ]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

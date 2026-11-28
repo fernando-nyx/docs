@@ -1,0 +1,78 @@
+{
+  "slug": "pool-day",
+  "ordem": 98,
+  "nome": "Pool Day",
+  "capitulo": 4,
+  "tipo": "principal",
+  "quem_passa": "Jason Duval y Lucia Caminos",
+  "personagem": "Jason y Lucia",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Jason y Lucia disfrutan la piscina del Y Hotel, donde conocen a Eddie Acosta, y después caminan por la playa.",
+  "objetivos": [
+    "Reúnete con Lucia en el balcón",
+    "Consíguele un trago a Lucia",
+    "Conoce a Eddie Acosta",
+    "Observa a la gente",
+    "Camina por la playa"
+  ],
+  "passos": [
+    {
+      "titulo": "Reúnete con Lucia en el balcón",
+      "texto": [
+        "Pool Day empieza justo después de Another Life, cuando vuelves a Jason en la suite del Y Hotel. No está marcada como misión normal: ve al balcón a hablar con Lucia (si intentas salir de la suite, te llama de vuelta) y acepta bajar a la piscina."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "pool-day__pool-day-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Consíguele un trago a Lucia",
+      "texto": [
+        "Después de acomodarte en la cabaña, levántate y pasa junto a la piscina por la derecha hasta el bar para pedirle un Tequila Sunrise a Lucia."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "pool-day__pool-day-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Conoce a Eddie Acosta",
+      "texto": [
+        "De regreso, un hombre llamado Eddie Acosta te detiene y te invita a una fiesta. Puedes aceptar o rechazar, pero te invita de todos modos, y la misión opcional Attend Eddie Acosta's Party aparece en el mapa para después."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "pool-day__pool-day-3.jpg"
+      ]
+    },
+    {
+      "titulo": "Observa a la gente",
+      "texto": [
+        "Llévale el trago a Lucia, siéntate con ella y observa el movimiento. Mira al hombre que flota en el flamenco inflable y adivina su profesión, luego al grupo de la izquierda, donde uno se parece a Cal, y por último a la mujer de sombrero grande sentada en el borde de la piscina, a la derecha."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "pool-day__pool-day-4.jpg"
+      ]
+    },
+    {
+      "titulo": "Camina por la playa",
+      "texto": [
+        "Cuando Lucia se levante, síguela hasta la playa para terminar la misión. Valentina llama poco después y las dos siguientes misiones aparecen en el mapa."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "pool-day__pool-day-5.jpg"
+      ]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

@@ -1,0 +1,92 @@
+{
+  "slug": "ocean-beach",
+  "ordem": 96,
+  "nome": "Ocean Beach",
+  "capitulo": 4,
+  "tipo": "principal",
+  "quem_passa": "Jason Duval y Lucia Caminos",
+  "personagem": "Jason y Lucia",
+  "conta_100": "Sí",
+  "recompensa": "1 desbloqueo",
+  "resumo": "Después del atraco, Jason y Lucia dejan el departamento de Bayside y se mudan a una suite en el Y Hotel, donde Valentina les presenta al conserje Santino.",
+  "objetivos": [
+    "Sal del departamento",
+    "Conduce hasta el Y Hotel",
+    "Reúnete con Valentina",
+    "Encuentra la habitación 701",
+    "Explora la suite",
+    "Celebra en el balcón"
+  ],
+  "passos": [
+    {
+      "titulo": "Sal del departamento",
+      "texto": [
+        "Después de The Cartel Heist, puedes volver directo al departamento de Bayside o iniciar la misión la próxima vez que pases por ahí. Jason y Lucia juntan sus cosas y dejan el departamento para siempre."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "ocean-beach__ocean-beach-0.jpg"
+      ]
+    },
+    {
+      "titulo": "Conduce hasta el Y Hotel",
+      "texto": [
+        "Ve al Y Hotel, en el lado de Vice Beach de la ciudad. El valet se queda con el auto en la entrada, así que solo entra."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "ocean-beach__ocean-beach-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Reúnete con Valentina",
+      "texto": [
+        "Valentina espera en el lado derecho del vestíbulo. La suite es parte de su esquema de lavado de dinero: te presenta a Santino, el conserje, y promete arreglar una reunión con Abraham Gonzalez, famoso abogado de Vice City que puede ayudar a Jason y Lucia a empezar una vida nueva. Síguela hasta el ascensor."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "ocean-beach__ocean-beach-2_copy.jpg"
+      ]
+    },
+    {
+      "titulo": "Encuentra la habitación 701",
+      "texto": [
+        "Sube en ascensor al 7.º piso, gira a la izquierda y ve hasta el final del pasillo para llegar a la habitación 701."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "ocean-beach__ocean-beach-3.jpg"
+      ]
+    },
+    {
+      "titulo": "Explora la suite",
+      "texto": [
+        "Explora el lugar nuevo mientras Lucia abre cada ambiente. Cuando abra el dormitorio, interactúa con el clóset: hay ropa nueva disponible a partir de este capítulo."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "ocean-beach__ocean-beach-4.jpg"
+      ]
+    },
+    {
+      "titulo": "Celebra en el balcón",
+      "texto": [
+        "Sigue a Lucia hasta que salga al balcón y hable del champán. Vuelve adentro, toma dos copas del mostrador y llévale una para completar la misión."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "ocean-beach__ocean-beach-5.jpg"
+      ]
+    }
+  ],
+  "recompensas": [
+    "1 desbloqueo (suite en el Y Hotel)"
+  ],
+  "trofeus": []
+}

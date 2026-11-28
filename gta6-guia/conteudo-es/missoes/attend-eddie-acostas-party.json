@@ -1,0 +1,89 @@
+{
+  "slug": "attend-eddie-acostas-party",
+  "ordem": 99,
+  "nome": "Attend Eddie Acosta's Party",
+  "capitulo": 4,
+  "tipo": "secundaria",
+  "quem_passa": "Eddie Acosta",
+  "personagem": "Jason y Lucia",
+  "conta_100": "Sí",
+  "recompensa": "Ninguna (pagarle a Eddie cuesta $50.000)",
+  "resumo": "Vas solo a la fiesta de Eddie Acosta en Heathcliff Heights y descubres que es una estafa: te encierra en la terraza y exige una \"inversión\" en cripto.",
+  "objetivos": [
+    "Conoce a Eddie",
+    "Ve a Heathcliff Heights",
+    "Reúnete con Eddie en el ascensor",
+    "Después de la terraza"
+  ],
+  "passos": [
+    {
+      "titulo": "Cómo conoces a Eddie",
+      "texto": [
+        "Al principio del Capítulo 4, habla con Lucia en el balcón de la habitación del Y Hotel y acepta ir a la piscina para empezar Pool Day. En el bar, un entusiasta de las cripto llamado Eddie Acosta te saca conversación."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "attend-eddie-acostas-party__pool-day-3.jpg"
+      ]
+    },
+    {
+      "titulo": "Ve a Heathcliff Heights",
+      "texto": [
+        "Unos días después de Pool Day, Eddie te manda una invitación por mensaje y el edificio aparece marcado en el centro de Vice City. Ve con Jason o con Lucia, pero solo. Llamas a Eddie automáticamente al entrar al vestíbulo."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "attend-eddie-acostas-party__eddie-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Reúnete con Eddie en el ascensor",
+      "texto": [
+        "Eddie sale del ascensor y se la pasa vendiéndote su proyecto cripto durante la subida. En cuanto pisas la terraza, cierra la puerta con llave: la fiesta es una trampa y exige una \"inversión\" de $50.000.",
+        "Tú decides si pagas o no los $50.000."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "attend-eddie-acostas-party__eddie-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Elección: pagar",
+      "texto": [
+        "Abre la puerta y viene hacia ti, pero lo único que recibes es un NFT sin valor en el teléfono."
+      ],
+      "dicas": [],
+      "lista": [
+        "Costo: -$50.000"
+      ],
+      "imagens": []
+    },
+    {
+      "titulo": "Elección: negarte",
+      "texto": [
+        "Niégate en la conversación o dispárale (la puerta es a prueba de balas). Para salir de la terraza, toma la bicicleta y pasa a toda velocidad por los paneles solares para saltar al techo vecino, luego baja en ascensor."
+      ],
+      "dicas": [],
+      "lista": [
+        "Costo: nada"
+      ],
+      "imagens": []
+    },
+    {
+      "titulo": "Después de la terraza",
+      "texto": [
+        "Si no le disparaste, Eddie aparece para hablar después del salto y luego se queda esperando a la próxima víctima cerca del ascensor del vestíbulo. Puedes enfrentarlo ahí, y huye por la puerta del frente. Si le disparaste, huye en el acto. Eddie solo tiene esta misión, y no cuenta para Strangers & Freaks."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "attend-eddie-acostas-party__eddie-3.jpg"
+      ]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

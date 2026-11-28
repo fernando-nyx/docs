@@ -447,17 +447,17 @@ Não chegou o SMS? Confira as 3 paradas de Hamlet (Ss = botão A; G = alavanca p
 
 | # | Referência | Jogo de origem | Onde |
 |---|---|---|---|
-| 1 | Barco **Marquis** do Michael (GPS mostra Los Santos) | GTA 5 | Ao lado da casa do Jason, Key Lento (Cap. 1) |
-| 2 | Cards de times de Liberty City e Los Santos | GTA 4 / GTA 5 | Cards colecionáveis |
+| 1 | Barco **Marquis** do Michael (GPS mostra Los Santos) | GTA V | Ao lado da casa do Jason, Key Lento (Cap. 1) |
+| 2 | Cards de times de Liberty City e Los Santos | GTA IV / GTA V | Cards colecionáveis |
 | 3 | Revólveres **Hawk & Little Morgan** do Vercetti Estate | Vice City | Ultimate Edition |
 | 4 | Estampa de palmeiras nas armas (camisa do Tommy) | Vice City | Vintage Vice City Pack |
 | 5 | **Ocean View Hotel** (1º esconderijo do Tommy) | Vice City | Ocean Beach |
 | 6 | Troféu **In The Beginning…** (drink com vista) | Vice City | Ocean Beach |
-| 7 | Podcast sobre Wade, Floyd e Debra | GTA 5 | Rádio do carro |
-| 8 | Episódio de podcast sobre **Eddie Low** | GTA 4 | Podcast no jogo |
-| 9 | Livro de memórias de um mafioso de Liberty City (cita 2008) | GTA 4 | Mesinha perto da porta dos fundos, casa do Jason |
+| 7 | Podcast sobre Wade, Floyd e Debra | GTA V | Rádio do carro |
+| 8 | Episódio de podcast sobre **Eddie Low** | GTA IV | Podcast no jogo |
+| 9 | Livro de memórias de um mafioso de Liberty City (cita 2008) | GTA IV | Mesinha perto da porta dos fundos, casa do Jason |
 | 10 | **Skunk Ape** (o "Bigfoot") | San Andreas | Cottonmouth Lake |
-| 11 | Participação de **Niko Bellic** ("The Hitman") | GTA 4 | Cap. 5, missão **Taking Liberties** |
+| 11 | Participação de **Niko Bellic** ("The Hitman") | GTA IV | Cap. 5, missão **Taking Liberties** |
 
 **Detalhes úteis:**
 - **Marquis:** não confundir com o barco de pesca no cais de trás (esse é o do trabalho).
@@ -479,7 +479,7 @@ Não chegou o SMS? Confira as 3 paradas de Hamlet (Ss = botão A; G = alavanca p
 | Apartamento de Dexter Morgan | — | — |
 | UFO | — | — |
 | Eclipse de Paul Walker (Fast & Furious) | — | — |
-| Referências a GTA 5 e Red Dead Redemption | — | — |
+| Referências a GTA V e Red Dead Redemption | — | — |
 | Questline do Epsilon Program | — | — |
 | Cameo do Kodak Black | — | — |
 

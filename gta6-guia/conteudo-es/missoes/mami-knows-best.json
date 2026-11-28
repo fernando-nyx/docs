@@ -1,0 +1,104 @@
+{
+  "slug": "mami-knows-best",
+  "ordem": 67,
+  "nome": "Mami Knows Best",
+  "capitulo": 3,
+  "tipo": "principal",
+  "quem_passa": "Mia Caminos",
+  "personagem": "Lucia",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Lucia ayuda a su madre, Mia, a arreglar una propiedad en venta en Hamlet, se enfrenta a un caimán y se venga de la pandilla M7 de la casa de al lado con una excavadora.",
+  "objetivos": [
+    "Encuentra a Mia en Peacock Bay",
+    "Explora la casa",
+    "Limpia la basura del jardín delantero",
+    "Saca el colchón de la piscina",
+    "Enfréntate al caimán",
+    "Destruye la propiedad de la pandilla",
+    "Conduce hasta la oficina de Mia"
+  ],
+  "passos": [
+    {
+      "titulo": "Encuentra a Mia en Peacock Bay",
+      "texto": [
+        "Con Lucia, ve a Peacock Bay a encontrarte con su madre, Mia. Después de la conversación, sube al auto de Mia y conduce hasta el barrio marcado en Hamlet, donde está su primera propiedad en venta."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "mami-knows-best__miami-knows-6.jpg"
+      ]
+    },
+    {
+      "titulo": "Explora la casa",
+      "texto": [
+        "Sigue a Mia adentro y recorre las habitaciones mientras ella evalúa el lugar. No hay forma de vender la casa en ese estado. Vuelve cerca de la entrada y ayuda a Mia a levantarse."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "mami-knows-best__mami-knows-7.jpg"
+      ]
+    },
+    {
+      "titulo": "Limpia la basura del jardín delantero",
+      "texto": [
+        "Recoge los escombros del jardín delantero, llévalos al contenedor azul y tíralos dentro. Sigue mientras Mia habla por teléfono."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "mami-knows-best__mami-knows-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Saca el colchón de la piscina",
+      "texto": [
+        "Después de la escena, vuelve a la puerta principal y sigue a Mia hasta el patio trasero. Interactúa con el colchón y presiona el botón repetidamente para ayudarla a sacarlo de la piscina."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "mami-knows-best__mami-knows-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Enfréntate al caimán",
+      "texto": [
+        "Un caimán salta y agarra la pierna de Mia: dispara rápido para salvarla. Si tardas, Mia muere y la misión falla. Después, una escena muestra a madre e hija riéndose juntas."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "mami-knows-best__mami-knows-3.jpg"
+      ]
+    },
+    {
+      "titulo": "Destruye la propiedad de la pandilla",
+      "texto": [
+        "Miembros de la pandilla M7, que viven al lado, les apuntan con armas y les dicen que se mantengan lejos. Cuando se van, Mia sugiere devolverles el golpe: súbete a la excavadora al otro lado de la calle, llévala hasta la casa y destruye el edificio y los autos de la entrada. Cierra la garra para agarrar los autos y destrozarlos. Destruir la casa es opcional, pero todo el daño que hagas aquí es permanente."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "mami-knows-best__mami-knows-4.jpg"
+      ]
+    },
+    {
+      "titulo": "Conduce hasta la oficina de Mia",
+      "texto": [
+        "Cuando hayas causado suficiente destrozo, vuelve al auto de Mia y conduce hasta su oficina, ahí cerca, para completar la misión."
+      ],
+      "dicas": [
+        "Justo después de la misión, Lucia llama a su tía Lorena, lo que desbloquea la opción de enviarle $5.000 con la app BuckMe, de una vez o en partes más pequeñas."
+      ],
+      "lista": [],
+      "imagens": [
+        "mami-knows-best__mami-knows-5.jpg"
+      ]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

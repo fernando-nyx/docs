@@ -62,11 +62,11 @@
 | - [ ] | Vice City Narcos | 24 | |
 | - [ ] | Vice City Manatees | 24 | |
 | - [ ] | Vice City Club De Fútbol | 30 | |
-| - [ ] | Liberty City Swingers | 24 | Beisebol (referência a GTA 4) |
+| - [ ] | Liberty City Swingers | 24 | Beisebol (referência a GTA IV) |
 | - [ ] | Liberty City Penetrators | 24 | Basquete |
 | - [ ] | Liberty City Wrath | 24 | Futebol americano |
-| - [ ] | Los Santos Corkers | 24 | Beisebol (GTA 5) |
-| - [ ] | Los Santos Panic | 24 | Basquete (GTA 5) |
+| - [ ] | Los Santos Corkers | 24 | Beisebol (GTA V) |
+| - [ ] | Los Santos Panic | 24 | Basquete (GTA V) |
 | - [ ] | Los Santos Pounders | 24 | Futebol americano |
 | - [ ] | Backyard Wrestling | 12 | Menor set |
 | - [ ] | America's Next Top Hooker | 24 | |

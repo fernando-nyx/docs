@@ -1,0 +1,61 @@
+{
+  "slug": "swamped",
+  "ordem": 32,
+  "nome": "Swamped",
+  "capitulo": 1,
+  "tipo": "principal",
+  "quem_passa": "Brian Heder",
+  "personagem": "Jason",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Jason lleva a Brian a una reunión en el campamento de los Kingfishers que resulta ser una emboscada, y después persigue en helicóptero y en bote a los secuestradores de Lori.",
+  "objetivos": [
+    "Conduce hasta el campamento de los Kingfishers",
+    "Inspecciona el chiquero",
+    "Huye con Brian",
+    "Rescata a Lori"
+  ],
+  "passos": [
+    {
+      "titulo": "Conduce hasta el campamento de los Kingfishers",
+      "texto": [
+        "Con Day Release, Clear Skies y Building a Life completadas, entra en el cuarto del fondo de Brian's Marina para empezar la misión. Sube a la camioneta de Brian y llévalo al campamento de los Kingfishers, en el noroeste de Mariana County. En la entrada hablas con uno de los miembros de la pandilla; después bájate y sigue a Brian a pie."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["swamped__swamped-1.jpg"]
+    },
+    {
+      "titulo": "Inspecciona el chiquero",
+      "texto": [
+        "Brian te lleva hasta un chiquero. Espera a que termine de hablar con Doug e inspecciona el corral: los cerdos se están comiendo el cuerpo de Donnie. Los Kingfishers ya lo mataron, y la reunión es una emboscada para acabar con ustedes también."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["swamped__swamped-2.jpg"]
+    },
+    {
+      "titulo": "Huye con Brian",
+      "texto": [
+        "Enfréntate a los Kingfishers y sigue a Brian, que aparece como un punto verde en el minimapa. La pandilla secuestró a Lori y se la está llevando en bote."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": []
+    },
+    {
+      "titulo": "Rescata a Lori",
+      "texto": [
+        "Sube al helicóptero del lado izquierdo del área y persigue el bote. Después de la persecución, dispara desde el helicóptero para eliminar a los enemigos en tierra y proteger a Lori. Hagas lo que hagas, uno de los Kingfishers logra subirla a otro bote, y la persecución sigue en el agua.",
+        "Pégate justo al lado del bote de Lori y mantén pulsado el botón indicado para saltar a él. Sé rápido y quédate bien cerca: si estás demasiado lejos, el salto no aparece, y los disparos enemigos terminan destruyendo tu motor y obligándote a reiniciar desde el checkpoint. A bordo, machaca el botón en el QTE para derribar al último enemigo."
+      ],
+      "dicas": [
+        "De vuelta en casa, cuéntale a Lucia sobre el retiro de Brian cuando tengas la opción. Eso mejora la relación; quedarte callado no da nada."
+      ],
+      "lista": [],
+      "imagens": ["swamped__swamped-4.jpg"]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

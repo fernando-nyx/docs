@@ -447,17 +447,17 @@ Clave de los botones: **Círculo = D**, **Cuadrado = A**, **Triángulo = W**, **
 
 | # | Referencia | Juego de origen | Dónde |
 |---|---|---|---|
-| 1 | Barco **Marquis** de Michael (el GPS muestra Los Santos) | GTA 5 | Junto a la casa de Jason, Key Lento (Cap. 1) |
-| 2 | Cartas de equipos de Liberty City y Los Santos | GTA 4 / GTA 5 | Cartas coleccionables |
+| 1 | Barco **Marquis** de Michael (el GPS muestra Los Santos) | GTA V | Junto a la casa de Jason, Key Lento (Cap. 1) |
+| 2 | Cartas de equipos de Liberty City y Los Santos | GTA IV / GTA V | Cartas coleccionables |
 | 3 | Revólveres **Hawk & Little Morgan** del Vercetti Estate | Vice City | Ultimate Edition |
 | 4 | Estampado de palmeras en las armas (camisa de Tommy) | Vice City | Vintage Vice City Pack |
 | 5 | **Ocean View Hotel** (1er escondite de Tommy) | Vice City | Ocean Beach |
 | 6 | Trofeo **In The Beginning…** (trago con vista) | Vice City | Ocean Beach |
-| 7 | Podcast sobre Wade, Floyd y Debra | GTA 5 | Radio del auto |
-| 8 | Episodio de podcast sobre **Eddie Low** | GTA 4 | Podcast en el juego |
-| 9 | Libro de memorias de un mafioso de Liberty City (cita 2008) | GTA 4 | Mesita cerca de la puerta trasera, casa de Jason |
+| 7 | Podcast sobre Wade, Floyd y Debra | GTA V | Radio del auto |
+| 8 | Episodio de podcast sobre **Eddie Low** | GTA IV | Podcast en el juego |
+| 9 | Libro de memorias de un mafioso de Liberty City (cita 2008) | GTA IV | Mesita cerca de la puerta trasera, casa de Jason |
 | 10 | **Skunk Ape** (el "Bigfoot") | San Andreas | Cottonmouth Lake |
-| 11 | Aparición de **Niko Bellic** ("The Hitman") | GTA 4 | Cap. 5, misión **Taking Liberties** |
+| 11 | Aparición de **Niko Bellic** ("The Hitman") | GTA IV | Cap. 5, misión **Taking Liberties** |
 
 **Detalles útiles:**
 - **Marquis:** no lo confundas con el barco de pesca del muelle trasero (ese es el del trabajo).
@@ -479,7 +479,7 @@ Clave de los botones: **Círculo = D**, **Cuadrado = A**, **Triángulo = W**, **
 | Departamento de Dexter Morgan | — | — |
 | UFO | — | — |
 | Eclipse de Paul Walker (Fast & Furious) | — | — |
-| Referencias a GTA 5 y Red Dead Redemption | — | — |
+| Referencias a GTA V y Red Dead Redemption | — | — |
 | Questline del Epsilon Program | — | — |
 | Cameo de Kodak Black | — | — |
 

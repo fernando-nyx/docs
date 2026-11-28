@@ -1,0 +1,68 @@
+{
+  "slug": "don-gone",
+  "ordem": 33,
+  "nome": "Don Gone",
+  "capitulo": 1,
+  "tipo": "principal",
+  "quem_passa": "Brian Heder",
+  "personagem": "Jason",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Jason arregla el tráiler de Donnie para que parezca que hizo las maletas y se fue, después sale de Key Lento en su auto y se deshace del vehículo.",
+  "objetivos": [
+    "Toma la bolsa de Donnie",
+    "Empaca las cosas de Donnie",
+    "Sal de Key Lento en el auto de Donnie",
+    "Destruye el auto de Donnie"
+  ],
+  "passos": [
+    {
+      "titulo": "Toma la bolsa de Donnie",
+      "texto": [
+        "Brian quiere que el tráiler de Donnie parezca que él empacó sus cosas y se fue de la ciudad, para que nada lo relacione con la operación. Entra en el tráiler y toma la bolsa que está sobre la cama."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["don-gone__bye-donny.jpg"]
+    },
+    {
+      "titulo": "Empaca las cosas de Donnie",
+      "texto": [
+        "Encuentra y guarda el resto de las cosas de Donnie; la cámara lenta las resalta todas. Necesitas:",
+        "También puedes \"darte una por Donnie\" con las drogas que encuentres: eso reduce tu vida y aumenta la stamina temporalmente, sin otro efecto."
+      ],
+      "dicas": [],
+      "lista": [
+        "La foto en la pared sobre la cama, al lado de la TV",
+        "El horario de vuelos en la mesita de noche, bajo el letrero de neón de Patriot Beer",
+        "La ropa en el estante frente a la cama",
+        "La identificación de Donnie en el estante a la derecha de la puerta",
+        "El mensaje en el teléfono",
+        "El mapa en el refrigerador"
+      ],
+      "imagens": ["don-gone__bye-donny-2.jpg"]
+    },
+    {
+      "titulo": "Sal de Key Lento en el auto de Donnie",
+      "texto": [
+        "Al salir del tráiler, aparecen los tres Aviators de la pelea en el bar. Corre al auto de Donnie y vete conduciendo, o quédate y dales una paliza. Después, sal de Key Lento siguiendo la carretera hacia el norte."
+      ],
+      "dicas": [
+        "Antes de destruir el auto, abre el maletero para tomar la H&L .38 de Donnie, una variante única de arma. Si no la tomas, desaparece para siempre."
+      ],
+      "lista": [],
+      "imagens": ["don-gone__bye-donny-3.jpg"]
+    },
+    {
+      "titulo": "Destruye el auto de Donnie",
+      "texto": [
+        "No importa cómo te deshagas de él. Lo más fácil es echarle al auto la gasolina del bidón del maletero y prenderle fuego, o tirarlo al mar y dejar que se hunda."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": []
+    }
+  ],
+  "recompensas": ["H&L .38 de Donnie (variante única, en el maletero del auto)"],
+  "trofeus": []
+}
