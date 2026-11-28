@@ -131,7 +131,7 @@
 1. Ve al almacén rojo (ver §2) con el **vehículo personal** (no cualquier auto robado).
 2. En la oficina del fondo: toma la cocaína de la mesa y abre la caja fuerte → bolsa 1.
 3. En el centro de la nave, en la van abierta, toma la bolsa 2 con dinero; complétala con cocaína de las vans (incluida la de afuera).
-4. Guarda las dos bolsas en la cajuela.
+4. Guarda las dos bolsas en la maletero.
 5. Pause › Game › Save Game → guarda en un slot aparte.
 6. Carga esa partida: vuelves a la casa de Jason con el botín aún en el auto.
 7. Regresa al almacén: si funcionó, el botín reapareció. Repite hasta llenar el auto (en algunos caben ≈ 4 bolsas).
@@ -180,11 +180,11 @@ Los valores son del botín, no un pago garantizado. Cada ciclo toma ≈ 5 min.
 1. Roba (pandillas = narcóticos; joyerías = joyas; bancos y Payday Loans = billetes marcados).
 2. Quítate el nivel de búsqueda antes de ir al perista.
 3. Compara precios en el mapa.
-4. Lleva la bolsa (puede ir en la cajuela) y déjala en el punto del perista. Brian, Donnie y Dunk pagan después mediante drop box.
+4. Lleva la bolsa (puede ir en la maletero) y déjala en el punto del perista. Brian, Donnie y Dunk pagan después mediante drop box.
 
 **Atajos**
 - **Garaje:** tras los 2 Payday Loan jobs de Yasmani (Ch.3), deja el botín en un garaje — un perista lo recoge, cobrando una comisión extra.
-- **Compañero:** bolsa en la cajuela del vehículo personal → mantén D-pad Derecha → comando de venta.
+- **Compañero:** bolsa en la maletero del vehículo personal → mantén D-pad Derecha → comando de venta.
 
 **Marked bills (billetes marcados)**
 - [ ] Vienen de Payday Loans, bancos pequeños y bóvedas grandes.

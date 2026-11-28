@@ -124,7 +124,7 @@ Si el Pay 'n' Spray todavía no acepta Advanced Tracker al final del Cap. 3, ava
 | Auto | Tarifa normal (lo que te ahorras) | Por qué | Dónde encontrarlo |
 |---|---|---|---|
 | **Bravado Bison** ⭐ | $9.000 | Caja de carga con **6 slots** | Estacionamientos cerca de Watkins Auto Parts; tienda de armas/empeño de Port Gellhorn |
-| **Vapid Dominator** | $9.900 (mayor ahorro) | Muscle car rápido; solo 2 slots en la cajuela | Gellhorn International Raceway y Port Gellhorn |
+| **Vapid Dominator** | $9.900 (mayor ahorro) | Muscle car rápido; solo 2 slots en la maletero | Gellhorn International Raceway y Port Gellhorn |
 | **Vapid Montagne XL** | $3.400 | Garantizado: ya está detrás del taller (se usa en la práctica del Slim Jim) | Detrás de Watkins Auto Parts |
 
 Consejo: el registro gratis vale **una sola vez**. Lleva el auto que quieres al iniciar la misión, confirma que aparece como adecuado y regístralo mientras el precio muestre **Free**.
@@ -318,7 +318,7 @@ Escape: el nivel de búsqueda sube a **5 estrellas** (puede llegar a **6** si co
 
 - Guns, melee y explosivos: se compran en **Ammu-Nation**. Las tiendas con inventario **"Expanded"** tienen más opciones. Muchas variantes también se venden (1–2 por tienda).
 - **100%:** desbloquear **50 de las 66** armas estándar (las variantes no cuentan). Consúltalo en **Progress > Weapons**.
-- Las armas compradas y las variantes encontradas se recuperan en el **weapon locker** de Ammu-Nation o en la **cajuela** del auto.
+- Las armas compradas y las variantes encontradas se recuperan en el **weapon locker** de Ammu-Nation o en la **maletero** del auto.
 
 **Reglas de las variantes (legendarias/únicas):**
 - Ícono de arma **dorado** en el aviso de recolección y en los menús.
@@ -340,7 +340,7 @@ Escape: el nivel de búsqueda sube a **5 estrellas** (puede llegar a **6** si co
 | **Swamp Bait Akulus** | Revólver | Cabaña en ruinas en el pantano de Pelican Valley (Grassrivers) — en el piso | Cap. 1; ve en barco |
 | **Cruel Huntsman's SM-69** | Sniper | La misma cabaña, porche trasero | Cap. 1 |
 | **Crabshack VF5** | SMG | Puesto de investigación abandonado, suroeste de Pelican Valley | Cap. 1; puzzle (abajo) |
-| **Donnie's H&L .38** | Revólver | Cajuela del Dinka Blista de Donnie | Misión **Don Gone** — ⚠ PERDIBLE |
+| **Donnie's H&L .38** | Revólver | Maletero del Dinka Blista de Donnie | Misión **Don Gone** — ⚠ PERDIBLE |
 | **Hunter's Laird 350** | Sniper | Camino de tierra al sur de Hamlet, cerca de Grassrivers | Encuentro aleatorio: llevar a un cazador herido al hospital (+3% Focus) |
 | **Marabunta Grande Hobo** | Escopeta | Nave industrial al sur de Hamlet, cerca de la autopista | Sigue los gritos; maletín de armas + dinero |
 | **Kingfishers W-22** | Rifle con mira y silenciador | Complejo pesquero de los Kingfishers, Wetman Bay (Mariana County) | Cuando se desbloquee el atraco; el edificio más cercano al agua |

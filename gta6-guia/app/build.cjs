@@ -130,10 +130,17 @@ function alignIds(ref, mod) {
     s.blocks.forEach((b, bi) => {
       const rb = rs && rs.blocks[bi];
       const items = b.type === 'table' || b.type === 'list' ? b.items : [];
+      const same = rb && rb.type === b.type && rb.items && rb.items.length === items.length;
+      // Tabela marcável ou não: decide o português (o nome das colunas muda com a tradução).
+      if (same && b.type === 'table') b.check = rb.check;
       items.forEach((it, ii) => {
-        if (!it.id) return;
-        const rid = rb && rb.type === b.type && rb.items.length === items.length && rb.items[ii] && rb.items[ii].id;
-        if (rid) { it.id = rid; copied++; } else own++;
+        if (same) {
+          const rid = rb.items[ii].id || null;
+          if (b.type === 'table') { it.id = b.check ? rid : null; if (rid) copied++; return; }
+          if (it.check || rb.items[ii].check) { it.check = !!rb.items[ii].check; it.id = rid; if (rid) copied++; }
+          return;
+        }
+        if (it.id) own++;
       });
     });
   });
@@ -160,6 +167,8 @@ for (const [lang, folder] of LANGS) {
     if (REF) {
       const r = alignIds(REF.modules.find((x) => x.id === m.id), mod);
       if (r.own) console.log(`  ${lang}/${m.id}: ${r.own} itens com estrutura diferente do português (progresso não compartilhado nesses)`);
+      mod.total = sections.reduce((n, s) => n + s.blocks.reduce((k, b) =>
+        k + (b.type === 'table' && b.check ? b.items.length : b.type === 'list' ? b.items.filter((x) => x.check).length : 0), 0), 0);
     }
     out.modules.push(mod);
   }
