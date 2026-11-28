@@ -1,0 +1,69 @@
+{
+  "slug": "car-service",
+  "ordem": 72,
+  "nome": "Car Service",
+  "capitulo": 3,
+  "tipo": "principal",
+  "quem_passa": "Raul Bautista",
+  "personagem": "Lucia",
+  "conta_100": "Sí",
+  "recompensa": "$3.000 + 2 desbloqueos",
+  "resumo": "Lucia se infiltra en un desarmadero para robar un Schafter V12 por encargo de Raul y entrega el auto en Leonida Auto World, donde conoce a Randy.",
+  "objetivos": [
+    "Toma el equipo",
+    "Entra al desarmadero",
+    "Roba el Schafter V12",
+    "Entrégalo en Leonida Auto World"
+  ],
+  "passos": [
+    {
+      "titulo": "Toma el equipo",
+      "texto": [
+        "Raul quiere otro auto robado. Cerca del inicio, el maletero de un auto tiene granadas cegadoras y una pistola Klose K17 con silenciador, muy útil si quieres pasar desapercibido."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": []
+    },
+    {
+      "titulo": "Entra al desarmadero",
+      "texto": [
+        "La forma fácil es subirte a la van blanca del lado norte y caminar por el techo de metal que rodea el patio. Vigila a los dos hombres que cargan la van en el centro y a los dos guardias de los portones; si empieza un tiroteo, llegan más miembros de la banda de autos."
+      ],
+      "dicas": [
+        "Normalmente hay un perro cerca de uno de los guardias del portón. No le dispares a menos que te ataque: herir perros pesa bastante en contra de tu perfil criminal."
+      ],
+      "lista": [],
+      "imagens": [
+        "car-service__car-service-3.jpg"
+      ]
+    },
+    {
+      "titulo": "Roba el Schafter V12",
+      "texto": [
+        "El auto está en el centro del área techada, junto a la oficinita. Súbete y sal antes de que llegue la policía; si te ven, primero pierde a la policía."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "car-service__car-service-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Entrégalo en Leonida Auto World",
+      "texto": [
+        "Conduce hasta Leonida Auto World, en el extremo noroeste de Vice City. Al entrar al estacionamiento se reproduce la escena final. Después de eso, Randy se convierte en punto de entrega de vehículos: acepta autos con rastreador estándar y los artículos de su lista de pedidos."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "car-service__car-service-2.jpg"
+      ]
+    }
+  ],
+  "recompensas": [
+    "$3.000",
+    "2 desbloqueos (incluido Randy como punto de entrega de vehículos)"
+  ],
+  "trofeus": []
+}

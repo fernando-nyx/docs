@@ -1,0 +1,64 @@
+{
+  "slug": "discharge-time",
+  "ordem": 38,
+  "nome": "Discharge Time",
+  "capitulo": 1,
+  "tipo": "principal",
+  "quem_passa": "Lucia Caminos",
+  "personagem": "Jason y Lucia",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Lucia saca a Jason del Vice City Hospital en una silla de ruedas mientras policías corruptos y enmascarados atacan, y la pareja huye en una ambulancia.",
+  "objetivos": [
+    "Encuentra la habitación de Jason",
+    "Defiéndete",
+    "Arrástrate hasta el arma",
+    "Defiende la ambulancia"
+  ],
+  "passos": [
+    {
+      "titulo": "Encuentra la habitación de Jason",
+      "texto": [
+        "Lucia corre al Vice City Hospital para ver a Jason. Desde el inicio, ve a la izquierda y sube las escaleras hasta el segundo piso. Puedes pedir indicaciones en la recepción o simplemente seguir la línea rosa del suelo por la puerta de la izquierda. Jason está en la habitación 203."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "discharge-time__discharge-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Defiéndete",
+      "texto": [
+        "Lucia pone a Jason en una silla de ruedas e intenta sacarlo de ahí, pero los policías corruptos y los enmascarados que destruyeron la casa mandan refuerzos. Mientras Lucia empuja la silla, tú controlas a Jason y les disparas a los atacantes."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "discharge-time__discharge-3.jpg"
+      ]
+    },
+    {
+      "titulo": "Arrástrate hasta el arma",
+      "texto": [
+        "Lucia deja a Jason solo un momento para buscar un vehículo de escape, y un enemigo entra con una escopeta. Quítale el arma y úsala contra los refuerzos; cada disparo empuja la silla hacia atrás. Después, un enemigo dispara a los tanques de gas y Jason cae al suelo. Arrástrate hasta el arma, y Lucia llega atropellando al enemigo con una ambulancia."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "discharge-time__discharge-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Defiende la ambulancia",
+      "texto": [
+        "Con Jason en la parte trasera de la ambulancia, dispara a las patrullas que los persiguen. Después de unos minutos, una escena muestra a la pareja huyendo al oeste, hasta Kelly County, y despertando al día siguiente en un motel. Esto cierra el Capítulo 1, y la historia sigue directo al Capítulo 2 con What's in the Bag?."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": []
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

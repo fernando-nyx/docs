@@ -1,0 +1,96 @@
+{
+  "slug": "boobie-time",
+  "ordem": 75,
+  "nome": "Boobie Time",
+  "capitulo": 3,
+  "tipo": "principal",
+  "quem_passa": "Boobie Ike",
+  "personagem": "Jason",
+  "conta_100": "Sí",
+  "recompensa": "1 desbloqueo",
+  "resumo": "Jason hace de chofer de Boobie en las cobranzas, recupera en el río una bolsa de dinero robada y conoce a Yasmani.",
+  "objetivos": [
+    "Lleva a Boobie por la ciudad",
+    "Haz las cobranzas",
+    "Ve al club",
+    "Recupera la bolsa de dinero",
+    "Vuelve con Boobie",
+    "Conoce a Yasmani"
+  ],
+  "passos": [
+    {
+      "titulo": "Lleva a Boobie por la ciudad",
+      "texto": [
+        "Boobie necesita un chofer para unos encargos. Síguelo fuera del club y toma el volante de su auto."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "boobie-time__boobie-time-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Haz las cobranzas",
+      "texto": [
+        "La primera parada está a pocas cuadras al sur: espera a que Boobie hable con los hombres del estacionamiento. Mantén presionado R3 (stick derecho) para que la cámara muestre el interior del auto durante la cobranza.",
+        "La segunda está justo al suroeste; toca la bocina y espera a que hable con el hombre de la escalera."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "boobie-time__boobie-time-3.jpg",
+        "boobie-time__boobie-time-4.jpg"
+      ]
+    },
+    {
+      "titulo": "Ve al club",
+      "texto": [
+        "Conduce hacia el sur hasta el centro y detente junto al edificio a la orilla del río."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "boobie-time__boobie-time-5.jpg"
+      ]
+    },
+    {
+      "titulo": "Recupera la bolsa de dinero",
+      "texto": [
+        "Mientras están dentro del futuro club, unos ladrones se llevan la bolsa del auto. Jason va tras ellos en una Seashark. Persíguelos río abajo; al final se quedan dando vueltas en un callejón sin salida disparando, lo que facilita darles. Una vez derribados, pasa por encima de la bolsa para recogerla."
+      ],
+      "dicas": [
+        "Si derribas al ladrón desde lejos, usa el Focus para ubicar la bolsa en el agua. Matar a los ladrones aquí no pesa mucho en el perfil Professional: lo que importa es recuperar el dinero de Boobie."
+      ],
+      "lista": [],
+      "imagens": [
+        "boobie-time__boobie-time-8.jpg"
+      ]
+    },
+    {
+      "titulo": "Vuelve con Boobie",
+      "texto": [
+        "Remonta el río de regreso, bájate de la Seashark y vuelve a subirte al auto de Boobie."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "boobie-time__boobie-time-6.jpg"
+      ]
+    },
+    {
+      "titulo": "Conoce a Yasmani",
+      "texto": [
+        "Cruza el río hasta la tabaquería y entra con Boobie, que te presenta a Yasmani. Él se convierte en punto de venta de mercancía y paga más que los otros peristas por joyas y billetes marcados."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "boobie-time__boobie-time-7.jpg"
+      ]
+    }
+  ],
+  "recompensas": [
+    "1 desbloqueo (Yasmani como perista)"
+  ],
+  "trofeus": []
+}

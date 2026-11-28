@@ -1,0 +1,94 @@
+{
+  "slug": "first-impressions",
+  "ordem": 77,
+  "nome": "First Impressions",
+  "capitulo": 3,
+  "tipo": "principal",
+  "quem_passa": "Raul Bautista",
+  "personagem": "Jason y Lucia",
+  "conta_100": "Sí",
+  "recompensa": "$3.000",
+  "resumo": "Jason y Lucia recogen a Raul en Ocean Beach, enfrentan a la policía en una huida hasta Rialto Islands y cambian de vehículo para dejarlo en Bayside.",
+  "objetivos": [
+    "Abre el garaje",
+    "Recoge a Raul",
+    "Contén a la policía",
+    "Huye a Rialto Islands",
+    "Cambia de vehículo",
+    "Deja a Raul"
+  ],
+  "passos": [
+    {
+      "titulo": "Abre el garaje",
+      "texto": [
+        "En el garaje de Waxman Island, usa el panel de la pared e ingresa el código 2404. El juego pasa a Lucia: súbete al auto."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "first-impressions__first-impressions-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Recoge a Raul",
+      "texto": [
+        "Conduce hasta el punto de encuentro en el lado sur de Ocean Beach. En cuanto Raul se sube, aparece la policía."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "first-impressions__first-impressions-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Contén a la policía",
+      "texto": [
+        "Con Jason, devuelve el fuego mientras Lucia conduce. Después de que el auto choca, mantén a los policías lejos de él y luego vuelve a Lucia: da reversa hasta la calle y sigue adelante."
+      ],
+      "dicas": [
+        "Para mantener el perfil Professional o Hardened, apunta a llantas y motores para inutilizar las patrullas y dispárales a las piernas a los policías en lugar de matarlos. Dispararles a los conductores también funciona, pero inclina tu perfil hacia Violent. Vigila la salud de Jason y cúrate desde el inventario si hace falta."
+      ],
+      "lista": [],
+      "imagens": [
+        "first-impressions__first-impressions-3.jpg"
+      ]
+    },
+    {
+      "titulo": "Huye a Rialto Islands",
+      "texto": [
+        "Ve hacia Rialto Islands, entre las dos mitades de la ciudad, mientras Jason y Raul disparan. Concéntrate en esquivar las patrullas. Saltar el puente parcialmente levantado te permite perder a la policía."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "first-impressions__first-impressions-4.jpg"
+      ]
+    },
+    {
+      "titulo": "Cambia de vehículo",
+      "texto": [
+        "Entra al estacionamiento marcado, bájate rápido y toma la van estacionada cerca."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "first-impressions__first-impressions-5.jpg"
+      ]
+    },
+    {
+      "titulo": "Deja a Raul",
+      "texto": [
+        "Lleva a Raul al punto de entrega en Bayside. Se baja y la misión termina."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "first-impressions__first-impressions-6.jpg"
+      ]
+    }
+  ],
+  "recompensas": [
+    "$3.000"
+  ],
+  "trofeus": []
+}

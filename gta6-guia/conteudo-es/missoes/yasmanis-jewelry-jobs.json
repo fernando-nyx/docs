@@ -1,0 +1,85 @@
+{
+  "slug": "yasmanis-jewelry-jobs",
+  "ordem": 76,
+  "nome": "Yasmani's Jewelry Jobs",
+  "capitulo": 3,
+  "tipo": "principal",
+  "quem_passa": "Yasmani",
+  "personagem": "Jason y Lucia",
+  "conta_100": "",
+  "recompensa": "$20.000 + 2 desbloqueos",
+  "resumo": "Atracas tres joyerías para sacar piezas específicas de las cajas fuertes y le vendes todo a Yasmani.",
+  "objetivos": [
+    "Planea el orden",
+    "Atraca Casa de Empeño",
+    "Atraca Richardson Jewelry",
+    "Atraca Donovan Banks & Co.",
+    "Véndele a Yasmani"
+  ],
+  "passos": [
+    {
+      "titulo": "Planea el orden",
+      "texto": [
+        "Yasmani quiere una joya específica de la caja fuerte de cada una de las tres tiendas. El orden es libre, pero entrega el primer objeto pronto: te da la Snap Gun, que abre puertas sin activar la alarma y facilita mucho las otras dos."
+      ],
+      "dicas": [
+        "Cuidado con lo que robaste: si mueres o te arrestan, lo pierdes todo."
+      ],
+      "lista": [],
+      "imagens": [
+        "yasmanis-jewelry-jobs__yasmanis-jewelry-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Atraca Casa de Empeño",
+      "texto": [
+        "Objetivo: una cadena con cráneo de búfalo (Yasmani paga $6.300). Haz esta primero: no tiene puerta trasera para la Snap Gun y es la tienda más pequeña, así que entrar y salir a lo bruto es rápido. La caja fuerte está en la oficinita del fondo (código 1680) y la caja de seguridad a su izquierda permite destruir las grabaciones, para que la policía no tenga tu descripción si escapas a tiempo. Rompe las vitrinas para llevarte joyas extra."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "yasmanis-jewelry-jobs__yasmanis-jewelry-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Atraca Richardson Jewelry",
+      "texto": [
+        "Objetivo: un anillo de diamante (al menos $9.000). Usa la Snap Gun en la puerta trasera para entrar sin alertar al frente de la tienda. Desactiva la seguridad en el panel a la derecha de la puerta de la sala central y borra las grabaciones en la caja debajo del monitor de seguridad. La caja fuerte está en la esquina noreste de la sala central (código 6815)."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "yasmanis-jewelry-jobs__yasmanis-jewelry-3.jpg"
+      ]
+    },
+    {
+      "titulo": "Atraca Donovan Banks & Co.",
+      "texto": [
+        "Objetivo: un collar de amatista ($4.700). La puerta trasera también se abre con la Snap Gun. Las grabaciones y el sistema de seguridad se resuelven en la oficinita del fondo. La caja fuerte está a mitad del pasillo largo del fondo (código 0104)."
+      ],
+      "dicas": [
+        "En Richardson y en Donovan Banks puedes salir en silencio después de la caja fuerte o ir al frente de la tienda y vaciar las vitrinas para ganar más."
+      ],
+      "lista": [],
+      "imagens": [
+        "yasmanis-jewelry-jobs__yasmanis-jewelry-4.jpg"
+      ]
+    },
+    {
+      "titulo": "Véndele a Yasmani",
+      "texto": [
+        "Después de saquear las tres tiendas, vuelve a la tienda de Yasmani para venderle todo y completar la misión."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "yasmanis-jewelry-jobs__yasmanis-jewelry-5.jpg"
+      ]
+    }
+  ],
+  "recompensas": [
+    "$20.000 por los objetos pedidos",
+    "2 desbloqueos (incluida la Snap Gun)"
+  ],
+  "trofeus": []
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "unwanted-attention",
+  "ordem": 4,
+  "nome": "Unwanted Attention",
+  "capitulo": 1,
+  "tipo": "principal",
+  "quem_passa": "Cal Hampton",
+  "personagem": "Jason",
+  "conta_100": "Sí",
+  "recompensa": "$150",
+  "resumo": "Jason se mete en el depósito vehicular de la policía en Hamlet para recuperar un Imponte Phoenix con un pago de Brian en la maletero, escapa de la policía y entrega el auto repintado.",
+  "objetivos": [
+    "Encuentra a Cal",
+    "Conduce hasta el depósito vehicular de Hamlet",
+    "Encuentra el Phoenix en el depósito",
+    "Pierde a la policía",
+    "Repinta el Phoenix",
+    "Entrega el auto",
+    "Cambia de look"
+  ],
+  "passos": [
+    {
+      "titulo": "Encuentra a Cal",
+      "texto": [
+        "Habla con Cal en la playa al norte de Key Lento. Brian tiene un pago pendiente que está en la maletero de un Imponte Phoenix, y el auto terminó en el depósito vehicular de la policía en Hamlet."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["unwanted-attention__unwanted-attention-meet-cal.jpg"]
+    },
+    {
+      "titulo": "Conduce hasta el depósito vehicular de Hamlet",
+      "texto": [
+        "Hamlet es un pueblito al noroeste: sigue el marcador con Cal. En el camino, Cal instala en tu teléfono una app de radio policial. Funciona de forma pasiva a partir de ahora: cada vez que cometas un crimen o te persigan, escucharás la conversación por la radio de la policía."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["unwanted-attention__unwanted-attention-drive-hamlet.jpg"]
+    },
+    {
+      "titulo": "Encuentra el Phoenix en el depósito",
+      "texto": [
+        "Salta la reja del depósito, trepa los contenedores de la esquina del fondo y baja después de la siguiente reja. El área tiene guardias. Atención: si noqueas a los guardias, la policía nota que dejaron de responder y manda una patrulla; así que ve en sigilo total o prepárate para tomar el auto y salir rápido.",
+        "El auto correcto es el deportivo rojo al fondo del depósito, enganchado a una grúa. Sube a la grúa, suelta el auto y luego salta al Phoenix."
+      ],
+      "dicas": [
+        "Usa la app WAiNK del teléfono para escanear vehículos cercanos. Escanear 200 de los 277 vehículos base cuenta para el 100%, así que escanea todo auto nuevo que veas.",
+        "Hay otra entrada al depósito: el elevador al fondo del terreno lleva a la azotea, desde donde puedes escanear los autos estacionados allá arriba."
+      ],
+      "lista": [],
+      "imagens": ["unwanted-attention__unwanted-attention-inpound.jpg", "unwanted-attention__unwanted-attention-phoenix.jpg"]
+    },
+    {
+      "titulo": "Pierde a la policía",
+      "texto": [
+        "Conduce hasta el portón y espera a que se abra. Esta parte está guionizada: la policía siempre te ve, ya sea por un guardia o por la patrulla que revisa a los guardias. Si un guardia intenta sacarte del auto, machaca el botón indicado para soltarte.",
+        "Con el portón abierto, sal y escapa del área de búsqueda que parpadea en el minimapa sin destruir el auto. Doblar en algunas esquinas o salirte de la carretera y luego acelerar en una recta funciona bien."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["unwanted-attention__unwanted-attention-lose-cops.jpg"]
+    },
+    {
+      "titulo": "Repinta el Phoenix",
+      "texto": [
+        "Después de perder a la policía, aparece marcado el Pay 'n' Spray de Hamlet. Entra y repinta el auto. El color que elijas no importa: vas a entregar el auto de todas formas."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["unwanted-attention__unwanted-attention-spray.jpg", "unwanted-attention__unwanted-attention-repair.jpg"]
+    },
+    {
+      "titulo": "Entrega el auto",
+      "texto": [
+        "Estaciona el auto en el garaje de Brian, ahí cerca. No olvides tomar los $150 que Brian te dejó en el cuarto del fondo."
+      ],
+      "dicas": [
+        "Después de una persecución, el contorno de \"calor\" sigue en el mapa y la policía recuerda tu ropa y tu auto. Repintar el auto o cambiar de vehículo hace que sea mucho más difícil reconocerte."
+      ],
+      "lista": [],
+      "imagens": ["unwanted-attention__unwanted-attention-car-drop-off.jpg", "unwanted-attention__unwanted-attention-payment.jpg"]
+    },
+    {
+      "titulo": "Cambia de look",
+      "texto": [
+        "Abre la rueda de objetos y alterna el sombrero y las gafas: cuando los íconos pasan de rojo a blanco, la policía no conoce ese look. Después, entra en la tienda de armas de al lado y compra una de las prendas con el dinero del garaje. Ropa nueva te vuelve irreconocible.",
+        "Después de huir de la policía, los íconos rojos en la esquina superior derecha muestran qué tan reconocibles son tu ropa, tu sombrero y tu vehículo. También puedes guardar ropa extra en la maletero, comprar ropa por el camino o simplemente agacharte al volante mientras conduces para esconderte."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["unwanted-attention__unwanted-attention-change-clothes.jpg"]
+    }
+  ],
+  "recompensas": ["$150 que dejó Brian en el garaje"],
+  "trofeus": []
+}

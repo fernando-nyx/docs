@@ -1,0 +1,34 @@
+{
+  "slug": "overnight-charges",
+  "ordem": 42,
+  "nome": "Overnight Charges",
+  "capitulo": 2,
+  "tipo": "principal",
+  "quem_passa": "Linda",
+  "personagem": "Lucia",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Lucia va a la recepción del Starlet Motel a hablar con Linda, la gerente, que exige el pago de la habitación en el acto.",
+  "objetivos": [
+    "Habla con Linda, la gerente"
+  ],
+  "passos": [
+    {
+      "titulo": "Habla con Linda, la gerente",
+      "texto": [
+        "Sal de la habitación y entra en la recepción a la izquierda. Linda, la gerente, no es nada amable y exige que la habitación se pague ahora.",
+        "Si Jason le compró el collar a Lucia en la misión opcional Buy Lucia a Necklace, Lucia lo entrega automáticamente como garantía. Eso le basta a Linda por ahora y la misión termina en el acto; recuperas el collar cuando pagues en efectivo más adelante."
+      ],
+      "dicas": [
+        "Examina el mapa de la pared de la recepción para revelar toda la región de Port Gellhorn en tu mapa.",
+        "Linda quiere el alquiler más 10%, $900 en total. Empiezas el Capítulo 2 con solo $146, así que ella se queda con el collar hasta que pagues. Antes de salir, examina el folleto que marca la misión opcional Check Out McKittrick Farm y mira los carteles de desaparecidos en la pared para agregar Gellhorn's Missing Tourists al mapa."
+      ],
+      "lista": [],
+      "imagens": [
+        "overnight-charges__overnight-charges-2.jpg"
+      ]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

@@ -1,0 +1,106 @@
+{
+  "slug": "top-billing",
+  "ordem": 74,
+  "nome": "Top Billing",
+  "capitulo": 3,
+  "tipo": "principal",
+  "quem_passa": "Dre'Quan Priest",
+  "personagem": "Jason y Lucia",
+  "conta_100": "Sí",
+  "recompensa": "1 desbloqueo",
+  "resumo": "Después de que echan a las Real Dimez del Jack of Hearts, Lucia va tras Roxy a una fiesta y la saca de ahí con ayuda de Jason.",
+  "objetivos": [
+    "Ve al backstage",
+    "Encuentra a las Dimez",
+    "Sigue a Roxy",
+    "Detente en Peewees",
+    "Pasa a Jacki",
+    "Encárgate de Kamal",
+    "Corta la electricidad"
+  ],
+  "passos": [
+    {
+      "titulo": "Ve al backstage",
+      "texto": [
+        "Entras al Jack of Hearts automáticamente. Encuentra a Dre'Quan en el backstage, en el pasillo a la derecha de la escalera usada en misiones anteriores."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "top-billing__top-billing-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Encuentra a las Dimez",
+      "texto": [
+        "Después de la escena, controlas a Lucia. Pregúntale al recepcionista de la puerta: echaron a las Dimez. En el estacionamiento, Bae-Luxe y Roxy están discutiendo."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "top-billing__top-billing-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Sigue a Roxy",
+      "texto": [
+        "Roxy arranca con el auto. Súbete al auto con las demás y sigue a Roxy hasta que pase un tren y corte el camino."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "top-billing__top-billing-3.jpg"
+      ]
+    },
+    {
+      "titulo": "Detente en Peewees",
+      "texto": [
+        "Dre'Quan sugiere comer algo. Entra a Peewees y haz el pedido del grupo en el mostrador; cuando decidan ir tras Roxy, vuelve al auto de Bae-Luxe.",
+        "Durante la comida, un hombre pide comida o dinero en la mesa: dale papas fritas, dinero o nada. Solo cambia el diálogo."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "top-billing__top-billing-4.jpg"
+      ]
+    },
+    {
+      "titulo": "Pasa a Jacki",
+      "texto": [
+        "Conduce hasta la fiesta en una casa al sur, cerca de la VCIA, y entra por atrás. Jacki bloquea la puerta del cuarto donde está Roxy. Ve a la cocina, al otro lado de la casa, donde su perro rasca la puerta, y suelta al animal en el patio: Jacki sale a atenderlo."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "top-billing__top-billing-5.jpg"
+      ]
+    },
+    {
+      "titulo": "Encárgate de Kamal",
+      "texto": [
+        "Adentro, Roxy conversa con Kamal. Cuando él se levante, derríbalo con un golpe cuerpo a cuerpo para convencer a Roxy de venir contigo.",
+        "Si pierdes el momento de detener a Kamal, tendrás que forzar la puerta del cuarto y resolverlo con él adentro."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "top-billing__top-billing-6.jpg"
+      ]
+    },
+    {
+      "titulo": "Corta la electricidad",
+      "texto": [
+        "El control pasa a Jason afuera. Abre la caja eléctrica verde en la esquina de la acera, mira su lado izquierdo y baja el interruptor para dejar la casa a oscuras. Después, con Lucia, sigue a Roxy hacia afuera para terminar."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "top-billing__top-billing-7.jpg"
+      ]
+    }
+  ],
+  "recompensas": [
+    "1 desbloqueo"
+  ],
+  "trofeus": []
+}

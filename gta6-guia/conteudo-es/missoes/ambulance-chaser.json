@@ -1,0 +1,60 @@
+{
+  "slug": "ambulance-chaser",
+  "ordem": 40,
+  "nome": "Ambulance Chaser",
+  "capitulo": 2,
+  "tipo": "principal",
+  "quem_passa": "Lucia Caminos",
+  "personagem": "Lucia",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Lucia persigue a un grupo de adictos que huyó con la ambulancia de la fuga y luego la destruye para borrar las pistas.",
+  "aviso": "Desaparece si no la haces antes de Slam Dunk, cuando la policía encuentra la ambulancia.",
+  "objetivos": [
+    "Encuentra la ambulancia",
+    "Detén la ambulancia",
+    "Destruye la ambulancia"
+  ],
+  "passos": [
+    {
+      "titulo": "Encuentra la ambulancia",
+      "texto": [
+        "La misión aparece en cuanto sales de la habitación del motel por primera vez después de What's in the Bag?. La ambulancia está escondida en un granero justo al este del Starlet Motel: entra por la escalera de atrás. Un grupo de adictos la encontró y se va conduciéndola."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "ambulance-chaser__ambulance-chaser1.jpg"
+      ]
+    },
+    {
+      "titulo": "Detén la ambulancia",
+      "texto": [
+        "Súbete al cuatrimoto (ATV) del granero y persigue la ambulancia, manteniéndote cerca y evitando choques. Termina deteniéndose sola al chocar contra un árbol más al sur."
+      ],
+      "dicas": [
+        "Para detenerla antes, usa el Combat Focus: los neumáticos se resaltan en amarillo."
+      ],
+      "lista": [],
+      "imagens": [
+        "ambulance-chaser__ambulance-chaser-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Destruye la ambulancia",
+      "texto": [
+        "Toma el bidón rojo del suelo detrás de la ambulancia, vierte el combustible sobre ella y usa la opción de prenderle fuego (o lanza el bidón a la parte trasera y dispárale). La explosión atrae a la policía, así que sal de la zona de inmediato."
+      ],
+      "dicas": [
+        "Esta misión es perdible: si no la haces antes de Slam Dunk, la policía encuentra la ambulancia y el objetivo desaparece. Fallar al detener a los adictos o al destruir la ambulancia también perjudica la relación de Jason y Lucia y puede subir el alquiler del motel.",
+        "La forma más rápida de destruir la ambulancia es alejarte y dispararle a uno de los tanques de oxígeno de la parte trasera."
+      ],
+      "lista": [],
+      "imagens": [
+        "ambulance-chaser__ambulance-chaser-3.jpg"
+      ]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

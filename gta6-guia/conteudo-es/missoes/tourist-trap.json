@@ -1,0 +1,103 @@
+{
+  "slug": "tourist-trap",
+  "ordem": 36,
+  "nome": "Tourist Trap",
+  "capitulo": 1,
+  "tipo": "principal",
+  "quem_passa": "Lucia Caminos y Mattia Tauro",
+  "personagem": "Jason y Lucia",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Jason y Lucia aceptan un trabajo sencillo de Mattia: recoger una bolsa de un casillero del Visitor Center. Es una trampa, y la pareja tiene que huir de policías corruptos.",
+  "aviso": "Es el punto sin retorno del Capítulo 1: al iniciarla pierdes el dinero en efectivo, la casa de Key Lento y no vuelves a jugar con Jason hasta mucho después.",
+  "objetivos": [
+    "Acepta el trabajo de Mattia",
+    "Toma la bolsa del casillero",
+    "Vuelve al auto",
+    "Sigue al policía",
+    "Toma la bolsa",
+    "Escapa con Jason",
+    "Huye a mar abierto"
+  ],
+  "passos": [
+    {
+      "titulo": "Acepta el trabajo de Mattia",
+      "texto": [
+        "Cuando estés listo para seguir, habla con Lucia, que está recogiendo basura en la playa al sur de Key Lento. En la escena, la pareja acepta un trabajo de Mattia que puede llevar a encargos bien pagados. Él los deja en el Visitor Center con una tarea aparentemente sencilla: recoger una bolsa de un casillero."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "tourist-trap__tourist-trap-accept.jpg"
+      ]
+    },
+    {
+      "titulo": "Toma la bolsa del casillero",
+      "texto": [
+        "Sube la rampa y sigue el largo camino hasta los casilleros del fondo, y luego toma la bolsa."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "tourist-trap__tourist-trap-pick-up.jpg"
+      ]
+    },
+    {
+      "titulo": "Vuelve al auto",
+      "texto": [
+        "De regreso, aparece la policía y arresta a los dos. Era una trampa para quien viniera a buscar la bolsa, que se vuelve una pieza clave de la historia."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": []
+    },
+    {
+      "titulo": "Sigue al policía",
+      "texto": [
+        "Los llevan dentro del edificio para interrogarlos. El capitán Méndez llega desesperado buscando la bolsa. Es corrupto, y sus hombres matan a los policías honestos en medio del caos."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "tourist-trap__tourist-trap-captured.jpg"
+      ]
+    },
+    {
+      "titulo": "Toma la bolsa",
+      "texto": [
+        "Jason se libera de las esposas y va por la bolsa, pero uno de los policías corruptos le dispara y lo deja gravemente herido. El juego pasa a Lucia: dispárale al agresor."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "tourist-trap__tourist-trap-take-cover.jpg"
+      ]
+    },
+    {
+      "titulo": "Escapa con Jason",
+      "texto": [
+        "Con Lucia, ábrete paso a tiros entre los policías y sigue a Jason hasta el bote en los muelles. Matar policías aquí no afecta tu perfil criminal, porque es parte de la historia. En los muelles, arrastra a Jason hasta el bote mientras contienes a los policías con la pistola en la otra mano."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "tourist-trap__tourist-trap-help-jason.jpg"
+      ]
+    },
+    {
+      "titulo": "Huye a mar abierto",
+      "texto": [
+        "Lleva el bote mar adentro siguiendo el marcador rosa y después hasta la casa de Cal. Jason se desmaya por las heridas y Lucia se lo entrega a Cal, que lo lleva al Vice City Hospital para una cirugía de emergencia. Home Sweet Home empieza justo después."
+      ],
+      "dicas": [
+        "Lucia empieza la misión con vida y Focus básicos, así que juega con cuidado. Al salir de la sala de interrogatorio, toma la escopeta Moreland 850 del policía caído."
+      ],
+      "lista": [],
+      "imagens": [
+        "tourist-trap__tourist-trap-boat.jpg"
+      ]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

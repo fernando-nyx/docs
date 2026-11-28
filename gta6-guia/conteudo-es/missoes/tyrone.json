@@ -1,0 +1,38 @@
+{
+  "slug": "tyrone",
+  "ordem": 69,
+  "nome": "Tyrone",
+  "capitulo": 3,
+  "tipo": "principal",
+  "quem_passa": "Tyrone",
+  "personagem": "Jason",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Jason vuelve al departamento de Tyrone, que le ofrece más trabajo y le pide ayuda para descubrir el origen de la Kitty Litter.",
+  "objetivos": [
+    "Ve al departamento de Tyrone",
+    "Habla con Tyrone"
+  ],
+  "passos": [
+    {
+      "titulo": "Ve al departamento de Tyrone",
+      "texto": [
+        "Un tiempo después de Dealer's Choice, Tyrone, el proveedor de Boobie, le avisa a Jason que tiene más trabajo. Misión solo con Jason: conduce hasta el departamento de Tyrone (el mismo que visitaste con Dre'Quan) y toca la puerta. Tarda un momento, pero te dejan entrar."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": []
+    },
+    {
+      "titulo": "Habla con Tyrone",
+      "texto": [
+        "El recibimiento de Tyrone cambia según hayas vendido el producto puro o adulterado en Dealer's Choice, pero la conversación ocurre de todos modos. Él compra lo que Jason consiga en la calle, menos Kitty Litter, una droga sintética nueva de origen desconocido. La mujer que le arregla el cabello a Tyrone menciona a alguien que podría saber de dónde viene, y la misión enlaza directo con Here, Kitty Kitty."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": []
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

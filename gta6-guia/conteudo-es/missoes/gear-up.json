@@ -1,0 +1,49 @@
+{
+  "slug": "gear-up",
+  "ordem": 3,
+  "nome": "Gear Up",
+  "capitulo": 1,
+  "tipo": "principal",
+  "quem_passa": "Jason Duval",
+  "personagem": "Jason",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Jason va a Ammu-Nation a comprar un arma larga y, a la salida, lo emboscan miembros de la pandilla Kingfishers.",
+  "objetivos": [
+    "Ve a Ammu-Nation",
+    "Compra un arma larga con Andrew",
+    "Sobrevive a la emboscada de los Kingfishers"
+  ],
+  "passos": [
+    {
+      "titulo": "Ve a Ammu-Nation",
+      "texto": [
+        "Jason necesita un arma larga, así que ve a la Ammu-Nation cerca de su casa. El auto estacionado frente a la casa te lleva hasta allá."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["gear-up__gear-up-ammunation.jpg"]
+    },
+    {
+      "titulo": "Compra un arma larga con Andrew",
+      "texto": [
+        "Entra en la tienda y habla con el empleado. Puedes elegir entre una shotgun y un tactical rifle, pero a estas alturas probablemente solo te alcance el dinero para la shotgun.",
+        "Si juntaste un poco más de dinero, el tactical rifle cuesta más, pero te da un arma precisa desde el principio del juego."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["gear-up__gear-up-clerk.jpg", "gear-up__gear-up-weapon-2.jpg", "gear-up__gear-up-weapon-1.jpg"]
+    },
+    {
+      "titulo": "Sobrevive a la emboscada de los Kingfishers",
+      "texto": [
+        "Sal de la tienda listo para pelear: tres miembros de la pandilla Kingfishers llegan en una camioneta disparando. Si los matas, recibes una llamada que cierra la misión. Si mueres, reapareces en casa y la misión termina igual. Los dos resultados valen y no tienen consecuencias."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["gear-up__gear-up-encounter.jpg"]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

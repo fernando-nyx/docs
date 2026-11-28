@@ -1,0 +1,48 @@
+{
+  "slug": "whats-in-the-bag",
+  "ordem": 39,
+  "nome": "What's in the Bag?",
+  "capitulo": 2,
+  "tipo": "principal",
+  "quem_passa": "Lucia Caminos",
+  "personagem": "Lucia",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Escondidos en un motel de Port Gellhorn, Lucia examina lo que había en la bolsa del casillero: una pequeña estatua y un disco duro externo.",
+  "objetivos": [
+    "Despierta en el motel",
+    "Mira dentro de la bolsa"
+  ],
+  "passos": [
+    {
+      "titulo": "Despierta en el motel",
+      "texto": [
+        "El Capítulo 2 empieza justo después de Discharge Time. Lucia se hospedó con Jason, herido, en una habitación de motel en Port Gellhorn para esconderse mientras él se recupera. En las noticias, el capitán Méndez, el policía corrupto del Visitor Center, culpa a los dos del ataque."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "whats-in-the-bag__whats-in-bag-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Mira dentro de la bolsa",
+      "texto": [
+        "Con Lucia, examina el contenido de la bolsa. Primero una pequeña estatua de mujer: dale la vuelta y lee la nota de abajo, que dice \"From my collection. She reminded me of someone.\" Después mira el disco duro, que la pareja no puede revisar porque no tiene PC.",
+        "Después de la escena, todavía puedes inspeccionar los dos objetos en el escondite debajo de la bañera, en el baño."
+      ],
+      "dicas": [
+        "El Capítulo 2 se juega casi todo con Lucia mientras Jason se recupera. El trofeo/logro Paradise Lost, por completar el Capítulo 1, se desbloquea durante esta misión corta."
+      ],
+      "lista": [],
+      "imagens": [
+        "whats-in-the-bag__whats-in-bag-2.jpg",
+        "whats-in-the-bag__whats-in-bag-3.jpg"
+      ]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": [
+    "Paradise Lost: completar el Capítulo 1 (se desbloquea en esta misión)"
+  ]
+}

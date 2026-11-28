@@ -1,0 +1,63 @@
+{
+  "slug": "lab-fees",
+  "ordem": 5,
+  "nome": "Lab Fees",
+  "capitulo": 1,
+  "tipo": "principal",
+  "quem_passa": "Brian Heder",
+  "personagem": "Jason",
+  "conta_100": "Sí",
+  "recompensa": "$600 (llega por el buzón)",
+  "resumo": "Jason va a cobrar el alquiler de una tienda de regalos que esconde un laboratorio de ácido y, como el inquilino no tiene dinero, se lleva el ácido como pago al almacén de Brian.",
+  "objetivos": [
+    "Habla con el empleado",
+    "Entra en el laboratorio y toma el ácido",
+    "Llama a Brian",
+    "Guarda el ácido en el almacén de Brian"
+  ],
+  "passos": [
+    {
+      "titulo": "Habla con el empleado",
+      "texto": [
+        "Brian quiere el alquiler de una tienda de regalos que, en realidad, es la fachada de un laboratorio de ácido. Al llegar al marcador, la tienda está cerrada: llama a Brian por teléfono para que te abran y empiece la misión de verdad. Habla con el hombre de la caja, que admite que no tiene el dinero.",
+        "Intenta amenazarte con un bate. Pulsa Y/Triángulo para quitarle el bate y amenazarlo de vuelta; entonces te ofrece el ácido del cuarto del fondo como pago."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["lab-fees__lab-fees-clerk.jpg", "lab-fees__lab-fees-grab-bat.jpg"]
+    },
+    {
+      "titulo": "Entra en el laboratorio y toma el ácido",
+      "texto": [
+        "Usa el teclado numérico de la puerta en la esquina de la tienda. El código es 0420: te lo dice el empleado, y también está anotado en una libreta en la misma sala.",
+        "Toma el ácido, vacía la caja registradora si quieres y sal de la tienda."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["lab-fees__lab-fees-keypad.jpg", "lab-fees__lab-fees-code.jpg", "lab-fees__lab-fees-acid.jpg"]
+    },
+    {
+      "titulo": "Llama a Brian",
+      "texto": [
+        "Llama otra vez a Brian. Te dice que dejes el ácido en su almacén, más al sur."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["lab-fees__lab-fees-call-brian.jpg"]
+    },
+    {
+      "titulo": "Guarda el ácido en el almacén de Brian",
+      "texto": [
+        "Brian's Lockup aparece con un ícono verde en el mapa. El código de la puerta es 7700. Entra y deja el ácido en el escondite para completar la misión.",
+        "Como todavía no tienes cuenta bancaria, la recompensa de $600 no llega en el momento: llega después al buzón frente a la casa de Jason, así que acuérdate de revisarlo."
+      ],
+      "dicas": [
+        "Los peristas como Brian compran drogas robadas, joyas y billetes marcados. A lo largo de la historia se desbloquean más peristas, todos con ícono verde en el mapa. Los objetos robados van en una bolsa, que puedes guardar en el maletero del auto."
+      ],
+      "lista": [],
+      "imagens": ["lab-fees__lab-fees-drop-off-location.jpg", "lab-fees__lab-fees-drop-off.jpg"]
+    }
+  ],
+  "recompensas": ["$600 en el buzón de la casa de Jason"],
+  "trofeus": []
+}

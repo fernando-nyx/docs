@@ -1,0 +1,70 @@
+{
+  "slug": "caught-slipping",
+  "ordem": 78,
+  "nome": "Caught Slipping",
+  "capitulo": 3,
+  "tipo": "principal",
+  "quem_passa": "",
+  "personagem": "Jason y Lucia",
+  "conta_100": "Sí",
+  "recompensa": "1 desbloqueo",
+  "resumo": "Jason y Lucia atrapan a dos ladrones que entraron al departamento de Bayside y luego van a la bodega que Jason alquiló en Big House Storage.",
+  "objetivos": [
+    "Atrapa al primer ladrón",
+    "Revisa la bolsa",
+    "Atrapa al segundo ladrón",
+    "Ve a Big House Storage"
+  ],
+  "passos": [
+    {
+      "titulo": "Atrapa al primer ladrón",
+      "texto": [
+        "La misión empieza cuando vuelves al departamento de Bayside durante el Capítulo 3 y encuentras la puerta atascada: fuérzala y sorprende a dos ladrones revolviendo tus cosas.",
+        "Con Jason, persigue al primer ladrón por la obra de al lado. Saca un arma y usa el Focus para apuntar rápido a las piernas y detenerlo."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "caught-slipping__caught-slipping-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Revisa la bolsa",
+      "texto": [
+        "Corre hasta el ladrón y revisa su bolsa."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "caught-slipping__caught-slipping-3.jpg"
+      ]
+    },
+    {
+      "titulo": "Atrapa al segundo ladrón",
+      "texto": [
+        "El juego pasa a Lucia, tras el otro ladrón. Mismo truco: Focus y disparo en la pierna, luego revisa la bolsa que se le cae.",
+        "Si pierdes al objetivo, el juego cambia al otro personaje. El ladrón de Lucia corre hacia un auto estacionado: amenázalo y suelta la bolsa mientras huye."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "caught-slipping__caught-slipping-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Ve a Big House Storage",
+      "texto": [
+        "Jason y Lucia se reencuentran frente al departamento. Conduce hacia el sur hasta el edificio de Big House Storage, sigue a Jason adentro y toma el ascensor hasta la bodega que él compró para completar la misión."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "caught-slipping__caught-slipping-4.jpg"
+      ]
+    }
+  ],
+  "recompensas": [
+    "1 desbloqueo (bodega en Big House Storage)"
+  ],
+  "trofeus": []
+}

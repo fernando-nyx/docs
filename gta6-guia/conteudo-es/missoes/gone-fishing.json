@@ -1,0 +1,109 @@
+{
+  "slug": "gone-fishing",
+  "ordem": 2,
+  "nome": "Gone Fishing",
+  "capitulo": 1,
+  "tipo": "principal",
+  "quem_passa": "Cal Hampton",
+  "personagem": "Jason",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Jason y Cal recogen en el mar los paquetes de droga que suelta el avión de Donnie y luego tienen que rescatar al piloto, capturado por la pandilla Kingfishers en un campamento del pantano.",
+  "objetivos": [
+    "Sigue al avión y recoge los paquetes",
+    "Observa la negociación en el pantano",
+    "Busca a Donnie en el campamento",
+    "Entra en la choza y libera a Donnie",
+    "Ve hasta el avión",
+    "Huye en el hidroavión",
+    "Lleva a Cal a casa",
+    "Ve a tu primera casa"
+  ],
+  "passos": [
+    {
+      "titulo": "Sigue al avión y recoge los paquetes",
+      "texto": [
+        "La misión empieza con Jason y su amigo Cal en un bote. Donnie, el piloto, lanza paquetes de droga desde el avión al mar. Pilotea detrás del avión y reduce la velocidad junto a cada paquete para que Cal lo saque del agua."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["gone-fishing__gone-fishing-boat.jpg"]
+    },
+    {
+      "titulo": "Observa la negociación en el pantano",
+      "texto": [
+        "Con los paquetes a bordo, sigue la ruta rosa del minimapa hasta el pantano. Equipa los binoculares (espacio inferior derecho de la rueda de armas), haz zoom y observa el encuentro en el muelle. Donnie está negociando con la pandilla Kingfishers, pero la cosa sale mal y lo toman prisionero; te toca a ti sacarlo de ahí."
+      ],
+      "dicas": [
+        "Los binoculares también sirven para estudiar animales. Estudiar 100 de las 255 especies cuenta para el 100%, así que escanea todo animal nuevo que encuentres."
+      ],
+      "lista": [],
+      "imagens": ["gone-fishing__gone-fishing-deal.jpg"]
+    },
+    {
+      "titulo": "Busca a Donnie en el campamento",
+      "texto": [
+        "Ve al muelle cercano, donde Jason baja para buscar a Donnie por su cuenta. Puedes limpiar todo el campamento en sigilo, acercándote por detrás de los enemigos y aplicándoles una llave al cuello. Mantente agachado y avanza hasta el fondo del campamento, donde Donnie está encerrado en una choza. Pulsa el stick izquierdo agachado para moverte más rápido sin hacer ruido.",
+        "La choza está en la esquina más alejada del campamento y hay patrullas cerca, así que ten cuidado si vas en sigilo. Si prefieres, también puedes entrar disparando.",
+        "Para encontrar el lugar más fácilmente, usa la gran turbina como referencia; el juego sugiere mantener pulsado el stick derecho para enfocarla."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["gone-fishing__gone-fishing-search-for-donnie.jpg", "gone-fishing__gone-fishin-shack.jpg", "gone-fishing__gone-fishin-turbine.jpg"]
+    },
+    {
+      "titulo": "Entra en la choza y libera a Donnie",
+      "texto": [
+        "Espera a que el guardia cercano se aleje y entra en la choza por la puerta principal. Libera a Donnie ahí dentro. Enseguida, un matón irrumpe en la choza: derríbalo a puño limpio, bloqueando sus golpes. Después, toma el Zombix (objeto de curación) y equipa un arma."
+      ],
+      "dicas": [
+        "Zombix es el objeto de curación de GTA VI. Puedes llevar hasta cinco y comprar más en tiendas de conveniencia."
+      ],
+      "lista": [],
+      "imagens": ["gone-fishing__gone-fishin-untie.jpg"]
+    },
+    {
+      "titulo": "Ve hasta el avión",
+      "texto": [
+        "Ahora toca salir a balazos. De camino al avión, entra en el tráiler cercano y toma el dinero que Donnie dice que está dentro. Hay un QTE en el tráiler, así que mantente atento.",
+        "Elimina al enemigo y toma el dinero. Este objetivo es opcional y perdible, y aumenta tu reputación Professional. Lo consigas o no, sigue hacia el avión y huye."
+      ],
+      "dicas": [
+        "GTA VI tiene un sistema de reputación. Dispararles a las extremidades de los enemigos los incapacita y da reputación Hardened; el sigilo da Professional; matar da Psychopath. Matar policías y civiles puede volverte Irredeemable y, en los dos peores niveles, la policía puede disparar en cuanto te vea."
+      ],
+      "lista": [],
+      "imagens": ["gone-fishing__gone-fishin-escape-to-plane.jpg", "gone-fishing__gone-fishin-optional-money-location.jpg", "gone-fishing__gone-fishin-optional-money.jpg", "gone-fishing__gone-fishin-plane.jpg"]
+    },
+    {
+      "titulo": "Huye en el hidroavión",
+      "texto": [
+        "Sigue abriéndote paso a balazos hasta el hidroavión. Sube, despega y vuela hasta el marcador rosa en Brian's Marina. Reduce, amariza y avanza por el agua hasta la marina.",
+        "Una escena presenta a Brian, el jefe de Jason. Dirige una red de contrabando de drogas y también tiene inmuebles; Jason es su hombre para todo, cobra el alquiler a los inquilinos y ayuda con el contrabando."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["gone-fishing__gone-fishing-escape.jpg", "gone-fishing__gone-fishin-land-plane.jpg"]
+    },
+    {
+      "titulo": "Lleva a Cal a casa",
+      "texto": [
+        "Después de la escena con Brian, sube al auto y lleva a Cal a casa. Es la primera vez que conduces un auto en el juego, un buen momento para sentir la nueva física de conducción.",
+        "Al dejar a Cal hay una escena, y la última tarea es llegar a tu casa."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["gone-fishing__gone-fishin-get-in-car.jpg", "gone-fishing__gone-fishin-drive-to-cal.jpg"]
+    },
+    {
+      "titulo": "Ve a tu primera casa",
+      "texto": [
+        "Conduce hasta la casa de Jason, en los Keys, y entra. Ahí, Lucia llama para avisar que saldrá de la prisión antes de lo previsto."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["gone-fishing__gone-fishin-drive-to-jason.jpg", "gone-fishing__gone-fishin-enter-house.jpg"]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": ["Trofeo oculto (Bronce, 5G)"]
+}

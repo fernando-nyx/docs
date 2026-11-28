@@ -1,0 +1,30 @@
+{
+  "slug": "send-money-to-lorena",
+  "ordem": 71,
+  "nome": "Send Money to Lorena",
+  "capitulo": 3,
+  "tipo": "principal",
+  "quem_passa": "",
+  "personagem": "",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Abre el teléfono y envíale el dinero a Lorena.",
+  "objetivos": [
+    "Envíale el dinero a Lorena"
+  ],
+  "passos": [
+    {
+      "titulo": "Envíale el dinero a Lorena",
+      "texto": [
+        "No necesitas ir a ningún lado: abre el teléfono y mándale el dinero a Lorena para completar la misión."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "send-money-to-lorena__send-money-lorena-1.jpg"
+      ]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

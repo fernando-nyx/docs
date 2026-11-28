@@ -1,0 +1,45 @@
+{
+  "slug": "home-sweet-home",
+  "ordem": 37,
+  "nome": "Home Sweet Home",
+  "capitulo": 1,
+  "tipo": "principal",
+  "quem_passa": "Lucia Caminos",
+  "personagem": "Lucia",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Lucia vuelve a la casa de Jason para buscar sus cosas, se enfrenta a dos ladrones en medio de un incendio y tiene que escapar de una persecución policial en Key Lento.",
+  "objetivos": [
+    "Toma el escondite de Jason",
+    "Escapa de la zona"
+  ],
+  "passos": [
+    {
+      "titulo": "Toma el escondite de Jason",
+      "texto": [
+        "Empieza justo después de Tourist Trap, con Lucia de vuelta en la casa de Jason para recoger algunas cosas antes de salir de la ciudad. Entra: dos ladrones revolvieron todo y le prendieron fuego a la casa. Derriba a los dos. No hay tiempo de alcanzar el dinero, así que sal corriendo por la puerta principal antes de la explosión."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "home-sweet-home__sweet-home-stash.jpg"
+      ]
+    },
+    {
+      "titulo": "Escapa de la zona",
+      "texto": [
+        "Empieza una persecución policial. Mantente agachado y avanza por la oscuridad hasta la carretera principal que cruza el centro de Key Lento. Desde ahí, roba un auto y sal del área de búsqueda o sigue a pie, lejos de la vista de la policía. Cerca del borde del área de búsqueda, una escena inicia la siguiente misión: Discharge Time."
+      ],
+      "dicas": [
+        "Antes de salir, toma la foto de Tomás del estante pequeño a la izquierda de la puerta principal. Si llamas a Andy y llegas a su auto sin que te vean, Lucia desbloquea la Andy's Jacket, que es perdible."
+      ],
+      "lista": [],
+      "imagens": [
+        "home-sweet-home__sweet-home-escape.jpg",
+        "home-sweet-home__sweet-home-escape-car.jpg"
+      ]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

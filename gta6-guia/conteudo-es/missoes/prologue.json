@@ -1,0 +1,75 @@
+{
+  "slug": "prologue",
+  "ordem": 1,
+  "nome": "Prologue",
+  "capitulo": 0,
+  "tipo": "principal",
+  "quem_passa": "Lucia Caminos",
+  "personagem": "Lucia",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Lucia empieza presa en Hamlet Correctional y, durante una conversación con la consejera, revive en flashback el atraco a una tienda de Payday Loan que la llevó a la cárcel.",
+  "objetivos": [
+    "Habla con tus compañeras de celda",
+    "Sigue al guardia de la prisión",
+    "Atraca la tienda de Payday Loan",
+    "Pierde a la policía",
+    "Vuelve a la cafetería"
+  ],
+  "passos": [
+    {
+      "titulo": "Habla con tus compañeras de celda",
+      "texto": [
+        "El juego abre con Lucia en la celda de Hamlet Correctional, mirando por la ventana. Date la vuelta, dirige la mirada hacia una de las compañeras de celda y pulsa el botón indicado para conversar."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["prologue__gta-vi-prologue.jpg"]
+    },
+    {
+      "titulo": "Sigue al guardia de la prisión",
+      "texto": [
+        "Poco después, el guardia CO Wilson abre la celda para llevar a Lucia a la oficina de la consejera. Se detiene en el área común para atender el teléfono y luego sigue hasta la puerta de la esquina derecha. Acompáñalo por el pasillo hasta la oficina, donde una escena presenta a Stefanie.",
+        "Las preguntas de la consejera desatan un flashback del crimen que puso a Lucia tras las rejas, y tomas el control."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["prologue__gta-vi-prologue-prison-guard.jpg"]
+    },
+    {
+      "titulo": "Atraca la tienda de Payday Loan",
+      "texto": [
+        "En el flashback, Lucia sale de una cafetería y decide atracar una tienda de Payday Loan para conseguir dinero rápido. Dentro de la tienda, apunta al empleado con el arma, amenázalo y toma el dinero que deja sobre el mostrador.",
+        "Un cliente intenta inmovilizar a Lucia: completa el QTE para soltarte de él."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["prologue__gta-vi-prologue-robbery.jpg"]
+    },
+    {
+      "titulo": "Pierde a la policía",
+      "texto": [
+        "Huye de la tienda con la policía pisándote los talones. El círculo que parpadea en azul y rojo en el minimapa muestra el área de búsqueda. Los policías son implacables e intentan derribarte con táseres; al final, o te atrapan o la pantalla se pone en negro y empieza una escena."
+      ],
+      "dicas": [
+        "Aquí no se puede escapar de verdad. La persecución está guionizada y, después de un rato, el juego vuelve solo a la oficina de la consejera, así que no pierdas tiempo buscando una salida."
+      ],
+      "lista": [],
+      "imagens": ["prologue__prologue-lose-cops.jpg"]
+    },
+    {
+      "titulo": "Vuelve a la cafetería",
+      "texto": [
+        "Cuando recuperas el control de Lucia, la persecución ya terminó y ella necesita volver a la cafetería, marcada con un punto en el minimapa y en la brújula. Al acercarte, la policía la arresta; es inevitable.",
+        "Las escenas finales muestran por qué Lucia volvió aun estando en peligro: había dejado a su hijo bebé, Tommy, en la cafetería. Los empleados ya habían denunciado el abandono, Tommy pasa a los servicios de protección infantil y Lucia termina presa. Su objetivo ahora es salir de la prisión y reencontrarse con su hijo. La misión termina aquí y la historia sigue directamente con Gone Fishing."
+      ],
+      "dicas": [
+        "Si Lucia se queda sin vida en cualquier momento del prólogo, la escena del arresto cambia: en lugar de ir a la patrulla, la esposan y se la llevan en una ambulancia."
+      ],
+      "lista": [],
+      "imagens": ["prologue__gta-vi-prologue-arrest.jpg"]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

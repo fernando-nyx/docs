@@ -1,0 +1,44 @@
+{
+  "slug": "just-moved-in",
+  "ordem": 43,
+  "nome": "Just Moved In",
+  "capitulo": 2,
+  "tipo": "principal",
+  "quem_passa": "Jason Duval y Lucia Caminos",
+  "personagem": "Lucia",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Lucia compra provisiones en la tienda de conveniencia frente al motel y las lleva a la habitación.",
+  "objetivos": [
+    "Compra provisiones",
+    "Vuelve al motel"
+  ],
+  "passos": [
+    {
+      "titulo": "Compra provisiones",
+      "texto": [
+        "Ve a la gasolinera al otro lado de la calle del Starlet Motel y entra en la tienda de conveniencia Alpha. Hay ocho artículos marcados en el minimapa: refresco, barras de proteína, fruta, sopa, gasas, bandanas, máquina para cortar el cabello y un neceser de maquillaje. Cada artículo se paga en cuanto lo sacas del estante, así que no hace falta hablar con el empleado."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "just-moved-in__just-moved-in-front-store.jpg"
+      ]
+    },
+    {
+      "titulo": "Vuelve al motel",
+      "texto": [
+        "Con todo en la mano, lleva las compras de vuelta a la habitación."
+      ],
+      "dicas": [
+        "Las compras cuestan $55, y cuidar así a Jason mejora su relación con Lucia."
+      ],
+      "lista": [],
+      "imagens": [
+        "just-moved-in__just-moved-in-shop.jpg"
+      ]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

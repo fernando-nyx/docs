@@ -1,0 +1,30 @@
+{
+  "slug": "send-more-money-to-lorena",
+  "ordem": 73,
+  "nome": "Send More Money to Lorena",
+  "capitulo": 3,
+  "tipo": "principal",
+  "quem_passa": "",
+  "personagem": "",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Abre el teléfono y envíale más dinero a Lorena.",
+  "objetivos": [
+    "Envíale el dinero a Lorena"
+  ],
+  "passos": [
+    {
+      "titulo": "Envíale el dinero a Lorena",
+      "texto": [
+        "Exactamente igual que la vez anterior, con el mismo monto: abre el teléfono y mándale el dinero a Lorena para completar la misión."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "send-more-money-to-lorena__send-money-lorena-1.jpg"
+      ]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}

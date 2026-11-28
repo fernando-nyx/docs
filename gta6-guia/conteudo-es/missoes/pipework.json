@@ -1,0 +1,73 @@
+{
+  "slug": "pipework",
+  "ordem": 6,
+  "nome": "Pipework",
+  "capitulo": 1,
+  "tipo": "principal",
+  "quem_passa": "Brian Heder, Mandy",
+  "personagem": "Jason",
+  "conta_100": "Sí",
+  "recompensa": "Macizo Cigar",
+  "resumo": "Jason va a cobrarle el alquiler a Mandy, una inquilina de Brian, que solo acepta pagar después de que él destape el fregadero de la cocina.",
+  "objetivos": [
+    "Encuentra a Mandy",
+    "Sigue a Mandy",
+    "Toma el destapador",
+    "Arregla el fregadero",
+    "Extra: Mandy y el vecino"
+  ],
+  "passos": [
+    {
+      "titulo": "Encuentra a Mandy",
+      "texto": [
+        "Brian manda a Jason a cobrarle el alquiler a Mandy, una de sus inquilinas. Habla con ella frente a la casa. Se niega a pagar hasta que le arreglen el fregadero tapado."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["pipework__pipework-meet-mandy-.jpg"]
+    },
+    {
+      "titulo": "Sigue a Mandy",
+      "texto": [
+        "Mandy lleva a Jason adentro, pero en lugar de ir a la cocina va directo al dormitorio. Puedes dejarla hablar o interrumpirla para preguntarle dónde está el destapador."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["pipework__pipework-follow-mandy-.jpg"]
+    },
+    {
+      "titulo": "Toma el destapador",
+      "texto": [
+        "El destapador está en el piso del baño, al otro lado del pasillo, frente al dormitorio."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["pipework__pipework-plunger-.jpg"]
+    },
+    {
+      "titulo": "Arregla el fregadero",
+      "texto": [
+        "Ve a la cocina e interactúa con el fregadero. Usa el destapador con el stick derecho y luego la llave en la tubería.",
+        "Mandy aparece en lencería e intenta convertir el cobro en una cita, convencida de que ella y Jason están hechos el uno para el otro. No importa cómo vaya la conversación, el resultado es el mismo: ella le ofrece un puro por el arreglo, Jason rechaza sus insinuaciones y ella, molesta, tira la caja de puros a la calle."
+      ],
+      "dicas": [
+        "A la salida, recoge la caja de puros en la calle para obtener el Macizo Cigar."
+      ],
+      "lista": [],
+      "imagens": ["pipework__pipework-sink-location-.jpg", "pipework__pipework-fix-the-sink-.jpg", "pipework__pipework-mandy-underwear.jpg"]
+    },
+    {
+      "titulo": "Extra: Mandy y el vecino",
+      "texto": [
+        "Esto no forma parte de la misión. Un tiempo después de Pipework, pasa otra vez por la casa de Mandy y puede que la encuentres en medio de una pelea a gritos con el vecino. Intervén para calmar la situación y Mandy invita a Jason a conversar: deja claro que ya lo superó y que está cuidando mejor de su vida. Después se va a bañar; puedes tocar la puerta del baño, pero Jason no puede entrar."
+      ],
+      "dicas": [
+        "No existe opción de romance con Mandy en GTA VI."
+      ],
+      "lista": [],
+      "imagens": ["pipework__pipework-mandy-follow-up-romance.jpg"]
+    }
+  ],
+  "recompensas": ["Macizo Cigar (caja tirada a la calle)"],
+  "trofeus": []
+}

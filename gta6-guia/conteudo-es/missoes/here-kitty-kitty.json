@@ -1,0 +1,87 @@
+{
+  "slug": "here-kitty-kitty",
+  "ordem": 70,
+  "nome": "Here, Kitty Kitty",
+  "capitulo": 3,
+  "tipo": "principal",
+  "quem_passa": "Tyrone",
+  "personagem": "Jason",
+  "conta_100": "Sí",
+  "recompensa": "1 desbloqueo",
+  "resumo": "Jason sigue la pista de Charles, que podría saber el origen de la Kitty Litter, persigue al tipo por un campamento en La Perle y registra su cuerpo.",
+  "objetivos": [
+    "Ve al departamento de Charles",
+    "Ve al campamento en La Perle",
+    "Persigue a Charles",
+    "Registra a Charles"
+  ],
+  "passos": [
+    {
+      "titulo": "Ve al departamento de Charles",
+      "texto": [
+        "La misión empieza justo después de Tyrone: al salir del departamento, Dook te manda una foto de Charles y su dirección en Rockridge. Al llegar, tienes dos formas de descubrir dónde está: sobornar al vecino o entrar a la fuerza al departamento y buscar pistas."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "here-kitty-kitty__here-kitty-3.jpg",
+        "here-kitty-kitty__here-kitty-6.jpg"
+      ]
+    },
+    {
+      "titulo": "Opción: sobornar al vecino",
+      "texto": [
+        "Págale $20 al hombre cerca de la puerta (necesitas tener el dinero encima). Te manda a hablar con el amigo de Charles que trabaja en la tienda de la planta baja."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": []
+    },
+    {
+      "titulo": "Opción: entrar a la fuerza",
+      "texto": [
+        "El departamento está vacío. Examina el recibo de Aline's Thrift Store en el dormitorio y Tyrone te pasa una dirección."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": []
+    },
+    {
+      "titulo": "Ve al campamento en La Perle",
+      "texto": [
+        "Elijas lo que elijas, ve al campamento de personas sin hogar en el borde noroeste de La Perle y fuerza la puerta de la planta baja."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "here-kitty-kitty__here-kitty-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Persigue a Charles",
+      "texto": [
+        "Charles huye en cuanto te ve. Síguelo por las escaleras del otro lado; si algún residente te ataca, derríbalo cuerpo a cuerpo en lugar de disparar."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "here-kitty-kitty__here-kitty-4.jpg"
+      ]
+    },
+    {
+      "titulo": "Registra a Charles",
+      "texto": [
+        "En el último piso, Charles salta el muro. Baja las escaleras y registra su cuerpo para encontrar una bolsa de Kitty Litter y completar la misión."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "here-kitty-kitty__here-kitty-5.jpg"
+      ]
+    }
+  ],
+  "recompensas": [
+    "1 desbloqueo"
+  ],
+  "trofeus": []
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "recalibration",
+  "ordem": 35,
+  "nome": "Recalibration",
+  "capitulo": 1,
+  "tipo": "principal",
+  "quem_passa": "Lucia Caminos",
+  "personagem": "Jason",
+  "conta_100": "Sí",
+  "recompensa": "",
+  "resumo": "Para animar a Cal, que está de luto, Jason compra cerveza, sale a pescar con él y prepara el pescado a la parrilla antes de llevar a Lucia a casa.",
+  "objetivos": [
+    "Compra un paquete de cervezas para Cal",
+    "Habla con Cal",
+    "Ve a pescar",
+    "Asa el pescado",
+    "Lleva a Lucia a casa"
+  ],
+  "passos": [
+    {
+      "titulo": "Compra un paquete de cervezas para Cal",
+      "texto": [
+        "Durante o después de Don Gone y Donnie's Lost Drugs, Lucia llama, y la misión empieza cuando llegas a casa. Ve a la licorería marcada y toma cualquier paquete de cervezas del refrigerador: se paga automáticamente en cuanto lo tomas."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "recalibration__recalib-beer.jpg"
+      ]
+    },
+    {
+      "titulo": "Habla con Cal",
+      "texto": [
+        "Conduce hasta la casa de Cal y encuéntralo en la tumbona junto al agua, en la parte de atrás."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "recalibration__recalib-talk-to-cal.jpg"
+      ]
+    },
+    {
+      "titulo": "Ve a pescar",
+      "texto": [
+        "Toma el bote hasta el punto de pesca marcado, a unos dos minutos de ahí. Lanza el anzuelo, gira el stick derecho en sentido horario y presiona el botón cuando pique un pez. Después, empuja el stick izquierdo hacia el lado contrario al que nada el pez y gira rápido el stick derecho para sacarlo."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "recalibration__recalib-fishing.jpg"
+      ]
+    },
+    {
+      "titulo": "Asa el pescado",
+      "texto": [
+        "Regresa en bote al muelle de Cal, síguelo y usa la parrilla a su derecha. Asa los tres trozos de pescado de forma pareja, volteándolos hasta que ambos lados estén listos; Cal pone cada uno en el pan cuando está en su punto."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "recalibration__recalib-grill.jpg"
+      ]
+    },
+    {
+      "titulo": "Lleva a Lucia a casa",
+      "texto": [
+        "Lucia dice que no tiene hambre y se aleja. Síguela hasta el frente de la casa, donde culpa a una insolación, y llévala a casa en auto para ver una escena más.",
+        "Atención: la siguiente misión, Tourist Trap, es el punto sin retorno del Capítulo 1. Una vez que empieza, entras en una secuencia de misiones que llega hasta el Capítulo 2 sin exploración libre, pasas mucho tiempo sin jugar con Jason, pierdes todo el dinero en efectivo que lleves encima y la casa de Key Lento desaparece para siempre. Antes de empezar, termina lo que aún quieras hacer con Jason, deposita al menos $5.000 en Family Savings y haz un guardado manual en otra ranura."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "recalibration__recalib-lucia.jpg"
+      ]
+    }
+  ],
+  "recompensas": [],
+  "trofeus": []
+}
