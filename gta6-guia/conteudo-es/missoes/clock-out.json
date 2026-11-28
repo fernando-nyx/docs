@@ -1,0 +1,59 @@
+{
+  "slug": "clock-out",
+  "ordem": 28,
+  "nome": "Clock Out",
+  "capitulo": 1,
+  "tipo": "secundaria",
+  "quem_passa": "Lucia Caminos",
+  "personagem": "Jason",
+  "conta_100": "Sí",
+  "recompensa": "1 desbloqueo",
+  "resumo": "Lucia sale temprano del trabajo y pide que la lleven: Jason la recoge en el Key Lento Community Center y la lleva a casa.",
+  "aviso": "Solo aparece el día siguiente a Day Release: rechazar la llamada salta la misión, y tienes que recoger a Lucia antes de las 16:00.",
+  "objetivos": [
+    "Acepta la llamada de Lucia",
+    "Recoge a Lucia",
+    "Llévala a casa"
+  ],
+  "passos": [
+    {
+      "titulo": "Acepta la llamada de Lucia",
+      "texto": [
+        "En algún momento del día siguiente a Day Release, Lucia llama a Jason: salió temprano del trabajo y quiere que la lleven. Acepta para empezar esta misión opcional. Tienes que recogerla antes de las 16:00 o falla; la hora aparece en el minimapa, en el teléfono y en el mapa.",
+        "La llamada no siempre ocurre y quizá requiera la relación en el nivel Crazy in Love (3 de 4), así que no te preocupes si nunca llega."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": []
+    },
+    {
+      "titulo": "Recoge a Lucia",
+      "texto": [
+        "Lucia está en el Key Lento Community Center, donde trabaja. Llega en un vehículo (cualquier auto robado sirve): si apareces a pie, se burla y se niega a volver caminando."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["clock-out__clock-out-drive.jpg"]
+    },
+    {
+      "titulo": "Llévala a casa",
+      "texto": [
+        "Lleva a Lucia de vuelta a la casa de Jason. Se baja sola y su relación mejora."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": ["clock-out__clock-out-home.jpg"]
+    },
+    {
+      "titulo": "Cómo desbloquear",
+      "texto": [
+        "Acepta la llamada de Lucia durante el día siguiente a Day Release, cuando sale temprano de su turno. Rechazarla salta la misión, y hay que recogerla antes de las 16:00. Puede que solo aparezca con la relación en Crazy in Love (3/4)."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": []
+    }
+  ],
+  "recompensas": ["1 desbloqueo", "Mejora en la relación con Lucia"],
+  "trofeus": []
+}

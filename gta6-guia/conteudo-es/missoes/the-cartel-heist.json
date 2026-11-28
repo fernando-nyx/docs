@@ -1,0 +1,184 @@
+{
+  "slug": "the-cartel-heist",
+  "ordem": 95,
+  "nome": "The Cartel Heist",
+  "capitulo": 3,
+  "tipo": "principal",
+  "quem_passa": "Raul Bautista",
+  "personagem": "Jason y Lucia",
+  "conta_100": "Sí",
+  "recompensa": "$150.000 (atraco perfecto) o $100.000",
+  "resumo": "El gran atraco del Capítulo 3: el equipo de Raul vuela las torres de telefonía, toma el control del Sinfrontera National Bank, abre la caja fuerte del cártel y huye de la policía.",
+  "objetivos": [
+    "Vuela las torres de telefonía",
+    "Toma el control del vestíbulo",
+    "Baja al piso de la caja fuerte",
+    "Limpia el edificio y la azotea",
+    "Abre la caja fuerte",
+    "Atraco perfecto o huida de emergencia",
+    "Contén a la policía (si Felipe no aparece)",
+    "Llena la calle de humo",
+    "Saca a Nicole de ahí",
+    "Defiende el autobús",
+    "Huye por la autopista"
+  ],
+  "passos": [
+    {
+      "titulo": "Vuela las torres de telefonía",
+      "texto": [
+        "Con Hidden Charges y el resto del Capítulo 3 completados, Raul llama al equipo a la sala de planificación en Stockyard. Después de la reunión, súbete al auto negro de afuera con Lucia y Nicole y conduce hasta el centro, hacia las torres que preparaste. Estaciona en el punto marcado a la orilla de la calle y detona las cargas."
+      ],
+      "dicas": [
+        "Antes de la reunión, lleva tus propias armas con modificaciones: si perdiste equipo en Company Property, las armas del equipo pueden venir sin mods. Practica con la caja fuerte con Nicole antes, si todavía no lo hiciste."
+      ],
+      "lista": [],
+      "imagens": [
+        "the-cartel-heist__cartel-heist-1.jpg"
+      ]
+    },
+    {
+      "titulo": "Toma el control del vestíbulo",
+      "texto": [
+        "Conduce hacia el sur hasta el Sinfrontera National Bank: el reloj empieza a correr y, con las tres torres derribadas, tienes casi 11 minutos antes de que la policía quede libre. Entra al vestíbulo, espera la señal de Karim y noquea a uno de los guardias marcados. Amenaza a cada cliente y empleado marcado para que vaya al centro del salón, incluidos los de las salas laterales. Encárgate primero de quien Karim avise que va hacia la puerta."
+      ],
+      "dicas": [
+        "Si un guardia saca el arma, dispárale al arma en lugar de matarlo para mantener el perfil Professional."
+      ],
+      "lista": [],
+      "imagens": [
+        "the-cartel-heist__cartel-heist-2.jpg"
+      ]
+    },
+    {
+      "titulo": "Baja al piso de la caja fuerte",
+      "texto": [
+        "El juego pasa a Lucia. Toma el ascensor abierto con Raul y Nicole y, en el piso de la caja fuerte, amenaza a Lex hasta que entre a la sala de seguridad. Mantén la presión hasta que abra la puerta para el camión y solo noquéalo cuando vaya hacia la pared: si lo noqueas o lo matas antes de que desactive la seguridad, suena la alarma y sales con menos dinero."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "the-cartel-heist__cartel-heist-3.jpg"
+      ]
+    },
+    {
+      "titulo": "Limpia el edificio y la azotea",
+      "texto": [
+        "De vuelta con Jason arriba, derriba a los guardias de La Polilla Negra que salen de los ascensores y del piso superior. Ve al segundo piso y toma el ascensor hasta la azotea. Los guardias de ahí están mirando el helicóptero al principio, así que disparas primero. Limpia la azotea, sube la escalera de mano hasta el nivel superior y asegura la terminal de respaldo."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "the-cartel-heist__cartel-heist-13.jpg"
+      ]
+    },
+    {
+      "titulo": "Abre la caja fuerte",
+      "texto": [
+        "Con Lucia, abre la caja fuerte con las mismas tres etapas que practicaste en Safe Word. Esta vez las dos barras del taladro se mueven, así que ajusta las dos todo el tiempo. Con la cámara del cable, el camino está detrás de una curva muy cerrada a la derecha: síguelo hasta el gancho dorado al final. Después sostén la puerta firme mientras Nicole perfora hasta abrirla. Entra corriendo y embolsa primero los fajos grandes de billetes, que valen mucho más que el dinero suelto por la sala."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "the-cartel-heist__cartel-heist-6.jpg"
+      ]
+    },
+    {
+      "titulo": "Atraco perfecto o huida de emergencia",
+      "texto": [
+        "Lo que viene después depende de tu velocidad. La caja fuerte tiene 10 fajos grandes de billetes, cada uno vale $1.000.000 y alcanza para llenar una bolsa en menos de cuatro segundos. Embolsa los 10 antes de que suene la alarma y Felipe trae el camión de huida; si falta uno solo, no aparece. El resultado afecta la huida y al equipo."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "the-cartel-heist__cartel-heist-12.jpg"
+      ]
+    },
+    {
+      "titulo": "Si tomaste los 10 fajos: atraco perfecto",
+      "texto": [
+        "Felipe acerca el camión de reversa al muelle de carga y Jason y Andrea bajan al subsuelo. Toma las tres bolsas frente a la caja fuerte, sigue al equipo hasta el camión y mira la huida limpia mientras la policía pasa a toda velocidad. La misión salta directo a la escena final."
+      ],
+      "dicas": [],
+      "lista": [
+        "Recompensa: primer pago de $150.000",
+        "Nada de tiroteo con la policía y el NOOSE"
+      ],
+      "imagens": []
+    },
+    {
+      "titulo": "Si no los tomaste: Felipe no aparece",
+      "texto": [
+        "Karim y Raul pasan a un plan de emergencia y tienes que salir del banco peleando: sigue los pasos de abajo."
+      ],
+      "dicas": [
+        "Un atraco perfecto es difícil. Exige buena preparación (toda la carga salvada en Company Property y todas las torres voladas en Hidden Charges), combates rápidos con headshots usando el Combat Focus y una apertura limpia. Si sale mal, puedes reiniciar la misión o cargar una partida guardada de antes."
+      ],
+      "lista": [
+        "Recompensa: primer pago de $100.000",
+        "Huida larga con mucho combate"
+      ],
+      "imagens": []
+    },
+    {
+      "titulo": "Contén a la policía (si Felipe no aparece)",
+      "texto": [
+        "Con Jason, defiende el segundo piso contra los policías que irrumpen en el vestíbulo y el SWAT que derriba la puerta de tu piso. Cambia la escopeta por un arma de mayor alcance. Después, con Lucia, cubre el lado izquierdo del edificio. Cuando se indique, reagrúpate con Raul en el centro del salón. Un camión del SWAT entra de reversa al vestíbulo y lanza una granada cegadora: quédate a cubierto hasta que vuelvas a ver y acaba con los enemigos que queden."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "the-cartel-heist__cartel-heist-7.jpg"
+      ]
+    },
+    {
+      "titulo": "Llena la calle de humo",
+      "texto": [
+        "Corre a la parte trasera del camión del SWAT: Lucia sube y le lanza a Jason un lanzagranadas de humo. Sal y dispara humo a las patrullas frente al banco; luego, con Lucia, corre por la puerta del frente hasta el autobús."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "the-cartel-heist__cartel-heist-8.jpg"
+      ]
+    },
+    {
+      "titulo": "Saca a Nicole de ahí",
+      "texto": [
+        "Con Jason, dispara a los enemigos que entran por el frente y ayuda a Nicole a levantarse. Síguela por la puerta por donde vinieron los enemigos, gira enseguida a la derecha hacia la escalera y baja al subsuelo, atento a una granada cegadora en el descanso. Sigue bajando, toma la puerta de la izquierda cuando Nicole lo indique para llegar al muelle de entregas y sigue por la rampa de salida. Súbete al vehículo Brigade del SWAT en lo alto de la rampa y arranca cuando Nicole suba."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "the-cartel-heist__cartel-heist-9.jpg"
+      ]
+    },
+    {
+      "titulo": "Defiende el autobús",
+      "texto": [
+        "Con Lucia en el autobús, dispárales a los vehículos perseguidores por la parte trasera y escucha a Raul, que avisa cuando llegan autos por los lados. Después de que un camión arranca el techo, Raul te da un lanzagranadas con munición infinita (una LMG, si perdiste carga en Company Property): úsalo en el resto de la persecución. Luego te persigue un helicóptero. Es más fácil darle con una granada cuando queda justo detrás del autobús, o cambia de arma y usa el Focus para dispararle al piloto."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "the-cartel-heist__cartel-heist-10.jpg"
+      ]
+    },
+    {
+      "titulo": "Huye por la autopista",
+      "texto": [
+        "De vuelta con Jason en el camión blindado, alcanza el autobús sacando patrullas del camino a golpes y pégate a su lado izquierdo para saltar. Conduce el autobús por la autopista y mantente a la izquierda cuando Raul lo diga. Después de la escena final, puedes quedarte libre por ahí o ir directo a Ocean Beach, la primera misión del Capítulo 4."
+      ],
+      "dicas": [],
+      "lista": [],
+      "imagens": [
+        "the-cartel-heist__cartel-heist-11.jpg"
+      ]
+    }
+  ],
+  "recompensas": [
+    "$150.000 (atraco perfecto) o $100.000 (huida de emergencia)"
+  ],
+  "trofeus": [
+    "Trofeo oculto (Bronce, 25G)"
+  ]
+}
