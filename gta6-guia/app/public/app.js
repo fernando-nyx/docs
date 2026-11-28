@@ -7,7 +7,9 @@
     set(k, v) { try { localStorage.setItem(STORE + k, JSON.stringify(v)); } catch { /* modo privado */ } },
   };
 
-  let lang = store.get('lang', 'pt');
+  // Idioma: o escolhido antes; senão, o do aparelho (espanhol → es; resto → pt).
+  let lang = store.get('lang', null) || (/^es\b/i.test(navigator.language || '') ? 'es' : 'pt');
+  if (!window.I18N[lang] || window.I18N[lang]._soon) lang = 'pt';
   let done = store.get('done', {});
   let pendingOnly = store.get('pendingOnly', false);
   let ME = null;            // /api/me
@@ -252,8 +254,8 @@
   }
   async function missionDetail(slug) {
     if (MDET[slug]) return MDET[slug];
-    try { MDET[slug] = await api(`/missions/${lang}/${slug}`); store.set('mis:' + slug, MDET[slug]); } catch (e) {
-      MDET[slug] = store.get('mis:' + slug, null); if (!MDET[slug]) throw e;
+    try { MDET[slug] = await api(`/missions/${lang}/${slug}`); store.set('mis:' + lang + ':' + slug, MDET[slug]); } catch (e) {
+      MDET[slug] = store.get('mis:' + lang + ':' + slug, null); if (!MDET[slug]) throw e;
     }
     return MDET[slug];
   }
@@ -484,7 +486,14 @@
   });
 
   window.VICE = {
-    setLang(l) { lang = l; store.set('lang', l); route(); },
+    setLang(l) {
+      lang = l; store.set('lang', l);
+      for (const k of Object.keys(MODS)) delete MODS[k];
+      for (const k of Object.keys(MDET)) delete MDET[k];
+      MINDEX = null;
+      document.documentElement.lang = l === 'es' ? 'es' : 'pt-BR';
+      route();
+    },
     pending(v) { pendingOnly = v; store.set('pendingOnly', v); const y = window.scrollY; route().then(() => window.scrollTo(0, y)); },
     reset(id) {
       if (!confirm(T().resetConfirm)) return;

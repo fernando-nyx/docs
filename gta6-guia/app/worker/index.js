@@ -15,10 +15,13 @@
  * Agendador (cron a cada 5 min): envia os e-mails de recuperação de carrinho/Pix que estão na hora.
  */
 import CONTENT_PT from './content/pt.json';
+import CONTENT_ES from './content/es.json';
 import MISSOES_PT from './content/missoes-pt.json';
+import MISSOES_ES from './content/missoes-es.json';
 import { accessEmail, cancelEmail, recoveryEmail, sendEmail, productTitle } from './emails.js';
 
-const CONTENT = { pt: CONTENT_PT };
+const CONTENT = { pt: CONTENT_PT, es: CONTENT_ES };
+const MISSOES = { pt: MISSOES_PT, es: MISSOES_ES };
 const TERMS_VERSION = '2026-11-26';
 const SESSION_DAYS = 60;
 const enc = new TextEncoder();
@@ -517,7 +520,7 @@ async function api(req, env, url, ctx) {
   if (mm && method === 'GET') {
     const grants = await grantsFor(env, user);
     if (!canSee(grants, 'missoes')) return json({ error: 'LOCKED' }, 403);
-    const data = MISSOES_PT; // um idioma por enquanto
+    const data = MISSOES[mm[1]] || MISSOES.pt;
     if (!mm[2]) return json(data.index, 200, { 'cache-control': 'private, max-age=300' });
     const m = data.detail[mm[2]];
     return m ? json(m, 200, { 'cache-control': 'private, max-age=300' }) : json({ error: 'NOT_FOUND' }, 404);

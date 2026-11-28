@@ -5,9 +5,10 @@ const path = require('path');
 
 const FILES = ['01-historia-e-inicio.md', '02a-checklist-100-e-progress-database.md', '02b-colecionaveis-localizacoes.md',
   '03-dinheiro-e-roubos.md', '04-carros-armas-segredos.md', '05-trofeus-platina.md'];
-const BASE = FILES.every((f) => fs.existsSync(path.join(__dirname, '..', 'conteudo', f)))
-  ? path.join(__dirname, '..', 'conteudo')
-  : path.join(__dirname, '..', 'base');
+// Um diretório de conteúdo por idioma. O português é a referência (os ids dos itens marcáveis vêm dele).
+const LANGS = [['pt', 'conteudo'], ['es', 'conteudo-es']];
+const hasAll = (dir) => FILES.every((f) => fs.existsSync(path.join(__dirname, '..', dir, f)));
+let BASE = path.join(__dirname, '..', 'conteudo');
 
 // Módulos do app. "bump" = vendido como order bump (trancado até liberar com código).
 const MODULES = [
@@ -112,42 +113,78 @@ function parseFile(file, modId) {
   return sections.filter((s) => s.blocks.length);
 }
 
-const out = { built: new Date().toISOString(), modules: [] };
-for (const m of MODULES) {
-  const sections = m.files.flatMap((f) => parseFile(f, m.id));
-  const total = sections.reduce((n, s) => n + s.blocks.reduce((k, b) =>
-    k + (b.type === 'table' && b.check ? b.items.length : b.type === 'list' ? b.items.filter((x) => x.check).length : 0), 0), 0);
-  out.modules.push({ id: m.id, icon: m.icon, bump: m.bump, total, sections });
-}
 const dir = path.join(__dirname, 'worker', 'content');
 fs.mkdirSync(dir, { recursive: true });
-
-// Missões passo a passo: conteudo/missoes/*.json → worker/content/missoes-pt.json (índice + detalhes).
-const MDIR = path.join(__dirname, '..', 'conteudo', 'missoes');
-const missions = fs.existsSync(MDIR)
-  ? fs.readdirSync(MDIR).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(fs.readFileSync(path.join(MDIR, f), 'utf8')))
-      .sort((a, b) => a.ordem - b.ordem)
-  : [];
 const IMGDIR = path.join(__dirname, 'public', 'img', 'm');
-const imgUrl = (slug, file) => {
+const imgUrl = (file) => {
   const webp = file.replace(/\.(jpe?g|png|webp|avif)$/i, '') + '.webp';
   return fs.existsSync(path.join(IMGDIR, webp)) ? `/img/m/${webp}` : null;
 };
-for (const m of missions) {
-  m.id = 'missoes-' + m.slug;
-  for (const p of m.passos || []) p.imagens = (p.imagens || []).map((f) => imgUrl(m.slug, f)).filter(Boolean);
-  m.capa = (m.passos || []).flatMap((p) => p.imagens)[0] || (m.capa_arquivo && imgUrl(m.slug, m.capa_arquivo)) || null;
-  delete m.capa_arquivo;
-  // "Conta pro 100%" só nas principais: nas opcionais a informação varia e confunde.
-  if (m.tipo !== 'principal') delete m.conta_100;
-}
-fs.writeFileSync(path.join(dir, 'missoes-pt.json'), JSON.stringify({
-  index: missions.map((m) => ({ slug: m.slug, id: m.id, ordem: m.ordem, nome: m.nome, capitulo: m.capitulo, tipo: m.tipo, personagem: m.personagem, capa: m.capa })),
-  detail: Object.fromEntries(missions.map((m) => [m.slug, m])),
-}));
-out.modules.splice(1, 0, { id: 'missoes', icon: '🎯', bump: null, total: missions.length, sections: [] });
-console.log('missões:', missions.length);
 
-fs.writeFileSync(path.join(dir, 'pt.json'), JSON.stringify(out));
-console.log('fonte:', path.relative(__dirname, BASE));
-for (const m of out.modules) console.log(m.id.padEnd(10), 'seções:', String(m.sections.length).padStart(3), ' itens marcáveis:', m.total);
+/** Copia os ids dos itens marcáveis da versão de referência (pt), posição por posição,
+ *  para o progresso valer em qualquer idioma. Onde a estrutura não bate, mantém o id próprio. */
+function alignIds(ref, mod) {
+  let copied = 0, own = 0;
+  mod.sections.forEach((s, si) => {
+    const rs = ref.sections[si];
+    s.blocks.forEach((b, bi) => {
+      const rb = rs && rs.blocks[bi];
+      const items = b.type === 'table' || b.type === 'list' ? b.items : [];
+      items.forEach((it, ii) => {
+        if (!it.id) return;
+        const rid = rb && rb.type === b.type && rb.items.length === items.length && rb.items[ii] && rb.items[ii].id;
+        if (rid) { it.id = rid; copied++; } else own++;
+      });
+    });
+  });
+  return { copied, own };
+}
+
+let REF = null;
+for (const [lang, folder] of LANGS) {
+  if (!hasAll(folder)) {
+    if (lang === 'pt') throw new Error('conteúdo em português incompleto');
+    // Idioma ainda não traduzido: publica o português no lugar, para o app não quebrar.
+    fs.copyFileSync(path.join(dir, 'pt.json'), path.join(dir, `${lang}.json`));
+    fs.copyFileSync(path.join(dir, 'missoes-pt.json'), path.join(dir, `missoes-${lang}.json`));
+    console.log(`${lang}: sem tradução completa, usando o português`);
+    continue;
+  }
+  BASE = path.join(__dirname, '..', folder);
+  const out = { built: new Date().toISOString(), lang, modules: [] };
+  for (const m of MODULES) {
+    const sections = m.files.flatMap((f) => parseFile(f, m.id));
+    const total = sections.reduce((n, s) => n + s.blocks.reduce((k, b) =>
+      k + (b.type === 'table' && b.check ? b.items.length : b.type === 'list' ? b.items.filter((x) => x.check).length : 0), 0), 0);
+    const mod = { id: m.id, icon: m.icon, bump: m.bump, total, sections };
+    if (REF) {
+      const r = alignIds(REF.modules.find((x) => x.id === m.id), mod);
+      if (r.own) console.log(`  ${lang}/${m.id}: ${r.own} itens com estrutura diferente do português (progresso não compartilhado nesses)`);
+    }
+    out.modules.push(mod);
+  }
+
+  // Missões passo a passo: <pasta>/missoes/*.json → missoes-<lang>.json (índice + detalhes).
+  const MDIR = path.join(__dirname, '..', folder, 'missoes');
+  const missions = fs.existsSync(MDIR)
+    ? fs.readdirSync(MDIR).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(fs.readFileSync(path.join(MDIR, f), 'utf8')))
+        .sort((a, b) => a.ordem - b.ordem)
+    : [];
+  for (const m of missions) {
+    m.id = 'missoes-' + m.slug;
+    for (const p of m.passos || []) p.imagens = (p.imagens || []).map((f) => (f.startsWith('/img/') ? f : imgUrl(f))).filter(Boolean);
+    m.capa = (m.passos || []).flatMap((p) => p.imagens)[0] || (m.capa_arquivo && imgUrl(m.capa_arquivo)) || null;
+    delete m.capa_arquivo;
+    // "Conta pro 100%" só nas principais: nas opcionais a informação varia e confunde.
+    if (m.tipo !== 'principal') delete m.conta_100;
+  }
+  fs.writeFileSync(path.join(dir, `missoes-${lang}.json`), JSON.stringify({
+    index: missions.map((m) => ({ slug: m.slug, id: m.id, ordem: m.ordem, nome: m.nome, capitulo: m.capitulo, tipo: m.tipo, personagem: m.personagem, capa: m.capa })),
+    detail: Object.fromEntries(missions.map((m) => [m.slug, m])),
+  }));
+  out.modules.splice(1, 0, { id: 'missoes', icon: '🎯', bump: null, total: missions.length, sections: [] });
+  fs.writeFileSync(path.join(dir, `${lang}.json`), JSON.stringify(out));
+  console.log(`${lang}: fonte ${folder}, missões ${missions.length}`);
+  for (const m of out.modules) console.log('  ' + m.id.padEnd(10), 'seções:', String(m.sections.length).padStart(3), ' itens marcáveis:', m.total);
+  if (lang === 'pt') REF = out;
+}
