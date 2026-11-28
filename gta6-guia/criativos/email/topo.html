@@ -33,8 +33,13 @@ body{width:1200px;height:480px;overflow:hidden;font-family:Inter,sans-serif;posi
 <div class="title"><span class="t1">VICE</span><span class="t2">DETONADO</span></div>
 <div class="tag" id="tag"></div>
 <script>
-  const v = new URLSearchParams(location.search).get('v') || 'acesso';
+  const q = new URLSearchParams(location.search);
+  const v = q.get('v') || 'acesso';
+  const es = q.get('lang') === 'es';
   document.body.className = v;
-  document.getElementById('tag').textContent = v === 'cancelado' ? 'Pedido cancelado' : v === 'carrinho' ? 'Seu acesso está esperando' : '✓ Acesso liberado';
+  const TAG = es ? { cancelado: 'Pedido cancelado', carrinho: 'Tu acceso te espera', acesso: '✓ Acceso listo' }
+                 : { cancelado: 'Pedido cancelado', carrinho: 'Seu acesso está esperando', acesso: '✓ Acesso liberado' };
+  document.getElementById('tag').textContent = TAG[v] || TAG.acesso;
+  if (es) document.querySelector('.t2').textContent = 'AL 100%';
 </script>
 </body></html>

@@ -12,6 +12,7 @@
  *   GET  /api/missions/:lang      índice das missões · GET /api/missions/:lang/:slug  passo a passo
  *   GET  /api/progress  · PUT /api/progress { data }
  *   GET  /api/email/sair?e=&t=    descadastro dos e-mails de recuperação
+ *   GET  /api/hint                idioma sugerido (país + navegador) · PUT /api/locale { lang } idioma escolhido
  * Agendador (cron a cada 5 min): envia os e-mails de recuperação de carrinho/Pix que estão na hora.
  */
 import CONTENT_PT from './content/pt.json';
@@ -194,7 +195,7 @@ function redact(v, k = '') {
 const EMAIL_DELAY_MS = 8000;
 
 /** Um e-mail por pedido e tipo: o primeiro aviso do pedido reserva o envio; os seguintes (bumps) só atualizam a compra. */
-async function notifyBuyer(env, { kind, email, name, orderId, basePayment }) {
+async function notifyBuyer(env, { kind, email, name, orderId, basePayment, lang = 'pt' }) {
   const type = kind === 'approved' ? 'access' : kind; // access | refunded | chargeback
   const id = `${type}:${orderId || basePayment}`;
   const claim = await env.DB.prepare("INSERT OR IGNORE INTO email_log (id, kind, to_email, status) VALUES (?, ?, ?, 'queued')")
@@ -212,19 +213,40 @@ async function notifyBuyer(env, { kind, email, name, orderId, basePayment }) {
   let msg;
   if (type === 'access') {
     if (!grants.size) return done('skipped', 'produto sem mapeamento em products.grants');
-    msg = accessEmail(env, { name: who, email, grants, isDefaultPassword: user.must_change_password !== 0 });
+    msg = accessEmail(env, { name: who, email, grants, isDefaultPassword: user.must_change_password !== 0, lang });
   } else {
     const { results } = await env.DB.prepare(
       `SELECT pr.name, pr.grants FROM purchases pu LEFT JOIN products pr ON pr.external_id = pu.external_id
         WHERE pu.status = ?1 AND pu.buyer_email = ?2
           AND (pu.order_id = ?3 OR pu.transaction_id = ?4 OR pu.transaction_id LIKE ?4 || ':%')`,
     ).bind(kind, email, orderId, basePayment).all();
-    const items = [...new Set(results.map((r) => productTitle(r.grants, r.name)).filter(Boolean))];
-    msg = cancelEmail(env, { name: who, kind, items, stillHasAccess: grants.size > 0 });
+    const items = [...new Set(results.map((r) => productTitle(r.grants, r.name, lang)).filter(Boolean))];
+    msg = cancelEmail(env, { name: who, kind, items, stillHasAccess: grants.size > 0, lang });
   }
-  const r = await sendEmail(env, { to: email, ...msg, idempotencyKey: id });
+  const r = await sendEmail(env, { to: email, ...msg, idempotencyKey: id, lang });
   await done(r.ok ? 'sent' : 'failed', r.ok ? r.id : r.error);
 }
+
+// ---------- idioma ----------
+// Compra em real → português; em qualquer outra moeda (checkout Global, US$) → espanhol.
+const langOfPayload = (p) => {
+  const cur = String(p.order?.currency || p.payment?.currency || p.currency || '').toUpperCase();
+  return !cur || cur === 'BRL' ? 'pt' : 'es';
+};
+// Países de língua portuguesa veem o app em português; o resto, em espanhol (até existir o inglês).
+const PT_COUNTRIES = new Set(['BR', 'PT', 'AO', 'MZ', 'CV', 'GW', 'ST', 'TL']);
+function suggestLang(req) {
+  const country = String(req.cf?.country || req.headers.get('cf-ipcountry') || '').toUpperCase();
+  const accept = String(req.headers.get('accept-language') || '').toLowerCase();
+  const first = accept.split(',')[0].trim();
+  // Navegador em português vence (brasileiro viajando continua em português).
+  if (first.startsWith('pt')) return { lang: 'pt', country, why: 'navegador' };
+  if (country) return { lang: PT_COUNTRIES.has(country) ? 'pt' : 'es', country, why: 'país' };
+  if (first.startsWith('es')) return { lang: 'es', country, why: 'navegador' };
+  return { lang: 'pt', country, why: 'padrão' };
+}
+// Links de checkout no idioma da pessoa (os do espanhol apontam para o checkout em dólar).
+const urlFor = (env, key, lang) => (lang === 'es' && env[key + '_ES']) || env[key] || '';
 
 // ---------- recuperação de vendas (e-mail) ----------
 // Primeiro e-mail: carrinho em 60 min, Pix em 15 min. Depois, 24 h e 48 h após o início (iguais para os dois).
@@ -250,7 +272,8 @@ async function recoveryLink(env, p, externalId, kind) {
   if (!url) {
     const prod = await env.DB.prepare('SELECT grants FROM products WHERE external_id = ?').bind(externalId).first();
     const g = String(prod?.grants || '');
-    url = g.includes('dinheiro') ? env.BUMP_URL_DINHEIRO : g.includes('platina') ? env.BUMP_URL_PLATINA : g.includes('garagem') ? env.BUMP_URL_GARAGEM : env.CHECKOUT_URL;
+    const lang = langOfPayload(p);
+    url = urlFor(env, g.includes('dinheiro') ? 'BUMP_URL_DINHEIRO' : g.includes('platina') ? 'BUMP_URL_PLATINA' : g.includes('garagem') ? 'BUMP_URL_GARAGEM' : 'CHECKOUT_URL', lang);
   }
   if (!url) return '';
   try {
@@ -264,6 +287,7 @@ async function recoveryLink(env, p, externalId, kind) {
 
 /** Começa (ou atualiza) a sequência de recuperação de uma pessoa. */
 async function startRecovery(env, p, { kind, email, externalId }) {
+  const lang = langOfPayload(p);
   if (await env.DB.prepare('SELECT 1 FROM email_optout WHERE email = ?').bind(email).first()) return 'optout';
   // Já comprou esse produto? Nada a recuperar.
   const owned = await env.DB.prepare("SELECT 1 FROM purchases WHERE buyer_email = ? AND external_id = ? AND status = 'approved'").bind(email, externalId).first();
@@ -282,10 +306,10 @@ async function startRecovery(env, p, { kind, email, externalId }) {
   // Uma sequência encerrada há menos de 7 dias não recomeça (evita mandar a mesma série de novo).
   if (cur && Date.now() - Date.parse(cur.updated_at) < 7 * 86400000) return 'recente';
   await env.DB.batch([
-    env.DB.prepare(`INSERT INTO recovery (id, kind, email, name, external_id, link, pix_code, step, next_at, status, created_at, updated_at)
-       VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, 0, ?8, 'active', ?9, ?9)
-       ON CONFLICT(id) DO UPDATE SET name = ?4, external_id = ?5, link = ?6, pix_code = ?7, step = 0, next_at = ?8, status = 'active', detail = '', created_at = ?9, updated_at = ?9`)
-      .bind(id, kind, email, String(p.customer?.name || '').slice(0, 200), externalId, link, pixCode, addMin(t, REC_FIRST_MIN[kind]), t),
+    env.DB.prepare(`INSERT INTO recovery (id, kind, email, name, external_id, link, pix_code, step, next_at, status, created_at, updated_at, lang)
+       VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, 0, ?8, 'active', ?9, ?9, ?10)
+       ON CONFLICT(id) DO UPDATE SET name = ?4, external_id = ?5, link = ?6, pix_code = ?7, step = 0, next_at = ?8, status = 'active', detail = '', created_at = ?9, updated_at = ?9, lang = ?10`)
+      .bind(id, kind, email, String(p.customer?.name || '').slice(0, 200), externalId, link, pixCode, addMin(t, REC_FIRST_MIN[kind]), t, lang),
     // Quem gerou Pix sai da sequência de carrinho (fica só a do Pix).
     ...(kind === 'pix' ? [env.DB.prepare("UPDATE recovery SET status = 'done', detail = 'virou pix', updated_at = ? WHERE id = ? AND status = 'active'").bind(t, `cart:${email}`)] : []),
   ]);
@@ -309,8 +333,8 @@ async function runRecovery(env) {
     if (!r.link) { await close('done', 'sem link de checkout'); continue; }
     const step = r.step + 1;
     const unsub = await unsubUrl(env, r.email);
-    const msg = recoveryEmail(env, { kind: r.kind, step, name: r.name, link: r.link, pixCode: r.pix_code, unsubUrl: unsub });
-    const res = await sendEmail(env, { to: r.email, ...msg, idempotencyKey: `rec:${r.id}:${r.created_at}:${step}`,
+    const msg = recoveryEmail(env, { kind: r.kind, step, name: r.name, link: r.link, pixCode: r.pix_code, unsubUrl: unsub, lang: r.lang });
+    const res = await sendEmail(env, { to: r.email, ...msg, lang: r.lang, idempotencyKey: `rec:${r.id}:${r.created_at}:${step}`,
       headers: { 'List-Unsubscribe': `<${unsub}>`, 'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click' } });
     if (!res.ok) {
       // Falhou: tenta de novo em 15 min; desiste depois de 3 dias do início.
@@ -364,14 +388,15 @@ async function sellyoWebhook(req, env, url, ctx) {
   const buyerPhone = String(p.customer?.phone || '').replace(/[^\d+]/g, '').slice(0, 20);
   if (!user && kind === 'approved') {
     const id = crypto.randomUUID();
-    await env.DB.prepare('INSERT INTO users (id, email, name, phone, password_hash) VALUES (?, ?, ?, ?, ?)')
-      .bind(id, email, buyerName, buyerPhone, await hashPassword(env.DEFAULT_PASSWORD || '12345678')).run();
+    await env.DB.prepare('INSERT INTO users (id, email, name, phone, password_hash, locale) VALUES (?, ?, ?, ?, ?, ?)')
+      .bind(id, email, buyerName, buyerPhone, await hashPassword(env.DEFAULT_PASSWORD || '12345678'), langOfPayload(p)).run();
     user = { id };
     created = true;
-  } else if (user && kind === 'approved' && (buyerName || buyerPhone)) {
+  } else if (user && kind === 'approved') {
     // Completa nome/telefone que ainda estejam vazios (contas antigas ou compra sem telefone).
     await env.DB.prepare(`UPDATE users SET name = CASE WHEN name = '' THEN ?1 ELSE name END,
-        phone = CASE WHEN phone = '' THEN ?2 ELSE phone END WHERE id = ?3`).bind(buyerName, buyerPhone, user.id).run();
+        phone = CASE WHEN phone = '' THEN ?2 ELSE phone END, locale = CASE WHEN locale = '' THEN ?4 ELSE locale END WHERE id = ?3`)
+      .bind(buyerName, buyerPhone, user.id, langOfPayload(p)).run();
   }
 
   const stmts = [];
@@ -402,7 +427,7 @@ async function sellyoWebhook(req, env, url, ctx) {
   else if (p.event === 'sale_pix_generated') recNote = 'recuperação: ' + (await startRecovery(env, p, { kind: 'pix', email, externalId: items[0].externalId }));
   const outcome = kind === 'approved' ? (unmapped.length ? 'unmapped_product' : 'granted') : kind === 'pending' ? 'recorded' : 'revoked';
   if (kind !== 'pending') {
-    const job = notifyBuyer(env, { kind, email, name: p.customer?.name, orderId: p.order?.orderId || null, basePayment })
+    const job = notifyBuyer(env, { kind, email, name: p.customer?.name, orderId: p.order?.orderId || null, basePayment, lang: langOfPayload(p) })
       .catch((e) => console.error('email_error', e?.message));
     if (ctx) ctx.waitUntil(job);
     else await job;
@@ -425,10 +450,11 @@ async function me(user, env) {
       phone: user.phone || '',
       mustChangePassword: !!user.must_change_password,
       termsAccepted: user.terms_version === TERMS_VERSION,
+      locale: user.locale || '',
     },
     termsVersion: TERMS_VERSION,
-    checkoutUrl: env.CHECKOUT_URL || '',
-    bumpUrls: { dinheiro: env.BUMP_URL_DINHEIRO || '', platina: env.BUMP_URL_PLATINA || '', garagem: env.BUMP_URL_GARAGEM || '' },
+    checkoutUrl: urlFor(env, 'CHECKOUT_URL', user.locale),
+    bumpUrls: { dinheiro: urlFor(env, 'BUMP_URL_DINHEIRO', user.locale), platina: urlFor(env, 'BUMP_URL_PLATINA', user.locale), garagem: urlFor(env, 'BUMP_URL_GARAGEM', user.locale) },
     modules: catalog().map((m) => ({ ...m, access: canSee(grants, m.id) })),
     built: CONTENT_PT.built,
   };
@@ -441,9 +467,12 @@ async function api(req, env, url, ctx) {
   if (path === '/api/webhooks/sellyo' && method === 'POST') return sellyoWebhook(req, env, url, ctx);
 
   // Prévia dos e-mails, só no ambiente de desenvolvimento: /api/dev/email/acesso | reembolso | chargeback
-  const rv = path.match(/^\/api\/dev\/email\/(carrinho|pix)-([123])$/);
+  // Idioma sugerido para quem ainda não escolheu (país pela Cloudflare + idioma do navegador).
+  if (path === '/api/hint' && method === 'GET') return json(suggestLang(req), 200, { 'cache-control': 'no-store' });
+
+  const rv = path.match(/^\/api\/dev\/email\/(carrinho|pix)-([123])(-es)?$/);
   if (rv && method === 'GET' && isDev(env)) {
-    const m = recoveryEmail(env, { kind: rv[1] === 'pix' ? 'pix' : 'cart', step: Number(rv[2]), name: 'Lucia Caminos', link: 'https://pay.sellyo.com.br/p/exemplo',
+    const m = recoveryEmail(env, { lang: rv[3] ? 'es' : 'pt', kind: rv[1] === 'pix' ? 'pix' : 'cart', step: Number(rv[2]), name: 'Lucia Caminos', link: 'https://pay.sellyo.com.br/p/exemplo',
       pixCode: rv[1] === 'pix' ? '00020126580014br.gov.bcb.pix0136exemplo-de-codigo-pix-copia-e-cola5204000053039865406' : '', unsubUrl: await unsubUrl(env, 'lucia@example.com') });
     return new Response(m.html, { headers: { 'content-type': 'text/html; charset=utf-8' } });
   }
@@ -465,11 +494,11 @@ async function api(req, env, url, ctx) {
       { status: ok ? 200 : 400, headers: { 'content-type': 'text/html; charset=utf-8' } });
   }
 
-  const pv = path.match(/^\/api\/dev\/email\/(acesso|reembolso|chargeback)$/);
+  const pv = path.match(/^\/api\/dev\/email\/(acesso|reembolso|chargeback)(-es)?$/);
   if (pv && method === 'GET' && isDev(env)) {
     const m = pv[1] === 'acesso'
-      ? accessEmail(env, { name: 'Lucia Caminos', email: 'lucia@example.com', grants: new Set(['principal', 'dinheiro', 'platina']), isDefaultPassword: true })
-      : cancelEmail(env, { name: 'Lucia Caminos', kind: pv[1] === 'chargeback' ? 'chargeback' : 'refunded', items: ['Vice Detonado', 'Rota do Dinheiro'], stillHasAccess: false });
+      ? accessEmail(env, { lang: pv[2] ? 'es' : 'pt', name: 'Lucia Caminos', email: 'lucia@example.com', grants: new Set(['principal', 'dinheiro', 'platina']), isDefaultPassword: true })
+      : cancelEmail(env, { lang: pv[2] ? 'es' : 'pt', name: 'Lucia Caminos', kind: pv[1] === 'chargeback' ? 'chargeback' : 'refunded', items: pv[2] ? ['Vice al 100%', 'Ruta del Dinero'] : ['Vice Detonado', 'Rota do Dinheiro'], stillHasAccess: false });
     return new Response(m.html, { headers: { 'content-type': 'text/html; charset=utf-8' } });
   }
 
@@ -495,6 +524,14 @@ async function api(req, env, url, ctx) {
   if (!user) return json({ error: 'UNAUTHENTICATED' }, 401);
 
   if (path === '/api/me' && method === 'GET') return json(await me(user, env));
+
+  // Idioma escolhido pela pessoa no app: fica na conta e vale em qualquer aparelho.
+  if (path === '/api/locale' && method === 'PUT') {
+    const b = (await readJson(req)) || {};
+    if (!['pt', 'es'].includes(b.lang)) return json({ error: 'LANG' }, 400);
+    await env.DB.prepare('UPDATE users SET locale = ?, updated_at = ? WHERE id = ?').bind(b.lang, now(), user.id).run();
+    return json({ ok: true });
+  }
 
   if (path === '/api/terms' && method === 'POST') {
     const b = (await readJson(req)) || {};

@@ -7,9 +7,18 @@
     set(k, v) { try { localStorage.setItem(STORE + k, JSON.stringify(v)); } catch { /* modo privado */ } },
   };
 
-  // Idioma: o escolhido antes; senão, o do aparelho (espanhol → es; resto → pt).
-  let lang = store.get('lang', null) || (/^es\b/i.test(navigator.language || '') ? 'es' : 'pt');
-  if (!window.I18N[lang] || window.I18N[lang]._soon) lang = 'pt';
+  // Idioma, por ordem de força:
+  //  1. o que a pessoa escolheu no seletor (guardado no aparelho e na conta);
+  //  2. o da compra (a conta sabe se comprou em real ou em dólar);
+  //  3. o sugerido pelo servidor: país do acesso + idioma do navegador (Brasil/países lusófonos → pt; resto → es).
+  const ok = (l) => window.I18N[l] && !window.I18N[l]._soon;
+  const chosen = store.get('lang', null);
+  let lang = ok(chosen) ? chosen : /^pt\b/i.test(navigator.language || '') ? 'pt' : 'es';
+  const applyLang = (l) => { if (ok(l)) { lang = l; document.documentElement.lang = l === 'es' ? 'es' : 'pt-BR'; } };
+  applyLang(lang);
+  // Sem escolha salva: pergunta ao servidor antes da primeira tela (evita abrir no idioma errado).
+  let hintReady = ok(chosen) ? Promise.resolve() : fetch('/api/hint', { credentials: 'same-origin' })
+    .then((r) => r.json()).then((h) => applyLang(h.lang)).catch(() => {});
   let done = store.get('done', {});
   let pendingOnly = store.get('pendingOnly', false);
   let ME = null;            // /api/me
@@ -410,10 +419,14 @@
   }
 
   // ---- roteamento ----
+  // Sem escolha no aparelho, vale o idioma da conta (o da compra ou o escolhido em outro aparelho).
+  const fromAccount = () => { if (!store.get('lang', null) && ME && ME.user.locale) applyLang(ME.user.locale); };
+
   async function route() {
     const app = $('#app');
+    await hintReady;
     if (!ME) {
-      try { ME = await api('/me'); store.set('logged', true); await pullProgress(); } catch (e) {
+      try { ME = await api('/me'); store.set('logged', true); fromAccount(); await pullProgress(); } catch (e) {
         if (e.status === 401) {
           const kicked = store.get('logged', false);
           app.innerHTML = loginView();
@@ -424,6 +437,7 @@
             try {
               ME = await api('/login', { method: 'POST', body: { email: f.email.value, password: f.password.value } });
               store.set('logged', true);
+              fromAccount();
               await pullProgress(); route();
             } catch (err) {
               $('#err').textContent = err.status === 401 ? T().loginError : err.status === 429 ? T().tooMany : T().netError;
@@ -487,11 +501,11 @@
 
   window.VICE = {
     setLang(l) {
-      lang = l; store.set('lang', l);
+      applyLang(l); store.set('lang', l);
+      if (ME) { ME.user.locale = l; api('/locale', { method: 'PUT', body: { lang: l } }).catch(() => {}); }
       for (const k of Object.keys(MODS)) delete MODS[k];
       for (const k of Object.keys(MDET)) delete MDET[k];
       MINDEX = null;
-      document.documentElement.lang = l === 'es' ? 'es' : 'pt-BR';
       route();
     },
     pending(v) { pendingOnly = v; store.set('pendingOnly', v); const y = window.scrollY; route().then(() => window.scrollTo(0, y)); },
