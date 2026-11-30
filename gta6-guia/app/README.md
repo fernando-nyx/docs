@@ -62,6 +62,28 @@ A Sellyo manda **um aviso por produto** (o bump chega em outro aviso, com o mesm
 Se o bump vier dentro do mesmo aviso (lista `items`, `orderBumps` ou `bumps`), o webhook também entende.
 Os avisos ficam em `webhook_events` (com o payload sem dados pessoais) para conferir o formato.
 
+**Bump dentro do checkout principal chega sem `offer.code`** (vem `"offer": null`): nesse caso vale o `productId`. Por isso o mesmo módulo
+costuma ter dois cadastros em `products`: o código da oferta (compra avulsa) e o id do produto (bump). O painel `/admin → Produtos` mostra os dois.
+
+## Painel admin (`/admin`)
+
+Senha no segredo `ADMIN_PASSWORD` (`npx wrangler secret put ADMIN_PASSWORD`; trocar a senha derruba quem estiver logado).
+
+- **Visão geral:** vendas, clientes, push ativo, reembolsos, e-mails e um alerta quando chega produto sem liberação.
+- **Notificações:** escreve e publica. Fica no sininho do app e, se marcado, sai como push. Dá para mirar o público
+  (quem tem / quem não tem um módulo) e o idioma.
+- **Clientes:** compras, acesso, aparelhos e e-mails de cada pessoa; reenviar acesso, resetar senha, desconectar e liberar módulo na mão.
+- **Produtos:** o que cada produto libera (vale na hora, inclusive para quem já comprou).
+- **Webhooks:** os últimos avisos da Sellyo.
+
+## Notificações push
+
+Web Push com VAPID, sem serviço de terceiros (`worker/push.js`). Chave pública em `VAPID_PUBLIC_KEY` (`wrangler.jsonc`),
+privada no segredo `VAPID_PRIVATE_JWK`; um par novo sai de `node scripts/vapid-keys.mjs`.
+O app convida a ativar depois de um toque (exigência dos navegadores), até 3 vezes com 3 dias de intervalo.
+No iPhone só funciona com o app adicionado à Tela de Início (iOS 16.4+).
+O envio sai em lotes pelo painel; o que sobrar na fila o agendador termina a cada 5 min.
+
 ## Termo de aceite
 
 O texto fica em `public/i18n.js` (`terms`). Ao mudar o texto, troque `TERMS_VERSION` em `worker/index.js`: todos aceitam de novo no próximo acesso.

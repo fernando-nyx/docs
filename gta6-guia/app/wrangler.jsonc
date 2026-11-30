@@ -51,6 +51,11 @@
     "APP_URL": "https://app.vicedetonado.com",
     "EMAIL_FROM": "Vice Detonado <acesso@vicedetonado.com>",
     // Para onde vão as respostas dos clientes (vazio = sem "responda este e-mail").
-    "EMAIL_REPLY_TO": ""
+    "EMAIL_REPLY_TO": "",
+    // Push (Web Push/VAPID). Chave pública aqui; a privada é segredo: `npx wrangler secret put VAPID_PRIVATE_JWK`.
+    // Gerar um par novo: node scripts/vapid-keys.mjs (trocar invalida os aparelhos já inscritos).
+    "VAPID_PUBLIC_KEY": "BKIz1rqh1FYdLsN_sXv9ukY-Vn2m2Uyac6fDAZWyQ6Tl-CrvPghhkWaTb4pkf2DS7B9wpYNb_R_-K9UpB6A-Fh0",
+    "VAPID_SUBJECT": "https://app.vicedetonado.com"
+    // Painel /admin: senha no segredo ADMIN_PASSWORD (`npx wrangler secret put ADMIN_PASSWORD`).
   }
 }

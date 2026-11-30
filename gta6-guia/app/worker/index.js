@@ -13,13 +13,18 @@
  *   GET  /api/progress  · PUT /api/progress { data }
  *   GET  /api/email/sair?e=&t=    descadastro dos e-mails de recuperação
  *   GET  /api/hint                idioma sugerido (país + navegador) · PUT /api/locale { lang } idioma escolhido
- * Agendador (cron a cada 5 min): envia os e-mails de recuperação de carrinho/Pix que estão na hora.
+ *   GET  /api/notifications       notificações do sininho · POST /api/notifications/seen
+ *   POST /api/push/subscribe      { subscription } aparelho aceitou push · POST /api/push/unsubscribe { endpoint }
+ *   /api/admin/*                  painel admin (worker/admin.js)
+ * Agendador (cron a cada 5 min): e-mails de recuperação de carrinho/Pix e o que sobrou na fila de push.
  */
 import CONTENT_PT from './content/pt.json';
 import CONTENT_ES from './content/es.json';
 import MISSOES_PT from './content/missoes-pt.json';
 import MISSOES_ES from './content/missoes-es.json';
 import { accessEmail, cancelEmail, recoveryEmail, sendEmail, productTitle } from './emails.js';
+import { adminApi, audienceMatches } from './admin.js';
+import { runPushBatch } from './push.js';
 
 const CONTENT = { pt: CONTENT_PT, es: CONTENT_ES };
 const MISSOES = { pt: MISSOES_PT, es: MISSOES_ES };
@@ -175,7 +180,8 @@ function itemsOf(p) {
   };
   add(p.item, p.payment?.paymentId);
   for (const key of ['items', 'orderBumps', 'order_bumps', 'bumps']) {
-    for (const src of [p[key], p.order?.[key], p.item?.[key]]) if (Array.isArray(src)) src.forEach((it) => add(it));
+    // carrinho abandonado: os itens vêm em cart.items
+    for (const src of [p[key], p.order?.[key], p.item?.[key], p.cart?.[key]]) if (Array.isArray(src)) src.forEach((it) => add(it));
   }
   // Remove repetidos (o item principal pode aparecer também na lista).
   const seen = new Set();
@@ -254,6 +260,10 @@ const REC_FIRST_MIN = { cart: 60, pix: 15 };
 const REC_LATER_H = [24, 48];
 const addMin = (iso, m) => new Date(Date.parse(iso) + m * 60000).toISOString();
 
+async function hmac(secret, value) {
+  const key = await crypto.subtle.importKey('raw', enc.encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  return b64url(new Uint8Array(await crypto.subtle.sign('HMAC', key, enc.encode(value))));
+}
 async function hmacTag(env, value) {
   const secret = env.UNSUB_SECRET || env.SELLYO_WEBHOOK_TOKEN || env.RESEND_API_KEY || 'vice-detonado';
   const key = await crypto.subtle.importKey('raw', enc.encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
@@ -278,8 +288,13 @@ async function recoveryLink(env, p, externalId, kind) {
   if (!url) return '';
   try {
     const u = new URL(url);
-    const phone = String(p.customer?.phone || '').replace(/[^\d]/g, '');
-    const set = { name: p.customer?.name, email: p.customer?.email, phone, utm_source: 'email', utm_medium: 'recuperacao', utm_campaign: kind };
+    // O checkout só lê o telefone certo com o código do país (+55…).
+    const raw = String(p.customer?.phone || '');
+    const d = raw.replace(/\D/g, '');
+    const phone = !d ? '' : raw.trim().startsWith('+') || d.length > 11 ? '+' + d : '+55' + d;
+    const set = { name: p.customer?.name, email: p.customer?.email, phone };
+    // UTMs: se o link já tem as do anúncio, ficam (a venda é creditada ao anúncio); senão, entram as da recuperação.
+    if (!u.searchParams.has('utm_source')) Object.assign(set, { utm_source: 'email', utm_medium: 'recuperacao', utm_campaign: kind });
     for (const [k, v] of Object.entries(set)) if (v && !u.searchParams.has(k)) u.searchParams.set(k, String(v));
     return u.toString();
   } catch { return url; }
@@ -289,9 +304,12 @@ async function recoveryLink(env, p, externalId, kind) {
 async function startRecovery(env, p, { kind, email, externalId }) {
   const lang = langOfPayload(p);
   if (await env.DB.prepare('SELECT 1 FROM email_optout WHERE email = ?').bind(email).first()) return 'optout';
-  // Já comprou esse produto? Nada a recuperar.
-  const owned = await env.DB.prepare("SELECT 1 FROM purchases WHERE buyer_email = ? AND external_id = ? AND status = 'approved'").bind(email, externalId).first();
-  if (owned) return 'ja comprou';
+  // Já tem o que abandonou? Nada a recuperar. Compara pelo módulo, porque o carrinho traz o id do produto
+  // e a compra pode ter entrado pelo código da oferta (dois cadastros do mesmo produto).
+  const prod = await env.DB.prepare('SELECT grants FROM products WHERE external_id = ?').bind(externalId).first();
+  const wants = String(prod?.grants || 'principal').split(',').map((x) => x.trim()).filter(Boolean);
+  const has = await grantsFor(env, { id: null, email });
+  if (has.has('tudo') || wants.every((g) => has.has(g))) return 'ja comprou';
   const id = `${kind}:${email}`;
   const link = await recoveryLink(env, p, externalId, kind);
   const pixCode = String(p.payment?.pix?.copyPaste || p.payment?.pix?.code || p.payment?.pix?.qrCode || p.payment?.pixCode || p.pix?.code || '').slice(0, 1000);
@@ -314,6 +332,24 @@ async function startRecovery(env, p, { kind, email, externalId }) {
     ...(kind === 'pix' ? [env.DB.prepare("UPDATE recovery SET status = 'done', detail = 'virou pix', updated_at = ? WHERE id = ? AND status = 'active'").bind(t, `cart:${email}`)] : []),
   ]);
   return 'iniciada';
+}
+
+/** Reprocessa carrinhos abandonados que ficaram "ignorados" (antes de o webhook entender o formato cart.*). */
+async function reprocessAbandoned(env) {
+  const { results } = await env.DB.prepare("SELECT id, payload FROM webhook_events WHERE event = 'sale_abandoned' AND outcome = 'ignored'").all();
+  const out = [];
+  for (const r of results) {
+    const p = JSON.parse(r.payload || '{}');
+    if (p.cart) p.customer = { name: p.cart.name, email: p.cart.email, phone: p.cart.phone };
+    if (p.customer && p.customer.phone === '***') delete p.customer.phone; // telefone não fica guardado
+    const email = normEmail(p.customer?.email);
+    const it = itemsOf(p)[0];
+    if (!validEmail(email) || !it) { out.push({ id: r.id, result: 'sem e-mail ou produto' }); continue; }
+    const result = await startRecovery(env, p, { kind: 'cart', email, externalId: it.externalId });
+    await env.DB.prepare("UPDATE webhook_events SET outcome = 'recovery', detail = ? WHERE id = ?").bind('reprocessado: ' + result, r.id).run();
+    out.push({ id: r.id, result });
+  }
+  return out;
 }
 
 /** Compra aprovada: encerra as sequências dessa pessoa. */
@@ -368,6 +404,8 @@ async function sellyoWebhook(req, env, url, ctx) {
   if (dup) return json({ ok: true, outcome: 'duplicate' });
   if (kind === 'ignore') return log('ignored');
   if (kind === 'abandoned') {
+    // Carrinho abandonado vem com os dados da pessoa dentro de "cart" (cart.email, cart.name, cart.phone).
+    if (p.cart && typeof p.cart === 'object') p.customer = { name: p.cart.name, email: p.cart.email, phone: p.cart.phone, ...(p.customer || {}) };
     const email = normEmail(p.customer?.email);
     const it = itemsOf(p)[0];
     if (!validEmail(email) || !it) return log('ignored', 'abandono sem e-mail ou produto');
@@ -457,7 +495,17 @@ async function me(user, env) {
     bumpUrls: { dinheiro: urlFor(env, 'BUMP_URL_DINHEIRO', user.locale), platina: urlFor(env, 'BUMP_URL_PLATINA', user.locale), garagem: urlFor(env, 'BUMP_URL_GARAGEM', user.locale) },
     modules: catalog().map((m) => ({ ...m, access: canSee(grants, m.id) })),
     built: CONTENT_PT.built,
+    unread: (await notificationsFor(env, user, grants)).filter((n) => n.id > (user.notif_seen_id || 0)).length,
+    pushKey: env.VAPID_PUBLIC_KEY || '',
   };
+}
+
+// ---------- notificações (sininho) ----------
+async function notificationsFor(env, user, grants) {
+  const { results } = await env.DB.prepare(
+    'SELECT id, title, body, url, url_label, lang, audience, created_at FROM notifications ORDER BY id DESC LIMIT 60',
+  ).all();
+  return results.filter((n) => audienceMatches(n, { grants, locale: user.locale })).slice(0, 40);
 }
 
 async function api(req, env, url, ctx) {
@@ -465,6 +513,9 @@ async function api(req, env, url, ctx) {
   const method = req.method;
 
   if (path === '/api/webhooks/sellyo' && method === 'POST') return sellyoWebhook(req, env, url, ctx);
+  if (path.startsWith('/api/admin/')) {
+    return adminApi(req, env, url, ctx, { json, readJson, sameText, hmac, getCookie, normEmail, grantsFor, hashPassword, accessEmail, sendEmail, isDev: isDev(env), reprocessAbandoned });
+  }
 
   // Prévia dos e-mails, só no ambiente de desenvolvimento: /api/dev/email/acesso | reembolso | chargeback
   // Idioma sugerido para quem ainda não escolheu (país pela Cloudflare + idioma do navegador).
@@ -524,6 +575,33 @@ async function api(req, env, url, ctx) {
   if (!user) return json({ error: 'UNAUTHENTICATED' }, 401);
 
   if (path === '/api/me' && method === 'GET') return json(await me(user, env));
+
+  if (path === '/api/notifications' && method === 'GET') {
+    const list = await notificationsFor(env, user, await grantsFor(env, user));
+    return json({ seen: user.notif_seen_id || 0, items: list.map(({ lang, audience, ...n }) => n) }, 200, { 'cache-control': 'no-store' });
+  }
+  if (path === '/api/notifications/seen' && method === 'POST') {
+    const b = (await readJson(req)) || {};
+    await env.DB.prepare('UPDATE users SET notif_seen_id = MAX(notif_seen_id, ?) WHERE id = ?').bind(Number(b.id) || 0, user.id).run();
+    return json({ ok: true });
+  }
+  if (path === '/api/push/subscribe' && method === 'POST') {
+    const b = (await readJson(req)) || {};
+    const s = b.subscription || {};
+    const endpoint = String(s.endpoint || '');
+    const p256dh = String(s.keys?.p256dh || '');
+    const auth = String(s.keys?.auth || '');
+    if (!/^https:\/\//.test(endpoint) || endpoint.length > 1000 || !p256dh || !auth || p256dh.length > 200 || auth.length > 100) return json({ error: 'SUBSCRIPTION' }, 400);
+    await env.DB.prepare(`INSERT INTO push_subscriptions (endpoint, user_id, p256dh, auth, device) VALUES (?1, ?2, ?3, ?4, ?5)
+        ON CONFLICT(endpoint) DO UPDATE SET user_id = ?2, p256dh = ?3, auth = ?4, device = ?5, fails = 0`)
+      .bind(endpoint, user.id, p256dh, auth, deviceLabel(req)).run();
+    return json({ ok: true });
+  }
+  if (path === '/api/push/unsubscribe' && method === 'POST') {
+    const b = (await readJson(req)) || {};
+    await env.DB.prepare('DELETE FROM push_subscriptions WHERE endpoint = ? AND user_id = ?').bind(String(b.endpoint || ''), user.id).run();
+    return json({ ok: true });
+  }
 
   // Idioma escolhido pela pessoa no app: fica na conta e vale em qualquer aparelho.
   if (path === '/api/locale' && method === 'PUT') {
@@ -608,6 +686,9 @@ export default {
   },
   // Cron (wrangler.jsonc → triggers): recuperação de carrinho/Pix por e-mail.
   async scheduled(event, env, ctx) {
-    ctx.waitUntil(runRecovery(env).catch((e) => console.error('recovery_error', e?.message)));
+    // Carrinhos abandonados que chegaram antes do webhook entender o formato cart.* (some da lista ao reprocessar).
+    ctx.waitUntil(reprocessAbandoned(env).then(() => runRecovery(env)).catch((e) => console.error('recovery_error', e?.message)));
+    // Push que ficou na fila (painel fechado no meio do envio): termina aqui, em lotes.
+    ctx.waitUntil(runPushBatch(env, { limit: 40 }).catch((e) => console.error('push_error', e?.message)));
   },
 };

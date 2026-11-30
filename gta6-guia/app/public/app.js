@@ -120,6 +120,7 @@
     return `<header class="top">${back ? `<a class="iconbtn" href="#/" aria-label="${t.back}">←</a>` : ''}
       <div class="logo">${t.brand}<small>${t.tagline}</small></div><div class="spacer"></div>
       <select class="lang" aria-label="Idioma" onchange="VICE.setLang(this.value)">${langs}</select>
+      ${ME ? `<button class="iconbtn bell" aria-label="${t.notifs}" onclick="VICE.notifs()">🔔${ME.unread ? `<span class="badge">${ME.unread > 9 ? '9+' : ME.unread}</span>` : ''}</button>` : ''}
       ${ME ? `<button class="iconbtn" aria-label="${t.account}" onclick="VICE.account()">👤</button>` : ''}</header>`;
   }
 
@@ -352,7 +353,7 @@
         $('#ok', el).disabled = true;
         try {
           await api('/terms', { method: 'POST', body: { version: ME.termsVersion } });
-          ME.user.termsAccepted = true; closeDialog();
+          ME.user.termsAccepted = true; closeDialog(); setTimeout(maybeAskPush, 800);
         } catch { $('#ok', el).disabled = false; toast(T().netError); }
       };
     });
@@ -418,6 +419,117 @@
     });
   }
 
+  // ---- notificações (sininho) ----
+  let NOTIFS = null;
+  const fmtDate = (iso) => {
+    const d = new Date(iso);
+    const loc = lang === 'es' ? 'es' : 'pt-BR';
+    const days = Math.floor((Date.now() - d) / 86400000);
+    if (days < 1 && new Date().getDate() === d.getDate()) return d.toLocaleTimeString(loc, { hour: '2-digit', minute: '2-digit' });
+    return d.toLocaleDateString(loc, { day: '2-digit', month: 'short' });
+  };
+  // Texto da notificação: parágrafos, **negrito** e links https clicáveis.
+  const richText = (s) => String(s || '').split(/\n{2,}/).map((p) =>
+    `<p>${md(p).replace(/\n/g, '<br>').replace(/(https:\/\/[^\s<]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>')}</p>`).join('');
+  const setBadge = (n) => {
+    if (ME) ME.unread = n;
+    document.querySelectorAll('.bell').forEach((b) => {
+      const old = b.querySelector('.badge'); if (old) old.remove();
+      if (n) b.insertAdjacentHTML('beforeend', `<span class="badge">${n > 9 ? '9+' : n}</span>`);
+    });
+    try { if (navigator.setAppBadge) n ? navigator.setAppBadge(n) : navigator.clearAppBadge(); } catch { /* sem suporte */ }
+  };
+  async function loadNotifs() {
+    NOTIFS = await api('/notifications');
+    return NOTIFS;
+  }
+
+  function drawerClose() { const d = $('#drawer'); d.classList.remove('open'); setTimeout(() => { d.hidden = true; }, 200); }
+  async function notifsDrawer() {
+    const t = T();
+    const d = $('#drawer');
+    d.hidden = false; requestAnimationFrame(() => d.classList.add('open'));
+    d.innerHTML = `<div class="dr-bg" onclick="VICE.drawerClose()"></div><aside class="dr-panel"><header><h3>🔔 ${t.notifs}</h3>
+      <button class="iconbtn" aria-label="${t.close}" onclick="VICE.drawerClose()">✕</button></header><div class="dr-list"><p class="muted">…</p></div>
+      <footer id="pushbox"></footer></aside>`;
+    renderPushBox();
+    let data;
+    try { data = await loadNotifs(); } catch { $('.dr-list', d).innerHTML = `<p class="muted">${t.netError}</p>`; return; }
+    const seen = data.seen;
+    $('.dr-list', d).innerHTML = data.items.length ? data.items.map((n) => `<button class="nt ${n.id > seen ? 'new' : ''}" onclick="VICE.openNotif(${n.id})">
+        <span class="dot"></span><span class="nt-b"><b>${esc(n.title)}</b><small>${esc(plain(n.body).replace(/\s+/g, ' ').slice(0, 90))}</small></span>
+        <time>${fmtDate(n.created_at)}</time></button>`).join('') : `<div class="empty">🌴<p>${t.noNotifs}</p></div>`;
+    const top = data.items[0]?.id || 0;
+    if (top > seen) { api('/notifications/seen', { method: 'POST', body: { id: top } }).catch(() => {}); NOTIFS.seen = top; }
+    setBadge(0);
+  }
+  async function openNotif(id) {
+    const t = T();
+    if (!NOTIFS || !NOTIFS.items.find((x) => x.id === id)) await loadNotifs().catch(() => null);
+    const n = NOTIFS && NOTIFS.items.find((x) => x.id === id);
+    if (!n) { toast(t.netError); return; }
+    if (n.id > (NOTIFS.seen || 0)) { api('/notifications/seen', { method: 'POST', body: { id: n.id } }).catch(() => {}); NOTIFS.seen = n.id; setBadge(Math.max(0, (ME.unread || 1) - 1)); }
+    const ext = /^https:/.test(n.url);
+    dialog(`<div class="dlg notif"><small class="muted">${fmtDate(n.created_at)}</small><h3>${esc(n.title)}</h3><div class="nt-body">${richText(n.body)}</div>
+      <div class="row"><button class="btn ghost" id="cx">${t.close}</button>${n.url ? `<a class="btn primary" id="go" href="${esc(n.url)}" ${ext ? 'target="_blank" rel="noopener"' : ''}>${esc(n.url_label || t.open)}</a>` : ''}</div></div>`, (el) => {
+      $('#cx', el).onclick = () => { closeDialog(); if (location.hash.startsWith('#/n/')) location.hash = '#/'; };
+      const go = $('#go', el); if (go && !ext) go.onclick = () => closeDialog();
+    });
+  }
+
+  // ---- push ----
+  const isIOS = /iPhone|iPad|iPod/.test(navigator.userAgent);
+  const standalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  function pushState() {
+    if (!ME || !ME.pushKey) return 'off';
+    if (!('serviceWorker' in navigator) || !('PushManager' in window) || !('Notification' in window)) return isIOS && !standalone ? 'ios-install' : 'unsupported';
+    return Notification.permission === 'granted' ? 'granted' : Notification.permission === 'denied' ? 'denied' : 'ask';
+  }
+  const keyBytes = (k) => Uint8Array.from(atob(k.replace(/-/g, '+').replace(/_/g, '/') + '==='.slice((k.length + 3) % 4)), (c) => c.charCodeAt(0));
+  async function subscribePush() {
+    const reg = await navigator.serviceWorker.ready;
+    let sub = await reg.pushManager.getSubscription();
+    // Chave do servidor mudou: refaz a inscrição.
+    if (sub && sub.options && sub.options.applicationServerKey) {
+      const a = new Uint8Array(sub.options.applicationServerKey), b = keyBytes(ME.pushKey);
+      if (a.length !== b.length || a.some((x, i) => x !== b[i])) { await sub.unsubscribe().catch(() => {}); sub = null; }
+    }
+    if (!sub) sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: keyBytes(ME.pushKey) });
+    await api('/push/subscribe', { method: 'POST', body: { subscription: sub.toJSON() } });
+    return true;
+  }
+  async function enablePush() {
+    const t = T();
+    try {
+      const p = await Notification.requestPermission();
+      if (p !== 'granted') { toast(t.pushNo); renderPushBox(); return false; }
+      await subscribePush(); toast(t.pushOn); renderPushBox(); return true;
+    } catch { toast(t.netError); renderPushBox(); return false; }
+  }
+  function renderPushBox() {
+    const box = $('#pushbox'); if (!box) return;
+    const t = T(); const st = pushState();
+    box.innerHTML = st === 'granted' ? `<p class="ok">✓ ${t.pushActive}</p>`
+      : st === 'ask' ? `<p>${t.pushPitch}</p><button class="btn primary big" onclick="VICE.enablePush()">🔔 ${t.pushYes}</button>`
+      : st === 'denied' ? `<p>${t.pushDenied}</p>`
+      : st === 'ios-install' ? `<p>${t.pushIos}</p>` : '';
+  }
+  // Depois de uma atualização: quem ainda não respondeu vê o convite (o navegador só deixa pedir depois de um toque).
+  function maybeAskPush() {
+    if (pushState() !== 'ask' || !$('#modal').hidden) return;
+    const ask = store.get('pushAsk', { n: 0, at: 0 });
+    if (ask.n >= 3 || Date.now() - ask.at < 3 * 86400000) return;
+    store.set('pushAsk', { n: ask.n + 1, at: Date.now() });
+    const t = T();
+    dialog(`<div class="dlg push-ask"><div class="bigbell">🔔</div><h3>${t.pushTitle}</h3><p>${t.pushBody}</p>
+      <div class="row"><button class="btn ghost" id="cx">${t.pushLater}</button><button class="btn primary" id="ok">${t.pushYes}</button></div></div>`, (el) => {
+      $('#cx', el).onclick = closeDialog;
+      $('#ok', el).onclick = async () => { closeDialog(); if (await enablePush()) store.set('pushAsk', { n: 9, at: Date.now() }); };
+    });
+  }
+  // Já aceitou antes (ou em outro momento): garante que este aparelho está inscrito.
+  const syncPush = () => { if (pushState() === 'granted') subscribePush().catch(() => {}); };
+
   // ---- roteamento ----
   // Sem escolha no aparelho, vale o idioma da conta (o da compra ou o escolhido em outro aparelho).
   const fromAccount = () => { if (!store.get('lang', null) && ME && ME.user.locale) applyLang(ME.user.locale); };
@@ -426,7 +538,7 @@
     const app = $('#app');
     await hintReady;
     if (!ME) {
-      try { ME = await api('/me'); store.set('logged', true); fromAccount(); await pullProgress(); } catch (e) {
+      try { ME = await api('/me'); store.set('logged', true); fromAccount(); await pullProgress(); syncPush(); setBadge(ME.unread || 0); } catch (e) {
         if (e.status === 401) {
           const kicked = store.get('logged', false);
           app.innerHTML = loginView();
@@ -438,7 +550,7 @@
               ME = await api('/login', { method: 'POST', body: { email: f.email.value, password: f.password.value } });
               store.set('logged', true);
               fromAccount();
-              await pullProgress(); route();
+              await pullProgress(); syncPush(); route();
             } catch (err) {
               $('#err').textContent = err.status === 401 ? T().loginError : err.status === 429 ? T().tooMany : T().netError;
             }
@@ -466,10 +578,13 @@
       } catch (e) { if (e.status === 403) location.hash = '#/locked/missoes'; else app.innerHTML = `${topbar(true)}<p class="foot">${T().netError}</p>`; }
     } else if (view === 'busca') {
       app.innerHTML = await searchView(decodeURIComponent(a || '')); window.scrollTo(0, 0);
+    } else if (view === 'n') {
+      app.innerHTML = home(); if (ME.user.termsAccepted) openNotif(Number(a));
     } else if (view === 'locked') {
       app.innerHTML = home(); if (ME.user.termsAccepted) lockedDialog(a);
     } else {
       app.innerHTML = home();
+      if (ME.user.termsAccepted) setTimeout(maybeAskPush, 1500);
     }
   }
 
@@ -515,6 +630,10 @@
       saveDone(); route();
     },
     account: accountDialog,
+    notifs: notifsDrawer,
+    drawerClose,
+    openNotif(id) { drawerClose(); openNotif(id); },
+    enablePush,
     toggleMission(id) { if (done[id]) delete done[id]; else done[id] = 1; saveDone(); route(); },
     zoom(src) {
       const el = $('#modal');
@@ -526,5 +645,15 @@
   window.addEventListener('hashchange', route);
   route();
 
-  if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('/sw.js').catch(() => {});
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+    navigator.serviceWorker.register('/sw.js').catch(() => {});
+    // Chegou um push com o app aberto: atualiza o sininho.
+    navigator.serviceWorker.addEventListener('message', (e) => {
+      if (e.data && e.data.type === 'push' && ME) { NOTIFS = null; setBadge((ME.unread || 0) + 1); }
+    });
+  }
+  // Voltou para o app: confere se chegou notificação nova.
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible' && ME) api('/me').then((m) => { ME.unread = m.unread; setBadge(m.unread || 0); }).catch(() => {});
+  });
 })();
