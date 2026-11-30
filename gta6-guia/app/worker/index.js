@@ -239,6 +239,15 @@ const langOfPayload = (p) => {
   const cur = String(p.order?.currency || p.payment?.currency || p.currency || '').toUpperCase();
   return !cur || cur === 'BRL' ? 'pt' : 'es';
 };
+/** Idioma de um aviso: o da oferta (products.lang), se marcado; senão, o da moeda. */
+async function langOf(env, p) {
+  const it = itemsOf(p)[0];
+  if (it) {
+    const r = await env.DB.prepare('SELECT lang FROM products WHERE external_id = ?').bind(it.externalId).first();
+    if (r?.lang === 'es' || r?.lang === 'pt') return r.lang;
+  }
+  return langOfPayload(p);
+}
 // Países de língua portuguesa veem o app em português; o resto, em espanhol (até existir o inglês).
 const PT_COUNTRIES = new Set(['BR', 'PT', 'AO', 'MZ', 'CV', 'GW', 'ST', 'TL']);
 function suggestLang(req) {
@@ -282,7 +291,7 @@ async function recoveryLink(env, p, externalId, kind) {
   if (!url) {
     const prod = await env.DB.prepare('SELECT grants FROM products WHERE external_id = ?').bind(externalId).first();
     const g = String(prod?.grants || '');
-    const lang = langOfPayload(p);
+    const lang = await langOf(env, p);
     url = urlFor(env, g.includes('dinheiro') ? 'BUMP_URL_DINHEIRO' : g.includes('platina') ? 'BUMP_URL_PLATINA' : g.includes('garagem') ? 'BUMP_URL_GARAGEM' : 'CHECKOUT_URL', lang);
   }
   if (!url) return '';
@@ -302,7 +311,7 @@ async function recoveryLink(env, p, externalId, kind) {
 
 /** Começa (ou atualiza) a sequência de recuperação de uma pessoa. */
 async function startRecovery(env, p, { kind, email, externalId }) {
-  const lang = langOfPayload(p);
+  const lang = await langOf(env, p);
   if (await env.DB.prepare('SELECT 1 FROM email_optout WHERE email = ?').bind(email).first()) return 'optout';
   // Já tem o que abandonou? Nada a recuperar. Compara pelo módulo, porque o carrinho traz o id do produto
   // e a compra pode ter entrado pelo código da oferta (dois cadastros do mesmo produto).
@@ -422,19 +431,20 @@ async function sellyoWebhook(req, env, url, ctx) {
 
   let user = await env.DB.prepare('SELECT id FROM users WHERE email = ?').bind(email).first();
   let created = false;
+  const plang = await langOf(env, p);
   const buyerName = String(p.customer?.name || '').trim().slice(0, 200);
   const buyerPhone = String(p.customer?.phone || '').replace(/[^\d+]/g, '').slice(0, 20);
   if (!user && kind === 'approved') {
     const id = crypto.randomUUID();
     await env.DB.prepare('INSERT INTO users (id, email, name, phone, password_hash, locale) VALUES (?, ?, ?, ?, ?, ?)')
-      .bind(id, email, buyerName, buyerPhone, await hashPassword(env.DEFAULT_PASSWORD || '12345678'), langOfPayload(p)).run();
+      .bind(id, email, buyerName, buyerPhone, await hashPassword(env.DEFAULT_PASSWORD || '12345678'), plang).run();
     user = { id };
     created = true;
   } else if (user && kind === 'approved') {
     // Completa nome/telefone que ainda estejam vazios (contas antigas ou compra sem telefone).
     await env.DB.prepare(`UPDATE users SET name = CASE WHEN name = '' THEN ?1 ELSE name END,
         phone = CASE WHEN phone = '' THEN ?2 ELSE phone END, locale = CASE WHEN locale = '' THEN ?4 ELSE locale END WHERE id = ?3`)
-      .bind(buyerName, buyerPhone, user.id, langOfPayload(p)).run();
+      .bind(buyerName, buyerPhone, user.id, plang).run();
   }
 
   const stmts = [];
@@ -465,7 +475,7 @@ async function sellyoWebhook(req, env, url, ctx) {
   else if (p.event === 'sale_pix_generated') recNote = 'recuperação: ' + (await startRecovery(env, p, { kind: 'pix', email, externalId: items[0].externalId }));
   const outcome = kind === 'approved' ? (unmapped.length ? 'unmapped_product' : 'granted') : kind === 'pending' ? 'recorded' : 'revoked';
   if (kind !== 'pending') {
-    const job = notifyBuyer(env, { kind, email, name: p.customer?.name, orderId: p.order?.orderId || null, basePayment, lang: langOfPayload(p) })
+    const job = notifyBuyer(env, { kind, email, name: p.customer?.name, orderId: p.order?.orderId || null, basePayment, lang: plang })
       .catch((e) => console.error('email_error', e?.message));
     if (ctx) ctx.waitUntil(job);
     else await job;
