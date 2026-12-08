@@ -35,7 +35,7 @@
     "DEFAULT_PASSWORD": "12345678",
     // Limite de aparelhos por conta (entrar num novo derruba o mais antigo) e de logins por 24h.
     "MAX_DEVICES": "2",
-    "MAX_LOGINS_DAY": "5",
+    "MAX_LOGINS_DAY": "10",
     // Link do checkout do produto principal: usado nos módulos trancados e nos e-mails de recuperação.
     "CHECKOUT_URL": "",
     "BUMP_URL_DINHEIRO": "https://pay.sellyo.com.br/p/hiexk9vxgg5",
