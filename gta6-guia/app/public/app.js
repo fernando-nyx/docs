@@ -546,6 +546,11 @@
           $('#login').onsubmit = async (ev) => {
             ev.preventDefault();
             const f = ev.target;
+            // Trava o botão enquanto entra: toque duplo não pode contar dois logins no limite do dia.
+            const btn = f.querySelector('button[type="submit"], button:not([type])');
+            if (f.dataset.busy) return;
+            f.dataset.busy = '1';
+            if (btn) btn.disabled = true;
             try {
               ME = await api('/login', { method: 'POST', body: { email: f.email.value, password: f.password.value } });
               store.set('logged', true);
@@ -553,6 +558,8 @@
               await pullProgress(); syncPush(); route();
             } catch (err) {
               $('#err').textContent = err.status === 401 ? T().loginError : err.status === 429 ? T().tooMany : T().netError;
+              delete f.dataset.busy;
+              if (btn) btn.disabled = false;
             }
           };
           return;
